@@ -1,0 +1,1001 @@
+Rank,Game_ID,Name,Platform,Genre,Publisher,Year,NA_Sales,EU_Sales,JP_Sales,Other_Sales,Global_Sales,Revenue,Cost,Profit,Units_Sold,Active_Players,Avg_Playtime_Hours,Critic_Score,User_Score,Game_Mode,Tournament_Count
+1,1000,GTA V,PC,Action-Adventure,Rockstar Games,2021,2.65,0.89,0.12,0.21,3.87,192.06,89.04,103.02,3870000,40127281,53.5,7.1,7.2,Online Multiplayer,38
+2,1001,GTA V,PC,Action-Adventure,Sony,2021,0.86,2.02,0.44,0.34,3.66,159.47,86.56,72.91,3660000,936124,92.3,7.4,7.8,Co-op,9
+3,1002,GTA V,PlayStation,Action-Adventure,Bungie,2021,1.31,0.46,0.09,1.03,2.89,127.59,69.17,58.42,2890000,49471471,57.8,7.3,9.3,Single-player,35
+4,1003,GTA V,Xbox,Action-Adventure,Bandai Namco,2021,2.27,2.68,0.3,0.31,5.56,126.67,63.13,63.54,5560000,19920497,118.3,9.4,9.1,Battle Royale,17
+5,1004,GTA V,Mobile,Action-Adventure,CD Projekt,2021,2.95,0.66,0.29,0.84,4.74,227.87,115.09,112.78,4740000,5291741,75.1,7.5,8.7,Multiplayer,29
+6,1005,GTA V,Mobile,Action-Adventure,Ubisoft,2022,3.47,1.99,0.45,0.85,6.76,363.11,193.46,169.65,6760000,15871155,99.5,9.3,7.7,Single-player,13
+7,1006,GTA V,Nintendo,Action-Adventure,Capcom,2022,1.24,2.04,0.32,1.11,4.71,180.65,68.55,112.1,4710000,17050891,90.7,8.5,8.7,Battle Royale,37
+8,1007,GTA V,Mobile,Action-Adventure,Valve,2022,0.92,2.99,0.41,0.2,4.52,98.92,32.93,65.99,4520000,42607191,23.4,8.9,8.3,Battle Royale,24
+9,1008,GTA V,Nintendo,Action-Adventure,Nintendo,2022,1.95,2.92,0.69,0.11,5.67,276.86,139.68,137.18,5670000,36535468,91.4,9.2,7.5,Co-op,27
+10,1009,GTA V,PlayStation,Action-Adventure,Nintendo,2022,0.21,2.22,0.58,1.17,4.18,211,95.44,115.56,4179999,7641109,105.1,7.8,8.4,Online Multiplayer,12
+11,1010,GTA V,PlayStation,Action-Adventure,Valve,2023,2.72,1.71,0.63,0.68,5.74,114.93,45.66,69.27,5740000,1807062,17.9,8,9.5,Co-op,15
+12,1011,GTA V,PC,Action-Adventure,Electronic Arts,2023,3.1,2.85,0.08,0.63,6.66,151.64,80.09,71.55,6660000,8939645,19.8,8.3,8.1,Co-op,33
+13,1012,GTA V,Nintendo,Action-Adventure,Riot Games,2023,3.38,2.8,0.61,0.86,7.65,371.16,155.77,215.39,7650000,45576148,79.7,8.2,8.1,Single-player,15
+14,1013,GTA V,PlayStation,Action-Adventure,Activision,2023,1.32,1.85,0.19,0.34,3.7,84.51,41.35,43.16,3700000,15864023,12.8,7.1,7.5,Online Multiplayer,15
+15,1014,GTA V,Xbox,Action-Adventure,CD Projekt,2023,1.8,1.71,0.58,1.07,5.16,222.13,82.83,139.3,5160000,32240676,97.9,7.5,6.8,Battle Royale,22
+16,1015,GTA V,Mobile,Action-Adventure,Riot Games,2024,1.74,2.24,0.54,1.18,5.7,136.44,57.41,79.03,5700000,23270212,97.1,7.3,7.1,Online Multiplayer,28
+17,1016,GTA V,PlayStation,Action-Adventure,Riot Games,2024,0.81,1.5,0.7,0.18,3.19,166.9,92.93,73.97,3190000,7070543,10.8,9.8,9,Single-player,48
+18,1017,GTA V,PlayStation,Action-Adventure,Epic Games,2024,1.54,1.55,0.69,1.09,4.87,129.47,38.92,90.55,4870000,26700760,35.5,9.2,7.9,Battle Royale,44
+19,1018,GTA V,Nintendo,Action-Adventure,CD Projekt,2024,2.57,0.63,0.24,1.17,4.61,199,92.07,106.93,4610000,21545662,11.6,8.6,8,Online Multiplayer,10
+20,1019,GTA V,PC,Action-Adventure,Sony,2024,0.46,0.72,0.48,0.84,2.5,73.52,24.7,48.82,2500000,38730269,33.3,8.7,8.4,Battle Royale,42
+21,1020,GTA V,Nintendo,Action-Adventure,Microsoft,2025,1.93,2.82,0.17,0.89,5.81,171.67,71.88,99.79,5810000,45576367,79.2,8.3,9.3,Single-player,0
+22,1021,GTA V,Mobile,Action-Adventure,Microsoft,2025,3.49,2.99,0.07,0.33,6.88,210.58,122.13,88.45,6880000,5116506,106.1,8,7,Online Multiplayer,45
+23,1022,GTA V,Xbox,Action-Adventure,Microsoft,2025,3.45,2.46,0.43,0.83,7.17,302.46,175.28,127.18,7170000,7451572,113,7.4,6.8,Single-player,47
+24,1023,GTA V,Nintendo,Action-Adventure,Epic Games,2025,1.1,1.89,0.58,0.32,3.89,176.49,66.92,109.57,3890000,33284817,33.9,9.5,6.7,Battle Royale,17
+25,1024,GTA V,PC,Action-Adventure,Rockstar Games,2025,1.3,0.57,0.78,0.28,2.93,110.38,56.48,53.9,2930000,38141822,6.1,7.2,9.1,Multiplayer,34
+26,1025,GTA Online,PC,Action-Adventure,Bandai Namco,2021,1.42,1.75,0.35,0.15,3.67,126.93,73.61,53.32,3670000,3177299,108.4,7.6,7.2,Single-player,22
+27,1026,GTA Online,Nintendo,Action-Adventure,Bandai Namco,2021,1.54,1.94,0.13,1.12,4.73,258.18,153.07,105.11,4730000,12381783,106.4,7.1,8.7,Co-op,50
+28,1027,GTA Online,Mobile,Action-Adventure,Bungie,2021,2.41,2.26,0.21,0.28,5.16,247.94,102.84,145.1,5160000,3098764,103.7,7.6,8.9,Battle Royale,22
+29,1028,GTA Online,Xbox,Action-Adventure,Bandai Namco,2021,2.82,0.84,0.03,0.31,4,132.52,74.12,58.4,4000000,19231761,45.4,8.4,8.5,Online Multiplayer,21
+30,1029,GTA Online,PC,Action-Adventure,Activision,2021,3.09,0.93,0.47,1.18,5.67,122.08,58.47,63.61,5670000,23698669,88.8,7.9,8.3,Online Multiplayer,7
+31,1030,GTA Online,Mobile,Action-Adventure,Microsoft,2022,0.83,0.32,0.35,0.67,2.17,113.41,57.39,56.02,2170000,49961762,82.1,8,6.7,Co-op,39
+32,1031,GTA Online,Xbox,Action-Adventure,CD Projekt,2022,3,2.22,0.25,0.44,5.91,214.74,90.35,124.39,5910000,20341084,68.8,7.5,8.5,Battle Royale,43
+33,1032,GTA Online,PlayStation,Action-Adventure,Microsoft,2022,2.08,1.34,0.67,0.43,4.52,128.4,68.79,59.61,4520000,41212368,80.3,8.3,7.8,Multiplayer,32
+34,1033,GTA Online,Mobile,Action-Adventure,Bungie,2022,3.17,2.43,0.14,0.19,5.93,240.87,118,122.87,5930000,22994103,15.7,9.7,7.2,Co-op,14
+35,1034,GTA Online,PlayStation,Action-Adventure,Epic Games,2022,0.28,0.89,0.39,1.03,2.59,59.35,25.18,34.17,2590000,42762839,71.2,9,7.7,Battle Royale,15
+36,1035,GTA Online,PlayStation,Action-Adventure,CD Projekt,2023,2.47,2.7,0.69,1.07,6.93,354.38,129.58,224.8,6930000,47201848,64.6,7.1,7.2,Single-player,29
+37,1036,GTA Online,PlayStation,Action-Adventure,Bungie,2023,1.73,1.69,0.45,0.45,4.32,216.91,93.87,123.04,4320000,48769658,107.6,8.2,9.2,Battle Royale,10
+38,1037,GTA Online,Mobile,Action-Adventure,Nintendo,2023,1.06,0.89,0.51,0.94,3.4,138.9,67.79,71.11,3400000,18927922,55.6,9,7.2,Co-op,20
+39,1038,GTA Online,Nintendo,Action-Adventure,Activision,2023,0.66,0.85,0.56,0.88,2.95,66.58,28.12,38.46,2950000,36914017,58.6,7.2,9,Battle Royale,49
+40,1039,GTA Online,Nintendo,Action-Adventure,Capcom,2023,0.26,2.67,0.46,0.62,4.01,231.42,90.16,141.26,4010000,26671560,103.1,9.7,7.8,Online Multiplayer,38
+41,1040,GTA Online,PlayStation,Action-Adventure,Nintendo,2024,0.92,1.42,0.03,0.47,2.84,133.95,56.43,77.52,2840000,11575964,101.7,9.6,9.4,Online Multiplayer,1
+42,1041,GTA Online,Mobile,Action-Adventure,Microsoft,2024,2.06,0.28,0.52,0.25,3.11,119.64,37.7,81.94,3110000,25941229,42.6,8.3,7.5,Battle Royale,17
+43,1042,GTA Online,Mobile,Action-Adventure,Ubisoft,2024,2.96,1.52,0.6,0.16,5.24,304.32,111.77,192.55,5240000,5104900,94.8,8.8,8.8,Multiplayer,12
+44,1043,GTA Online,PC,Action-Adventure,Microsoft,2024,0.7,0.55,0.54,0.72,2.51,72.08,36.75,35.33,2510000,25256136,24.3,8.7,8.7,Single-player,49
+45,1044,GTA Online,PlayStation,Action-Adventure,Ubisoft,2024,0.56,0.27,0.26,0.85,1.94,113.15,47.41,65.74,1940000,48483824,27.8,8.7,9,Multiplayer,6
+46,1045,GTA Online,Xbox,Action-Adventure,Bandai Namco,2025,2.46,2.46,0.64,0.72,6.28,135.92,62.5,73.42,6280000,44893945,47.6,8.4,7.5,Battle Royale,31
+47,1046,GTA Online,PC,Action-Adventure,Riot Games,2025,3.37,1.98,0.66,0.88,6.89,257.82,134.1,123.72,6890000,44151458,36.1,9.3,8.1,Battle Royale,29
+48,1047,GTA Online,Mobile,Action-Adventure,Bandai Namco,2025,2.61,0.95,0.68,1.01,5.25,123.2,69.55,53.65,5250000,16865398,91.3,8.6,8.5,Co-op,1
+49,1048,GTA Online,Mobile,Action-Adventure,Bandai Namco,2025,1.27,1.57,0.29,0.38,3.51,109.46,52.41,57.05,3510000,19040070,68.9,8.4,7.1,Multiplayer,46
+50,1049,GTA Online,Mobile,Action-Adventure,Nintendo,2025,2.03,0.87,0.39,0.88,4.17,158.16,48.27,109.89,4170000,20245815,30.5,8.9,7.4,Online Multiplayer,23
+51,1050,PUBG,Mobile,Battle Royale,Sony,2021,1.95,1.39,0.6,0.46,4.4,211.7,80.72,130.98,4400000,17371415,31.5,9,7.4,Online Multiplayer,440
+52,1051,PUBG,PlayStation,Battle Royale,Electronic Arts,2021,0.91,1.56,0.58,1.17,4.22,172.96,66.57,106.39,4220000,7246192,100.8,7.8,7.6,Co-op,57
+53,1052,PUBG,Nintendo,Battle Royale,Epic Games,2021,1.11,2.93,0.45,0.87,5.36,134.27,75.26,59.01,5360000,33442311,16.8,7,7.4,Battle Royale,275
+54,1053,PUBG,Xbox,Battle Royale,Epic Games,2021,3.39,0.91,0.69,0.23,5.22,118.04,52.83,65.21,5220000,39223234,77.4,7.2,6.9,Online Multiplayer,205
+55,1054,PUBG,PC,Battle Royale,Electronic Arts,2021,0.59,2.34,0.49,0.97,4.39,127.43,58.21,69.22,4390000,30733513,109.5,7.8,8.3,Battle Royale,206
+56,1055,PUBG,Nintendo,Battle Royale,Microsoft,2022,0.4,2.89,0.09,0.94,4.32,194.49,73.79,120.7,4320000,5948398,23.1,7.5,6.7,Single-player,259
+57,1056,PUBG,Mobile,Battle Royale,Capcom,2022,2.16,1.02,0.19,0.88,4.25,204.51,89.21,115.3,4250000,46629621,31.8,7.7,8.9,Online Multiplayer,388
+58,1057,PUBG,PlayStation,Battle Royale,Riot Games,2022,0.58,0.83,0.13,0.39,1.93,49.58,15.76,33.82,1930000,21143479,73.4,9.3,9.3,Battle Royale,113
+59,1058,PUBG,Mobile,Battle Royale,Capcom,2022,1.2,1.33,0.23,0.69,3.45,129.41,62.04,67.37,3450000,29492952,89.5,8.7,6.6,Multiplayer,395
+60,1059,PUBG,Nintendo,Battle Royale,Microsoft,2022,3.34,3,0.54,0.4,7.28,157.32,82.89,74.43,7280000,32074775,64.7,8.2,7.3,Online Multiplayer,273
+61,1060,PUBG,Mobile,Battle Royale,Activision,2023,1.75,1.34,0.26,0.22,3.57,94.37,39.97,54.4,3570000,33750363,38.1,9.6,8.9,Online Multiplayer,68
+62,1061,PUBG,Mobile,Battle Royale,Activision,2023,1.24,1.11,0.78,0.54,3.67,148.94,88.83,60.11,3670000,44634841,105,8.3,6.7,Online Multiplayer,235
+63,1062,PUBG,Nintendo,Battle Royale,Bungie,2023,1.85,1.44,0.05,0.39,3.73,94.15,36.38,57.77,3730000,47358766,60.7,7.1,8.4,Multiplayer,413
+64,1063,PUBG,PlayStation,Battle Royale,Ubisoft,2023,2.02,1.75,0.08,1.19,5.04,284.85,124.89,159.96,5040000,8383019,79.5,7.4,9.3,Co-op,310
+65,1064,PUBG,Xbox,Battle Royale,Riot Games,2023,2.95,2.94,0.2,0.71,6.8,240.34,138.57,101.77,6800000,34607468,90.8,7.4,6.7,Battle Royale,224
+66,1065,PUBG,Nintendo,Battle Royale,Ubisoft,2024,2.91,0.99,0.25,0.75,4.9,293.78,131.29,162.49,4900000,10472069,56.4,8.4,7.5,Online Multiplayer,243
+67,1066,PUBG,Mobile,Battle Royale,Valve,2024,3.07,2.95,0.2,0.52,6.74,365.58,154.73,210.85,6740000,21852451,90.6,9,8.9,Battle Royale,389
+68,1067,PUBG,PlayStation,Battle Royale,Nintendo,2024,3.38,0.55,0.77,0.47,5.17,124.16,68.72,55.44,5170000,7191538,65.5,8.3,8.7,Battle Royale,495
+69,1068,PUBG,PlayStation,Battle Royale,Activision,2024,1.75,2.91,0.28,0.86,5.8,266.76,148.19,118.57,5800000,45755365,103.8,8.1,7.4,Battle Royale,496
+70,1069,PUBG,Nintendo,Battle Royale,Rockstar Games,2024,2.24,0.86,0.55,0.42,4.07,118.43,38.74,79.69,4070000,7106406,92.4,9,6.8,Multiplayer,405
+71,1070,PUBG,Xbox,Battle Royale,Rockstar Games,2025,0.35,2.43,0.24,0.51,3.53,91.15,41.87,49.28,3530000,38478789,83.4,7.5,7,Online Multiplayer,495
+72,1071,PUBG,Mobile,Battle Royale,Microsoft,2025,2.45,1.59,0.47,0.36,4.87,221.66,97.06,124.6,4870000,45250923,6.1,9.3,9.2,Online Multiplayer,130
+73,1072,PUBG,PC,Battle Royale,Nintendo,2025,3.32,2.97,0.25,1.16,7.7,366.62,160.23,206.39,7700000,20775042,27.9,8.1,7.9,Multiplayer,245
+74,1073,PUBG,Nintendo,Battle Royale,Valve,2025,2.1,2.98,0.24,1.18,6.5,301.14,115.14,186,6500000,38478853,104.5,9.2,9.4,Online Multiplayer,431
+75,1074,PUBG,Mobile,Battle Royale,Bandai Namco,2025,3.18,1,0.64,0.77,5.59,190.58,93.57,97.01,5590000,42167300,33.8,9.1,8.8,Multiplayer,371
+76,1075,Call of Duty: Warzone,PC,FPS,CD Projekt,2021,2.33,1.07,0.36,0.74,4.5,221.82,72.54,149.28,4500000,20304527,42.6,8.2,7.1,Online Multiplayer,498
+77,1076,Call of Duty: Warzone,Xbox,FPS,Sony,2021,1.86,0.96,0.14,1.11,4.07,235.11,138.77,96.34,4070000,20306607,90.9,7.9,6.8,Single-player,122
+78,1077,Call of Duty: Warzone,PlayStation,FPS,Bandai Namco,2021,2.43,2.09,0.32,1.03,5.87,248.26,81.2,167.06,5870000,26979450,6.6,8.5,7.9,Co-op,349
+79,1078,Call of Duty: Warzone,Mobile,FPS,Bandai Namco,2021,2.31,1.24,0.54,0.62,4.71,210.92,122.96,87.96,4710000,22512128,110.3,7.6,6.7,Battle Royale,408
+80,1079,Call of Duty: Warzone,Xbox,FPS,CD Projekt,2021,1.55,0.59,0.76,0.43,3.33,132.22,43.52,88.7,3330000,36574142,20.6,8.3,8.5,Online Multiplayer,264
+81,1080,Call of Duty: Warzone,Nintendo,FPS,Capcom,2022,2.6,2.68,0.53,1.02,6.83,304.8,177.31,127.49,6830000,19273043,8.8,8,7.8,Multiplayer,487
+82,1081,Call of Duty: Warzone,Xbox,FPS,Activision,2022,3.44,1.23,0.72,0.81,6.2,139.02,53.21,85.81,6200000,8697999,114.1,9.3,6.8,Multiplayer,378
+83,1082,Call of Duty: Warzone,Nintendo,FPS,Rockstar Games,2022,0.37,1.13,0.79,0.97,3.26,91.96,50.48,41.48,3260000,37692255,28.8,7.6,9.1,Co-op,446
+84,1083,Call of Duty: Warzone,PlayStation,FPS,Bungie,2022,3.17,0.21,0.69,0.26,4.33,109.11,40.94,68.17,4330000,12210303,17.6,9.4,6.9,Co-op,454
+85,1084,Call of Duty: Warzone,PlayStation,FPS,Microsoft,2022,1.27,0.69,0.05,0.92,2.93,120.26,62.98,57.28,2930000,32460325,56.6,8,8.3,Battle Royale,307
+86,1085,Call of Duty: Warzone,PlayStation,FPS,Microsoft,2023,0.34,2.39,0.69,0.67,4.09,156.74,92.35,64.39,4090000,4581923,119.8,9.4,7.8,Single-player,301
+87,1086,Call of Duty: Warzone,Mobile,FPS,Activision,2023,3.17,1.1,0.13,0.24,4.64,208.67,99.25,109.42,4640000,48291765,42.4,9.8,8.1,Battle Royale,308
+88,1087,Call of Duty: Warzone,Nintendo,FPS,Riot Games,2023,0.53,2.16,0.68,0.82,4.19,212.68,109.8,102.88,4190000,14929953,54.5,9.5,7.7,Battle Royale,254
+89,1088,Call of Duty: Warzone,Mobile,FPS,Capcom,2023,0.51,1.39,0.54,0.51,2.95,77.01,44.43,32.58,2950000,5005240,15.5,7.2,7.8,Co-op,465
+90,1089,Call of Duty: Warzone,PlayStation,FPS,Sony,2023,0.4,2.88,0.45,0.84,4.57,166.5,93.59,72.91,4570000,28882811,104.8,9,9.4,Online Multiplayer,209
+91,1090,Call of Duty: Warzone,Xbox,FPS,Activision,2024,2.11,0.8,0.53,0.35,3.79,92.21,51.05,41.16,3790000,25166604,18.2,7.8,7.2,Battle Royale,482
+92,1091,Call of Duty: Warzone,Nintendo,FPS,Bungie,2024,2.9,1.92,0.52,0.13,5.47,312.68,171.61,141.07,5470000,18448113,8.3,7.8,8.8,Co-op,229
+93,1092,Call of Duty: Warzone,PC,FPS,Epic Games,2024,3.07,1.79,0.33,0.26,5.45,247.03,76.38,170.65,5450000,36100090,29.7,8.2,7.5,Co-op,209
+94,1093,Call of Duty: Warzone,Xbox,FPS,Bungie,2024,3.31,1.87,0.71,0.27,6.16,309.09,97.34,211.75,6160000,5974843,36.3,8.9,8,Battle Royale,262
+95,1094,Call of Duty: Warzone,Xbox,FPS,Electronic Arts,2024,2.69,0.52,0.35,0.41,3.97,187.14,83.46,103.68,3970000,45270508,40.5,7.6,9.5,Single-player,53
+96,1095,Call of Duty: Warzone,PlayStation,FPS,Ubisoft,2025,3.32,2.35,0.61,0.42,6.7,166.16,74.64,91.52,6700000,29400768,25.2,8.1,8.6,Online Multiplayer,336
+97,1096,Call of Duty: Warzone,Xbox,FPS,Activision,2025,1.51,2.28,0.35,0.61,4.75,109.79,43.25,66.54,4750000,29308780,70.9,9,7.8,Single-player,257
+98,1097,Call of Duty: Warzone,PC,FPS,Valve,2025,0.77,2.85,0.37,0.86,4.85,167.2,72.07,95.13,4850000,7604354,33,8.6,8.1,Battle Royale,495
+99,1098,Call of Duty: Warzone,Xbox,FPS,Capcom,2025,1.32,1.13,0.14,0.66,3.25,79.82,36.16,43.66,3250000,23946177,45.4,9.7,8.4,Multiplayer,170
+100,1099,Call of Duty: Warzone,PC,FPS,Epic Games,2025,1.04,0.69,0.13,0.94,2.8,64.44,37.72,26.72,2800000,42640928,61.8,9.1,8.8,Battle Royale,398
+101,1100,Call of Duty: Modern Warfare,Nintendo,FPS,CD Projekt,2021,2.3,1.95,0.69,0.79,5.73,149.2,47.82,101.38,5730000,30176080,77.6,9.2,8.3,Co-op,32
+102,1101,Call of Duty: Modern Warfare,PC,FPS,Ubisoft,2021,1.72,0.31,0.3,0.42,2.75,125.91,74.69,51.22,2750000,6559695,75.7,8.4,7.9,Online Multiplayer,50
+103,1102,Call of Duty: Modern Warfare,PC,FPS,Nintendo,2021,3.2,1.8,0.16,0.77,5.93,237.52,139.5,98.02,5930000,30734094,16.9,9.5,7.5,Single-player,32
+104,1103,Call of Duty: Modern Warfare,PlayStation,FPS,Rockstar Games,2021,1.02,1.43,0.36,0.68,3.49,91.96,37.87,54.09,3490000,19484666,49.6,9.2,8.5,Single-player,50
+105,1104,Call of Duty: Modern Warfare,Xbox,FPS,Activision,2021,1.29,1.76,0.32,0.38,3.75,202.73,119.47,83.26,3750000,40946566,105.4,7.9,8.2,Multiplayer,22
+106,1105,Call of Duty: Modern Warfare,Xbox,FPS,CD Projekt,2022,2.5,1.3,0.48,1.13,5.41,175.19,72.35,102.84,5410000,22543688,98.5,8.9,9,Online Multiplayer,5
+107,1106,Call of Duty: Modern Warfare,Mobile,FPS,Sony,2022,1.39,1.22,0.15,0.34,3.1,179.51,80.04,99.47,3100000,15703046,120,7.4,7.4,Single-player,32
+108,1107,Call of Duty: Modern Warfare,Nintendo,FPS,Bandai Namco,2022,2.64,1.67,0.53,1.06,5.9,263.86,126.43,137.43,5900000,10851727,23.7,9.3,8.8,Multiplayer,46
+109,1108,Call of Duty: Modern Warfare,Mobile,FPS,Rockstar Games,2022,1.56,2.09,0.2,0.59,4.44,139.4,73.12,66.28,4440000,30627045,31.9,7.7,9.4,Battle Royale,12
+110,1109,Call of Duty: Modern Warfare,Xbox,FPS,CD Projekt,2022,3.33,2.96,0.37,0.41,7.07,249.39,114.28,135.11,7070000,11375539,98.9,9.2,6.9,Co-op,3
+111,1110,Call of Duty: Modern Warfare,Mobile,FPS,Bandai Namco,2023,1.42,2.82,0.57,0.67,5.48,136.93,44.52,92.41,5480000,11258378,36.4,9.5,6.9,Battle Royale,5
+112,1111,Call of Duty: Modern Warfare,PlayStation,FPS,Bandai Namco,2023,1.69,1.18,0.03,0.16,3.06,122.65,45.47,77.18,3060000,5976448,48.1,7.1,9.3,Co-op,50
+113,1112,Call of Duty: Modern Warfare,PlayStation,FPS,Epic Games,2023,0.33,2.77,0.38,1.01,4.49,226.09,99.65,126.44,4490000,41795322,5.6,7.2,7.3,Multiplayer,35
+114,1113,Call of Duty: Modern Warfare,Nintendo,FPS,Sony,2023,1.6,2.37,0.2,0.23,4.4,129.97,63.9,66.07,4400000,42296109,57.6,7.3,9.2,Online Multiplayer,34
+115,1114,Call of Duty: Modern Warfare,PC,FPS,CD Projekt,2023,1.9,0.88,0.12,0.57,3.47,154.74,57.59,97.15,3470000,28455378,26.5,8.9,8.1,Co-op,4
+116,1115,Call of Duty: Modern Warfare,Nintendo,FPS,Sony,2024,1.87,2.97,0.45,0.53,5.82,225.85,110.82,115.03,5820000,25551899,34.2,7,8.9,Co-op,15
+117,1116,Call of Duty: Modern Warfare,PC,FPS,Bungie,2024,2.12,2.32,0.12,0.49,5.05,169.39,83.48,85.91,5050000,46448269,58.4,8.9,8.4,Multiplayer,4
+118,1117,Call of Duty: Modern Warfare,Mobile,FPS,Rockstar Games,2024,1.17,0.32,0.17,0.15,1.81,103.78,47.18,56.6,1810000,36942173,59.4,7.1,8.4,Co-op,22
+119,1118,Call of Duty: Modern Warfare,PC,FPS,Bandai Namco,2024,2.36,0.97,0.64,0.58,4.55,163.8,70.75,93.05,4550000,26447291,44,7.5,8.6,Co-op,33
+120,1119,Call of Duty: Modern Warfare,Xbox,FPS,Bungie,2024,0.47,1.39,0.35,1.19,3.4,92.54,35.92,56.62,3400000,7385229,14.2,8.9,7.4,Online Multiplayer,45
+121,1120,Call of Duty: Modern Warfare,Mobile,FPS,Epic Games,2025,2.48,1.18,0.04,1.06,4.76,162.33,97.31,65.02,4760000,18925098,78.5,9.2,6.7,Battle Royale,23
+122,1121,Call of Duty: Modern Warfare,Nintendo,FPS,Bungie,2025,2.67,0.65,0.03,1.03,4.38,206.4,89.05,117.35,4380000,8971153,12.7,9.2,7.6,Battle Royale,36
+123,1122,Call of Duty: Modern Warfare,PC,FPS,Microsoft,2025,0.71,1.46,0.3,0.59,3.06,70.61,24.1,46.51,3060000,25125594,50.8,8.8,7.2,Single-player,1
+124,1123,Call of Duty: Modern Warfare,PlayStation,FPS,Nintendo,2025,1.91,2.76,0.1,0.95,5.72,275.48,100.38,175.1,5720000,41562382,37.8,9.6,8,Single-player,8
+125,1124,Call of Duty: Modern Warfare,PC,FPS,Nintendo,2025,0.77,2.2,0.8,0.99,4.76,279.42,166.53,112.89,4760000,45317969,45,7.2,8.1,Co-op,10
+126,1125,God of War,PlayStation,Action-Adventure,Bungie,2021,1.39,0.83,0.79,0.97,3.98,117.29,52.57,64.72,3980000,24719355,68.7,8,8.9,Online Multiplayer,8
+127,1126,God of War,Nintendo,Action-Adventure,Activision,2021,0.42,1.31,0.58,0.63,2.94,107.11,45.29,61.82,2940000,39080920,13.5,9.7,8.4,Battle Royale,29
+128,1127,God of War,Nintendo,Action-Adventure,Valve,2021,0.62,2.52,0.45,0.75,4.34,220.09,74.55,145.54,4340000,34246617,109.7,7.2,6.9,Multiplayer,19
+129,1128,God of War,PlayStation,Action-Adventure,Epic Games,2021,1.26,2.19,0.28,1.13,4.86,271.17,150.17,121,4860000,17317837,27.6,9.7,7.3,Co-op,39
+130,1129,God of War,Nintendo,Action-Adventure,Activision,2021,1.86,0.67,0.75,0.27,3.55,164.54,84.93,79.61,3550000,41110184,43.8,9.6,6.6,Single-player,5
+131,1130,God of War,PC,Action-Adventure,CD Projekt,2022,2.74,0.94,0.18,0.73,4.59,205.28,63.45,141.83,4590000,42588264,67.7,8.8,7.4,Multiplayer,43
+132,1131,God of War,Mobile,Action-Adventure,Ubisoft,2022,1.7,2.13,0.13,0.56,4.52,174.37,70.11,104.26,4520000,10141442,40.9,9,8.7,Co-op,25
+133,1132,God of War,PlayStation,Action-Adventure,Bungie,2022,1.42,1.77,0.26,0.61,4.06,124.64,46.66,77.98,4059999,6996920,10.8,9.6,9.1,Battle Royale,15
+134,1133,God of War,PlayStation,Action-Adventure,Bandai Namco,2022,1.28,1.82,0.26,0.94,4.3,171.7,78.02,93.68,4300000,33971197,106.1,8.4,6.8,Battle Royale,32
+135,1134,God of War,Mobile,Action-Adventure,Electronic Arts,2022,0.91,1.19,0.05,0.64,2.79,154.27,76.56,77.71,2790000,32080549,37.9,7,6.8,Multiplayer,16
+136,1135,God of War,Xbox,Action-Adventure,Bungie,2023,1.53,0.33,0.05,0.72,2.63,90.74,35.08,55.66,2630000,26427430,63,9.1,7.3,Online Multiplayer,43
+137,1136,God of War,Nintendo,Action-Adventure,Activision,2023,0.62,0.47,0.3,1.19,2.58,109.17,44.72,64.45,2580000,10181618,27.9,8.4,8,Single-player,2
+138,1137,God of War,PlayStation,Action-Adventure,Capcom,2023,1.3,1.53,0.37,0.77,3.97,161.26,64.24,97.02,3970000,41642305,41.6,8.1,8.3,Co-op,37
+139,1138,God of War,Xbox,Action-Adventure,Sony,2023,2.93,1.69,0.57,0.43,5.62,295.78,121.42,174.36,5620000,45718381,17.6,8.2,7.4,Single-player,38
+140,1139,God of War,Mobile,Action-Adventure,Ubisoft,2023,3.39,2.39,0.62,0.74,7.14,348.83,165.71,183.12,7140000,11942870,65.3,9,8.8,Battle Royale,9
+141,1140,God of War,PlayStation,Action-Adventure,Rockstar Games,2024,2.09,2.16,0.16,0.59,5,183.76,77.89,105.87,5000000,14182939,52.2,9.2,9.3,Single-player,45
+142,1141,God of War,PlayStation,Action-Adventure,Sony,2024,0.88,1.11,0.53,0.68,3.2,104.16,36.66,67.5,3200000,36277551,44.4,8,8.8,Co-op,39
+143,1142,God of War,Mobile,Action-Adventure,Electronic Arts,2024,3.36,0.98,0.25,1.14,5.73,339.73,180.52,159.21,5730000,47805101,28.8,9,7.5,Co-op,35
+144,1143,God of War,Xbox,Action-Adventure,Ubisoft,2024,0.6,2.09,0.31,1.18,4.18,220.43,129.26,91.17,4179999,10329846,38.4,7.8,8.6,Co-op,28
+145,1144,God of War,Xbox,Action-Adventure,Capcom,2024,1.78,0.77,0.44,1.13,4.12,197.13,67.26,129.87,4120000,41817386,90.2,7.7,6.7,Online Multiplayer,14
+146,1145,God of War,PlayStation,Action-Adventure,Rockstar Games,2025,0.53,1.12,0.38,0.85,2.88,73.44,43.28,30.16,2880000,11099246,51.8,9.6,9.1,Battle Royale,41
+147,1146,God of War,PlayStation,Action-Adventure,Bungie,2025,3.38,1.1,0.52,1.1,6.1,143.83,67.92,75.91,6100000,36413461,89.9,9.4,6.6,Multiplayer,26
+148,1147,God of War,PlayStation,Action-Adventure,Rockstar Games,2025,3.49,1.31,0.4,1.13,6.33,370.21,213.91,156.3,6330000,3014312,6.1,8.6,6.8,Co-op,18
+149,1148,God of War,Mobile,Action-Adventure,CD Projekt,2025,1.99,1.58,0.75,1.04,5.36,207.54,74.27,133.27,5360000,8059596,43,9,8.4,Multiplayer,0
+150,1149,God of War,Xbox,Action-Adventure,Bungie,2025,1.17,2.09,0.16,0.77,4.19,190.85,80.47,110.38,4190000,29202679,64.3,7.2,8.5,Multiplayer,8
+151,1150,Minecraft,Mobile,Action-Adventure,Valve,2021,3.29,0.22,0.31,0.59,4.41,135.3,53.97,81.33,4410000,39588279,88.1,7,8.5,Multiplayer,3
+152,1151,Minecraft,PC,Action-Adventure,Nintendo,2021,1.21,1.34,0.41,1.08,4.04,194.49,76.49,118,4040000,8379637,78.5,9.6,7.6,Multiplayer,14
+153,1152,Minecraft,PlayStation,Action-Adventure,Nintendo,2021,0.71,2.29,0.49,0.56,4.05,169.98,75,94.98,4050000,36572201,97.2,9.3,8.8,Online Multiplayer,50
+154,1153,Minecraft,PC,Action-Adventure,Sony,2021,1.67,2.17,0.07,0.72,4.63,104.04,48.31,55.73,4630000,34422662,28.2,8.5,7,Online Multiplayer,28
+155,1154,Minecraft,PC,Action-Adventure,CD Projekt,2021,0.88,1.83,0.08,0.66,3.45,180.6,78.75,101.85,3450000,34943479,52.8,8.6,8.2,Co-op,46
+156,1155,Minecraft,PC,Action-Adventure,Riot Games,2022,1.04,0.21,0.18,0.18,1.61,59.49,30.35,29.14,1610000,36816867,119.3,9.6,6.7,Battle Royale,2
+157,1156,Minecraft,Xbox,Action-Adventure,Riot Games,2022,0.79,0.58,0.52,0.9,2.79,163.36,67.36,96,2790000,26167772,56.6,9.6,7.6,Single-player,43
+158,1157,Minecraft,Nintendo,Action-Adventure,Epic Games,2022,2.36,1.17,0.15,0.69,4.37,179.84,93.22,86.62,4370000,15444487,101,9.1,9.4,Battle Royale,43
+159,1158,Minecraft,Nintendo,Action-Adventure,Riot Games,2022,1.96,2.51,0.21,0.48,5.16,160.09,93.05,67.04,5160000,49155533,93,7.1,8.5,Online Multiplayer,49
+160,1159,Minecraft,PC,Action-Adventure,Electronic Arts,2022,0.88,0.48,0.04,0.76,2.16,103.96,32.71,71.25,2160000,3468676,51.3,7.7,7.2,Single-player,8
+161,1160,Minecraft,Nintendo,Action-Adventure,Ubisoft,2023,0.97,2.77,0.47,0.74,4.95,251.96,137.45,114.51,4950000,16398360,39.7,7.4,8.5,Multiplayer,26
+162,1161,Minecraft,Xbox,Action-Adventure,Ubisoft,2023,0.4,2.86,0.7,1.1,5.06,227.9,97.58,130.32,5060000,33760548,10.4,8,8.4,Battle Royale,50
+163,1162,Minecraft,Nintendo,Action-Adventure,Valve,2023,2.5,1.34,0.25,0.3,4.39,182.26,67.85,114.41,4390000,15622616,39.6,9,8.9,Single-player,35
+164,1163,Minecraft,Mobile,Action-Adventure,Riot Games,2023,2.04,0.58,0.2,0.32,3.14,144.03,83.06,60.97,3140000,25402589,15.6,9,7.1,Co-op,24
+165,1164,Minecraft,Nintendo,Action-Adventure,Microsoft,2023,0.33,0.4,0.65,0.75,2.13,99.81,36.44,63.37,2130000,14518309,105,7.9,9.4,Single-player,13
+166,1165,Minecraft,PlayStation,Action-Adventure,Capcom,2024,0.59,3,0.39,0.37,4.35,192.17,69.44,122.73,4350000,16561228,68.5,9.2,7.6,Online Multiplayer,41
+167,1166,Minecraft,Xbox,Action-Adventure,Ubisoft,2024,1.06,1.64,0.4,0.21,3.31,196.13,86.46,109.67,3310000,21990491,110.1,8,7.7,Online Multiplayer,14
+168,1167,Minecraft,PlayStation,Action-Adventure,Rockstar Games,2024,1.06,2.82,0.47,0.56,4.91,128.13,51.12,77.01,4910000,25990615,70.5,7.7,8.2,Co-op,16
+169,1168,Minecraft,Mobile,Action-Adventure,Capcom,2024,2.32,1.57,0.14,0.97,5,133.85,69.08,64.77,5000000,33270353,26.2,9.5,9.5,Single-player,33
+170,1169,Minecraft,PC,Action-Adventure,Bandai Namco,2024,2.99,2.85,0.54,0.94,7.32,267.15,147.67,119.48,7320000,16031232,12.8,7.4,7.2,Battle Royale,23
+171,1170,Minecraft,PC,Action-Adventure,Microsoft,2025,2.3,2.81,0.73,0.83,6.67,137.6,63.25,74.35,6670000,28104460,6.4,8.5,7.3,Co-op,1
+172,1171,Minecraft,Nintendo,Action-Adventure,Bandai Namco,2025,2.5,1.41,0.75,0.3,4.96,281.34,128.66,152.68,4960000,16671144,27.1,8.5,8.9,Co-op,50
+173,1172,Minecraft,Mobile,Action-Adventure,Activision,2025,1.43,1.34,0.46,1.19,4.42,128.33,64.83,63.5,4420000,5910109,80.2,9.4,8.8,Single-player,25
+174,1173,Minecraft,Mobile,Action-Adventure,Riot Games,2025,2.02,0.36,0.02,0.29,2.69,107.58,46.28,61.3,2690000,22731194,70.1,9.4,6.8,Online Multiplayer,2
+175,1174,Minecraft,PlayStation,Action-Adventure,Electronic Arts,2025,3.17,2.14,0.46,0.4,6.17,351.48,177.61,173.87,6170000,19315514,108.4,8.6,6.6,Co-op,1
+176,1175,Fortnite,PlayStation,Battle Royale,Microsoft,2021,0.68,2.5,0.66,1.12,4.96,158.58,74.4,84.18,4960000,38530319,101,8.1,9.2,Co-op,246
+177,1176,Fortnite,PlayStation,Battle Royale,Bungie,2021,3.46,2.23,0.41,1.17,7.27,161.01,69.42,91.59,7270000,5601498,44.2,9.2,9.4,Battle Royale,446
+178,1177,Fortnite,Xbox,Battle Royale,Rockstar Games,2021,2.29,2.39,0.37,0.35,5.4,227.46,93.86,133.6,5400000,12964655,83.2,8.8,6.8,Online Multiplayer,201
+179,1178,Fortnite,PlayStation,Battle Royale,Capcom,2021,0.44,0.95,0.31,0.96,2.66,69.62,29.02,40.6,2660000,24706182,17.3,7,7.4,Co-op,439
+180,1179,Fortnite,Xbox,Battle Royale,Activision,2021,0.64,0.72,0.36,0.71,2.43,88.26,27.17,61.09,2430000,24250785,68.7,8.7,8.9,Battle Royale,56
+181,1180,Fortnite,Xbox,Battle Royale,Riot Games,2022,1.48,0.44,0.72,1.1,3.74,221.13,104.28,116.85,3740000,11880517,83.8,7.5,7.3,Co-op,302
+182,1181,Fortnite,PlayStation,Battle Royale,Activision,2022,0.75,0.97,0.25,0.96,2.93,100.92,58.86,42.06,2930000,48878743,76.9,8.7,7.1,Single-player,119
+183,1182,Fortnite,Xbox,Battle Royale,Rockstar Games,2022,3.33,1.13,0.5,0.98,5.94,197.1,78.92,118.18,5940000,44190343,117,7.4,7.5,Multiplayer,295
+184,1183,Fortnite,Xbox,Battle Royale,Epic Games,2022,3.38,2.91,0.24,0.86,7.39,292.94,138.49,154.45,7390000,16768819,42.5,7.8,8.9,Co-op,108
+185,1184,Fortnite,Nintendo,Battle Royale,Electronic Arts,2022,2.15,1.73,0.55,0.71,5.14,298.74,130.99,167.75,5140000,48037708,29.1,9.2,9,Single-player,469
+186,1185,Fortnite,Mobile,Battle Royale,CD Projekt,2023,1.85,1.97,0.2,0.82,4.84,235.27,126.27,109,4840000,5463716,56.6,8.7,8.2,Online Multiplayer,309
+187,1186,Fortnite,Mobile,Battle Royale,Sony,2023,0.32,2.91,0.56,0.99,4.78,209.14,120.11,89.03,4780000,7839657,93.4,8.8,7.6,Online Multiplayer,72
+188,1187,Fortnite,Nintendo,Battle Royale,CD Projekt,2023,2.44,1.32,0.6,1.16,5.52,205.44,62.28,143.16,5520000,17863638,30.5,9.1,8.2,Online Multiplayer,163
+189,1188,Fortnite,Mobile,Battle Royale,Valve,2023,1.49,2.36,0.47,0.65,4.97,167.98,51.63,116.35,4970000,7516188,39,9.6,6.8,Multiplayer,228
+190,1189,Fortnite,Xbox,Battle Royale,Valve,2023,1.7,0.78,0.39,0.62,3.49,130.97,66.67,64.3,3490000,21901652,12.7,7.1,8.6,Single-player,484
+191,1190,Fortnite,Xbox,Battle Royale,CD Projekt,2024,0.56,2.44,0.74,0.91,4.65,188.97,87.98,100.99,4650000,22712339,69.4,9.7,7.2,Battle Royale,372
+192,1191,Fortnite,PlayStation,Battle Royale,Epic Games,2024,2.31,1.41,0.03,0.78,4.53,126.36,60.36,66,4530000,26594327,5.5,7.6,7.3,Single-player,345
+193,1192,Fortnite,PC,Battle Royale,Bungie,2024,3.08,0.72,0.27,0.6,4.67,142.41,79.58,62.83,4670000,35914355,116.1,7.9,7.7,Battle Royale,350
+194,1193,Fortnite,PC,Battle Royale,Valve,2024,1.36,1.48,0.15,0.84,3.83,199.25,114.69,84.56,3830000,40105528,14.7,7.4,6.9,Co-op,109
+195,1194,Fortnite,PlayStation,Battle Royale,Valve,2024,2.49,1.63,0.34,0.25,4.71,166.49,59.22,107.27,4710000,43147793,66.8,9.6,9.3,Multiplayer,334
+196,1195,Fortnite,PlayStation,Battle Royale,Nintendo,2025,1.15,0.72,0.68,0.78,3.33,181.89,106.51,75.38,3330000,33021554,20.7,9.3,9.4,Online Multiplayer,384
+197,1196,Fortnite,Mobile,Battle Royale,Riot Games,2025,2.46,1.36,0.67,0.64,5.13,119.56,36.97,82.59,5130000,15299484,38.6,7.8,8.1,Multiplayer,449
+198,1197,Fortnite,Mobile,Battle Royale,Microsoft,2025,2.65,2.34,0.44,0.22,5.65,138.81,73.92,64.89,5650000,25119676,67.3,9.1,8.8,Battle Royale,329
+199,1198,Fortnite,PlayStation,Battle Royale,Riot Games,2025,0.54,2.52,0.6,0.43,4.09,245.29,106.68,138.61,4090000,23892604,104.2,7.2,9.1,Single-player,447
+200,1199,Fortnite,PlayStation,Battle Royale,Electronic Arts,2025,2.88,1.85,0.29,0.88,5.9,267.33,93.51,173.82,5900000,9843900,95.3,9.3,8.9,Online Multiplayer,229
+201,1200,Red Dead Redemption 2,Nintendo,Action-Adventure,Ubisoft,2021,2.17,0.67,0.78,0.42,4.04,173.35,101.53,71.82,4040000,35021805,118.3,8.9,6.8,Battle Royale,3
+202,1201,Red Dead Redemption 2,Xbox,Action-Adventure,Bandai Namco,2021,2.36,2.16,0.11,0.26,4.89,160.8,60.18,100.62,4890000,45881332,50.2,7.4,8.4,Battle Royale,24
+203,1202,Red Dead Redemption 2,Mobile,Action-Adventure,Activision,2021,2.29,2.66,0.08,0.67,5.7,177.44,103.08,74.36,5700000,25267947,57.3,8.4,8.2,Single-player,46
+204,1203,Red Dead Redemption 2,Mobile,Action-Adventure,CD Projekt,2021,2.39,1.2,0.06,0.69,4.34,124.62,53.45,71.17,4340000,14717111,61.9,7.9,7.4,Online Multiplayer,36
+205,1204,Red Dead Redemption 2,PlayStation,Action-Adventure,Microsoft,2021,3.01,2.41,0.72,0.94,7.08,154.61,75.43,79.18,7080000,31342010,6.9,9.6,7,Battle Royale,0
+206,1205,Red Dead Redemption 2,Mobile,Action-Adventure,Electronic Arts,2022,3.49,2.75,0.71,0.43,7.38,405.73,228.42,177.31,7380000,6763940,80.3,7.7,7.6,Multiplayer,3
+207,1206,Red Dead Redemption 2,Mobile,Action-Adventure,CD Projekt,2022,1.21,2.16,0.19,0.82,4.38,210.89,63.34,147.55,4380000,32497956,14,8.7,8.1,Battle Royale,0
+208,1207,Red Dead Redemption 2,PC,Action-Adventure,Capcom,2022,1.33,0.54,0.69,0.86,3.42,133.75,49.31,84.44,3420000,6494907,89,7.3,7.4,Co-op,8
+209,1208,Red Dead Redemption 2,Mobile,Action-Adventure,Bungie,2022,2.88,2.65,0.52,0.84,6.89,156.65,73.47,83.18,6890000,41457830,79.8,8.2,8.7,Multiplayer,26
+210,1209,Red Dead Redemption 2,Nintendo,Action-Adventure,CD Projekt,2022,1.66,0.81,0.72,0.25,3.44,85.75,44.5,41.25,3440000,24091157,115.8,7.9,6.9,Co-op,41
+211,1210,Red Dead Redemption 2,PC,Action-Adventure,Electronic Arts,2023,2.03,1.88,0.49,0.96,5.36,255.24,141.5,113.74,5360000,44684836,105.7,7.6,8.3,Multiplayer,47
+212,1211,Red Dead Redemption 2,Mobile,Action-Adventure,Ubisoft,2023,2.33,2.39,0.64,0.36,5.72,202.69,75.47,127.22,5720000,43320980,73.3,8.5,9.4,Co-op,20
+213,1212,Red Dead Redemption 2,PlayStation,Action-Adventure,Riot Games,2023,3.04,1.79,0.3,0.85,5.98,302.04,177.1,124.94,5980000,5398399,6.9,7.2,7.3,Single-player,3
+214,1213,Red Dead Redemption 2,Mobile,Action-Adventure,Sony,2023,1.15,2.2,0.62,0.57,4.54,163.85,80.64,83.21,4540000,36581440,75.8,7.8,7.4,Online Multiplayer,13
+215,1214,Red Dead Redemption 2,PlayStation,Action-Adventure,Sony,2023,1.28,1.84,0.61,0.81,4.54,207.6,81.6,126,4540000,29859191,88.9,9.4,6.7,Single-player,27
+216,1215,Red Dead Redemption 2,PC,Action-Adventure,Nintendo,2024,2.22,0.35,0.54,0.82,3.93,106.21,32.27,73.94,3930000,9708127,85.7,7.5,9.4,Online Multiplayer,33
+217,1216,Red Dead Redemption 2,Xbox,Action-Adventure,Epic Games,2024,1.43,2.3,0.7,0.91,5.34,132.02,75.25,56.77,5340000,22982209,97.8,7.8,6.7,Online Multiplayer,40
+218,1217,Red Dead Redemption 2,PC,Action-Adventure,Nintendo,2024,1.7,1.21,0.4,0.72,4.03,139.87,52.67,87.2,4030000,7405831,107.8,8.9,6.8,Online Multiplayer,0
+219,1218,Red Dead Redemption 2,PC,Action-Adventure,Bandai Namco,2024,3.05,0.88,0.38,0.52,4.83,125.6,72.77,52.83,4830000,2873209,68.6,9.6,8.7,Battle Royale,14
+220,1219,Red Dead Redemption 2,Xbox,Action-Adventure,Electronic Arts,2024,1.57,2.22,0.22,0.19,4.2,146.63,66.07,80.56,4200000,4034768,25.6,9.3,9.4,Battle Royale,4
+221,1220,Red Dead Redemption 2,Mobile,Action-Adventure,Bandai Namco,2025,1.13,2.57,0.27,0.71,4.68,95.09,34.25,60.84,4680000,38336429,95.2,9.1,7.2,Co-op,37
+222,1221,Red Dead Redemption 2,Mobile,Action-Adventure,Bungie,2025,2.76,2.25,0.44,0.98,6.43,167.33,97,70.33,6430000,2104590,31.8,8,9,Single-player,21
+223,1222,Red Dead Redemption 2,PC,Action-Adventure,Bungie,2025,2.37,2.58,0.58,0.21,5.74,236.45,87.83,148.62,5740000,33519498,115.5,9.7,6.9,Co-op,5
+224,1223,Red Dead Redemption 2,PC,Action-Adventure,Electronic Arts,2025,3.16,1.66,0.56,0.51,5.89,347.41,113.07,234.34,5890000,6914064,63.1,8.8,7.7,Online Multiplayer,36
+225,1224,Red Dead Redemption 2,PC,Action-Adventure,Riot Games,2025,2.39,0.57,0.24,1.04,4.24,241.86,101.07,140.79,4240000,49848695,42.5,8.3,7.2,Multiplayer,8
+226,1225,The Legend of Zelda: Breath of the Wild,Nintendo,Action-Adventure,Activision,2021,0.71,0.66,0.38,0.55,2.3,95.31,56.17,39.14,2300000,14434231,57,8.3,9.1,Single-player,10
+227,1226,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,Bandai Namco,2021,2.53,1.89,0.18,1.04,5.64,146.26,75.08,71.18,5640000,24373492,50.6,7.1,7.4,Multiplayer,1
+228,1227,The Legend of Zelda: Breath of the Wild,Mobile,Action-Adventure,Bandai Namco,2021,1.69,2.29,0.21,0.61,4.8,250.35,85.6,164.75,4800000,1302415,12.1,9.2,7.2,Multiplayer,25
+229,1228,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,CD Projekt,2021,2.28,2.01,0.47,0.38,5.14,269.9,82.74,187.16,5140000,4826645,27.7,8.8,8.9,Single-player,21
+230,1229,The Legend of Zelda: Breath of the Wild,PC,Action-Adventure,Rockstar Games,2021,3.31,0.34,0.74,0.58,4.97,243.42,109.26,134.16,4970000,26184537,83.6,7.5,7.1,Multiplayer,17
+231,1230,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,Nintendo,2022,3.12,0.3,0.5,0.37,4.29,136.44,57.8,78.64,4290000,37456090,60.1,7.2,7.6,Battle Royale,12
+232,1231,The Legend of Zelda: Breath of the Wild,Nintendo,Action-Adventure,Electronic Arts,2022,2.28,2.45,0.64,1.19,6.56,336.37,137.15,199.22,6560000,37041971,94.9,8,8.2,Co-op,24
+233,1232,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,Epic Games,2022,0.29,1.87,0.03,0.99,3.18,99.33,53.9,45.43,3180000,32154203,65.9,9.1,9.5,Multiplayer,6
+234,1233,The Legend of Zelda: Breath of the Wild,PlayStation,Action-Adventure,CD Projekt,2022,1,1.69,0.64,0.91,4.24,214.38,125.27,89.11,4240000,39134043,102.3,9.2,7.6,Multiplayer,11
+235,1234,The Legend of Zelda: Breath of the Wild,PlayStation,Action-Adventure,Microsoft,2022,1.25,2.27,0.29,0.75,4.56,219.51,89.01,130.5,4560000,38594438,69.8,8.6,7.1,Battle Royale,34
+236,1235,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,Epic Games,2023,1.82,0.45,0.19,0.34,2.8,114.96,34.51,80.45,2800000,41713886,28.2,7.4,8.7,Co-op,3
+237,1236,The Legend of Zelda: Breath of the Wild,PC,Action-Adventure,Epic Games,2023,2.14,2.77,0.62,1.03,6.56,357.04,210,147.04,6560000,25571252,86,8.9,8.3,Co-op,19
+238,1237,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,Epic Games,2023,3.42,2.25,0.36,0.8,6.83,269.7,106.58,163.12,6830000,47958242,116.4,8.9,9.3,Co-op,14
+239,1238,The Legend of Zelda: Breath of the Wild,Nintendo,Action-Adventure,Bandai Namco,2023,0.78,1.06,0.55,0.24,2.63,129.27,75.58,53.69,2630000,38942292,50,9.8,9.4,Single-player,11
+240,1239,The Legend of Zelda: Breath of the Wild,Nintendo,Action-Adventure,Valve,2023,3.24,2.91,0.18,0.72,7.05,405.15,138.64,266.51,7050000,5721515,32.4,9.8,7,Single-player,45
+241,1240,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,Nintendo,2024,0.24,0.79,0.56,0.49,2.08,107.08,55.27,51.81,2080000,3731121,49.4,9.1,9.4,Battle Royale,31
+242,1241,The Legend of Zelda: Breath of the Wild,Mobile,Action-Adventure,Valve,2024,2,0.48,0.39,1.05,3.92,180.47,91.34,89.13,3920000,11415693,56.9,9.2,6.6,Single-player,20
+243,1242,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,Activision,2024,0.44,0.68,0.31,0.91,2.34,98,55.8,42.2,2340000,6748149,43.9,9.8,9.2,Single-player,27
+244,1243,The Legend of Zelda: Breath of the Wild,PlayStation,Action-Adventure,Microsoft,2024,3.14,0.64,0.09,0.33,4.2,115.92,59.02,56.9,4200000,48955156,111.4,8.5,8.5,Co-op,15
+245,1244,The Legend of Zelda: Breath of the Wild,PC,Action-Adventure,Rockstar Games,2024,1.5,1.74,0.4,0.16,3.8,76.58,24.99,51.59,3800000,44927425,76.9,8.3,6.8,Multiplayer,10
+246,1245,The Legend of Zelda: Breath of the Wild,Xbox,Action-Adventure,Activision,2025,1.76,0.52,0.63,0.62,3.53,196.96,74.75,122.21,3530000,43574923,67.6,7.5,9.2,Co-op,11
+247,1246,The Legend of Zelda: Breath of the Wild,Mobile,Action-Adventure,Rockstar Games,2025,1.07,1.5,0.19,0.4,3.16,70.99,37.32,33.67,3160000,45293050,16.1,8.9,8.9,Battle Royale,48
+248,1247,The Legend of Zelda: Breath of the Wild,Nintendo,Action-Adventure,Electronic Arts,2025,2.03,2.55,0.66,0.56,5.8,240.24,134.55,105.69,5800000,32364925,70.9,7.7,7.4,Battle Royale,45
+249,1248,The Legend of Zelda: Breath of the Wild,PC,Action-Adventure,Sony,2025,2.09,1.65,0.46,1.18,5.38,139.33,81.48,57.85,5380000,30634546,24.9,9.8,9.4,Multiplayer,8
+250,1249,The Legend of Zelda: Breath of the Wild,PC,Action-Adventure,Riot Games,2025,0.46,2.11,0.17,1,3.74,96.92,46.38,50.54,3740000,21958024,109.7,9.6,6.7,Battle Royale,35
+251,1250,Assassin’s Creed Valhalla,Mobile,Action-Adventure,Sony,2021,1.28,0.97,0.37,1.06,3.68,189.38,92.21,97.17,3680000,35568542,94.9,7.3,6.9,Online Multiplayer,37
+252,1251,Assassin’s Creed Valhalla,Nintendo,Action-Adventure,Bungie,2021,3.38,0.48,0.09,0.96,4.91,252.52,141.47,111.05,4910000,23576669,106,7.7,8.5,Online Multiplayer,38
+253,1252,Assassin’s Creed Valhalla,Mobile,Action-Adventure,Rockstar Games,2021,0.77,1.33,0.5,0.85,3.45,124.44,52.11,72.33,3450000,22746190,84.4,7.1,7.9,Co-op,23
+254,1253,Assassin’s Creed Valhalla,PC,Action-Adventure,Valve,2021,2.9,1.05,0.23,0.64,4.82,230.62,75.98,154.64,4820000,15797963,20.5,9.7,7.8,Co-op,17
+255,1254,Assassin’s Creed Valhalla,Mobile,Action-Adventure,Microsoft,2021,2.33,0.73,0.18,1.01,4.25,210.96,111.35,99.61,4250000,25592689,99.4,8.4,7,Co-op,45
+256,1255,Assassin’s Creed Valhalla,Nintendo,Action-Adventure,Riot Games,2022,0.65,2.58,0.7,0.13,4.06,112.5,61.86,50.64,4059999,4367317,33.7,8.3,9.3,Multiplayer,17
+257,1256,Assassin’s Creed Valhalla,Xbox,Action-Adventure,Bandai Namco,2022,1.73,1.31,0.74,0.85,4.63,137.41,61.37,76.04,4630000,30437494,25.4,9.4,8.3,Co-op,22
+258,1257,Assassin’s Creed Valhalla,PlayStation,Action-Adventure,Bandai Namco,2022,3.15,2.3,0.55,0.41,6.41,227.32,79.31,148.01,6410000,38903588,94.7,7.6,7.2,Multiplayer,43
+259,1258,Assassin’s Creed Valhalla,PlayStation,Action-Adventure,Ubisoft,2022,2.35,1.64,0.69,1.16,5.84,276.16,122.13,154.03,5840000,9379448,79.4,8.7,6.5,Co-op,38
+260,1259,Assassin’s Creed Valhalla,Xbox,Action-Adventure,Capcom,2022,3.39,2,0.34,0.51,6.24,211.84,79.57,132.27,6240000,31819573,39.7,8.5,8.4,Online Multiplayer,6
+261,1260,Assassin’s Creed Valhalla,PC,Action-Adventure,Sony,2023,3.5,2.91,0.67,0.72,7.8,341.26,131.32,209.94,7800000,46430188,17.4,7.2,9.5,Co-op,17
+262,1261,Assassin’s Creed Valhalla,Xbox,Action-Adventure,CD Projekt,2023,2.55,2.7,0.25,0.26,5.76,291.57,166.17,125.4,5760000,40767553,51.5,7.9,6.9,Single-player,41
+263,1262,Assassin’s Creed Valhalla,Mobile,Action-Adventure,Ubisoft,2023,1.06,1.37,0.32,0.14,2.89,139.65,65.86,73.79,2890000,13244990,44.5,9,8.6,Battle Royale,42
+264,1263,Assassin’s Creed Valhalla,Xbox,Action-Adventure,Sony,2023,1.19,0.68,0.53,0.71,3.11,98.75,43.57,55.18,3110000,17857831,88.4,8.6,9.2,Co-op,41
+265,1264,Assassin’s Creed Valhalla,PC,Action-Adventure,Electronic Arts,2023,1.37,2.28,0.25,0.97,4.87,161.94,61.24,100.7,4870000,20233436,58.3,7.3,6.7,Online Multiplayer,37
+266,1265,Assassin’s Creed Valhalla,Nintendo,Action-Adventure,Activision,2024,1.76,0.74,0.1,0.85,3.45,142.12,60.25,81.87,3450000,10618570,20.8,7.6,7.7,Online Multiplayer,29
+267,1266,Assassin’s Creed Valhalla,PlayStation,Action-Adventure,Valve,2024,3.05,0.7,0.07,0.47,4.29,255.11,100.52,154.59,4290000,4393226,5.5,7.8,8.8,Multiplayer,36
+268,1267,Assassin’s Creed Valhalla,PlayStation,Action-Adventure,Nintendo,2024,2.79,2.38,0.11,0.58,5.86,217.85,93.39,124.46,5860000,32537790,49.1,7.1,7.1,Co-op,0
+269,1268,Assassin’s Creed Valhalla,Xbox,Action-Adventure,Bungie,2024,2.95,0.73,0.54,0.79,5.01,150.06,76.24,73.82,5010000,23608922,40.9,7.3,8,Co-op,10
+270,1269,Assassin’s Creed Valhalla,PC,Action-Adventure,Bandai Namco,2024,0.35,2.86,0.37,0.67,4.25,174.1,74.88,99.22,4250000,46589035,119.5,8,9.2,Co-op,48
+271,1270,Assassin’s Creed Valhalla,PlayStation,Action-Adventure,Epic Games,2025,3.33,2.77,0.33,0.35,6.78,332.81,112.94,219.87,6780000,49763048,7.5,8.4,6.9,Single-player,24
+272,1271,Assassin’s Creed Valhalla,Xbox,Action-Adventure,Bungie,2025,1.96,0.34,0.8,0.83,3.93,181.34,55.48,125.86,3930000,46788322,18.3,8.2,6.9,Co-op,30
+273,1272,Assassin’s Creed Valhalla,PlayStation,Action-Adventure,Electronic Arts,2025,2.49,1.96,0.25,0.83,5.53,257.14,97.97,159.17,5530000,41143432,85.6,8.2,9.2,Online Multiplayer,46
+274,1273,Assassin’s Creed Valhalla,Nintendo,Action-Adventure,Activision,2025,1.13,2.4,0.4,0.77,4.7,240.26,132.01,108.25,4700000,14034058,46.2,8.1,7,Online Multiplayer,31
+275,1274,Assassin’s Creed Valhalla,PlayStation,Action-Adventure,Capcom,2025,3.28,1.13,0.01,0.84,5.26,296.01,162.97,133.04,5260000,45397301,61.8,9.7,8.8,Single-player,46
+276,1275,Assassin’s Creed Odyssey,PC,Action-Adventure,Ubisoft,2021,2.33,1.48,0.78,0.39,4.98,109.58,59.61,49.97,4980000,3147076,103,8,8.5,Battle Royale,47
+277,1276,Assassin’s Creed Odyssey,PC,Action-Adventure,Activision,2021,3.01,2.69,0.02,0.25,5.97,273.95,109.2,164.75,5970000,29874523,114.8,7.8,8.7,Co-op,21
+278,1277,Assassin’s Creed Odyssey,PlayStation,Action-Adventure,Activision,2021,1.52,2.89,0.22,0.52,5.15,278.24,150.24,128,5150000,44043350,106.9,7.5,6.9,Single-player,10
+279,1278,Assassin’s Creed Odyssey,PC,Action-Adventure,Riot Games,2021,3.21,1.55,0.46,0.58,5.8,257.83,137.62,120.21,5800000,41527569,8.3,8.9,9,Multiplayer,30
+280,1279,Assassin’s Creed Odyssey,Mobile,Action-Adventure,Activision,2021,3.13,1.43,0.06,0.82,5.44,111.49,62.49,49,5440000,35719933,93.3,8.6,8.2,Co-op,33
+281,1280,Assassin’s Creed Odyssey,Nintendo,Action-Adventure,Capcom,2022,2.51,0.47,0.53,0.37,3.88,131.26,66.01,65.25,3880000,26328632,22.1,9.3,9.2,Online Multiplayer,3
+282,1281,Assassin’s Creed Odyssey,PC,Action-Adventure,CD Projekt,2022,3.28,1.62,0.38,0.65,5.93,157.83,82.93,74.9,5930000,22017371,32.7,9.7,6.7,Multiplayer,35
+283,1282,Assassin’s Creed Odyssey,Mobile,Action-Adventure,Riot Games,2022,2.9,0.42,0.36,0.73,4.41,103.73,46.63,57.1,4410000,21710530,18.7,8.4,8.5,Single-player,25
+284,1283,Assassin’s Creed Odyssey,Mobile,Action-Adventure,Rockstar Games,2022,2.04,0.2,0.08,0.76,3.08,137.87,53.96,83.91,3080000,34613968,69.7,8.8,7.9,Co-op,23
+285,1284,Assassin’s Creed Odyssey,PC,Action-Adventure,Bandai Namco,2022,0.94,1.47,0.45,0.78,3.64,141.69,70.44,71.25,3640000,48544141,57,7.3,8.5,Single-player,21
+286,1285,Assassin’s Creed Odyssey,Xbox,Action-Adventure,Bandai Namco,2023,2.29,2.44,0.44,0.51,5.68,137.76,78.39,59.37,5680000,33545890,21.2,9,8.7,Single-player,16
+287,1286,Assassin’s Creed Odyssey,Nintendo,Action-Adventure,Electronic Arts,2023,0.82,2.8,0.32,0.6,4.54,232.71,119.85,112.86,4540000,7732036,92.1,7.1,8.4,Online Multiplayer,7
+288,1287,Assassin’s Creed Odyssey,Mobile,Action-Adventure,Nintendo,2023,2.37,2.88,0.12,0.65,6.02,248.11,78.05,170.06,6020000,29545412,101.5,8.4,8,Multiplayer,44
+289,1288,Assassin’s Creed Odyssey,Nintendo,Action-Adventure,Epic Games,2023,2.61,0.56,0.32,0.76,4.25,235.06,106.07,128.99,4250000,26314272,53.1,8.7,8.6,Multiplayer,17
+290,1289,Assassin’s Creed Odyssey,Mobile,Action-Adventure,Valve,2023,3.4,1.47,0.12,0.55,5.54,265.92,139.48,126.44,5540000,20559720,102,8.5,7.4,Online Multiplayer,40
+291,1290,Assassin’s Creed Odyssey,PlayStation,Action-Adventure,Electronic Arts,2024,0.89,2.2,0.55,1.11,4.75,120.21,61.68,58.53,4750000,12432808,62.9,8.9,7.5,Single-player,48
+292,1291,Assassin’s Creed Odyssey,Xbox,Action-Adventure,Sony,2024,1.79,1.8,0.54,0.56,4.69,234.1,129.32,104.78,4690000,19688301,105.9,8.2,6.5,Single-player,1
+293,1292,Assassin’s Creed Odyssey,Mobile,Action-Adventure,Epic Games,2024,0.38,0.36,0.22,0.96,1.92,113.94,57.54,56.4,1920000,10326642,101.5,8.9,7.4,Online Multiplayer,2
+294,1293,Assassin’s Creed Odyssey,Xbox,Action-Adventure,Bandai Namco,2024,1.69,1.93,0.54,0.72,4.88,141.38,69.86,71.52,4880000,26597742,32.3,9.2,8.9,Co-op,44
+295,1294,Assassin’s Creed Odyssey,PC,Action-Adventure,Riot Games,2024,1.48,2.88,0.78,0.44,5.58,234.83,71.36,163.47,5580000,17367217,28.4,9.4,9.1,Battle Royale,14
+296,1295,Assassin’s Creed Odyssey,Xbox,Action-Adventure,Bungie,2025,2.14,2.27,0.17,0.9,5.48,152.01,66.07,85.94,5480000,46312460,13.6,9.7,8.7,Single-player,24
+297,1296,Assassin’s Creed Odyssey,PC,Action-Adventure,Riot Games,2025,1.12,0.94,0.14,1.03,3.23,65.33,28.74,36.59,3230000,10888834,9.6,9.6,8.3,Online Multiplayer,42
+298,1297,Assassin’s Creed Odyssey,Xbox,Action-Adventure,Nintendo,2025,2.81,1.74,0.07,0.88,5.5,225.59,132.44,93.15,5500000,35437296,12.8,8.4,7.7,Online Multiplayer,25
+299,1298,Assassin’s Creed Odyssey,PC,Action-Adventure,Valve,2025,0.93,0.8,0.27,0.5,2.5,71.84,37.77,34.07,2500000,36101178,59.6,8.6,8.8,Single-player,7
+300,1299,Assassin’s Creed Odyssey,Xbox,Action-Adventure,Nintendo,2025,0.99,2,0.74,0.37,4.1,88.54,50.09,38.45,4099999,26093482,110.3,9.6,7.7,Online Multiplayer,46
+301,1300,FIFA 22,Xbox,Sports,Rockstar Games,2021,3.21,2.5,0.31,0.98,7,264.76,82.91,181.85,7000000,44223317,27.1,8.4,9.3,Multiplayer,49
+302,1301,FIFA 22,Nintendo,Sports,Sony,2021,0.22,0.38,0.54,0.95,2.09,114.11,48.75,65.36,2089999,7474410,28.6,9.3,9.1,Battle Royale,41
+303,1302,FIFA 22,PC,Sports,Capcom,2021,2.46,0.27,0.58,0.14,3.45,79.11,27.96,51.15,3450000,17405259,69.2,8.6,7.2,Co-op,26
+304,1303,FIFA 22,Mobile,Sports,Nintendo,2021,2.28,1.41,0.02,0.84,4.55,188.34,92.74,95.6,4550000,41996723,12.3,9.1,6.6,Single-player,22
+305,1304,FIFA 22,Nintendo,Sports,Activision,2021,1.16,2.12,0.49,0.41,4.18,238.54,98.86,139.68,4179999,44840381,8.5,7.4,7.2,Battle Royale,50
+306,1305,FIFA 22,Nintendo,Sports,Ubisoft,2022,3.37,0.6,0.55,1.11,5.63,291.64,151.3,140.34,5630000,25540364,115.1,7,9.1,Multiplayer,7
+307,1306,FIFA 22,PC,Sports,Rockstar Games,2022,2.09,1.3,0.44,0.19,4.02,114.18,59.65,54.53,4019999,49216830,44.5,8.2,8.4,Online Multiplayer,9
+308,1307,FIFA 22,PlayStation,Sports,Epic Games,2022,0.93,2.54,0.16,0.3,3.93,204.31,113.53,90.78,3930000,37332774,58,8.5,7.4,Single-player,16
+309,1308,FIFA 22,PC,Sports,Electronic Arts,2022,2.59,1.56,0.27,0.24,4.66,215.38,71.08,144.3,4660000,42075000,13,7.5,8,Co-op,39
+310,1309,FIFA 22,Xbox,Sports,Capcom,2022,2.13,1.78,0.3,0.45,4.66,173.04,52.16,120.88,4660000,17020533,95.4,9,8.4,Co-op,23
+311,1310,FIFA 22,PlayStation,Sports,CD Projekt,2023,2.62,2.66,0.38,0.49,6.15,198.15,92.24,105.91,6150000,12295735,79.2,7.2,7.3,Multiplayer,34
+312,1311,FIFA 22,PlayStation,Sports,Ubisoft,2023,2.62,1.95,0.58,1.08,6.23,336.32,164.62,171.7,6230000,39550009,71.6,9.2,7.1,Single-player,35
+313,1312,FIFA 22,Xbox,Sports,Sony,2023,3.15,1.71,0.53,0.26,5.65,201.7,114.45,87.25,5650000,40067436,89.3,7.8,7.9,Online Multiplayer,5
+314,1313,FIFA 22,Mobile,Sports,Valve,2023,1.86,2.06,0.68,0.99,5.59,249.1,87.12,161.98,5590000,35003128,21.1,7.4,8.2,Online Multiplayer,42
+315,1314,FIFA 22,PlayStation,Sports,Capcom,2023,2.62,2.83,0.04,0.94,6.43,188.21,71.39,116.82,6430000,16204727,9.9,7.6,9.2,Co-op,24
+316,1315,FIFA 22,Mobile,Sports,Nintendo,2024,3.11,0.31,0.52,0.21,4.15,243.76,119.46,124.3,4150000,18853959,101,7.7,8.1,Multiplayer,24
+317,1316,FIFA 22,Mobile,Sports,Valve,2024,2.14,2.72,0.07,0.38,5.31,312.8,114.76,198.04,5310000,27735609,45.6,9.4,8,Battle Royale,38
+318,1317,FIFA 22,PC,Sports,Sony,2024,3.11,1.43,0.19,0.67,5.4,168.65,58.2,110.45,5400000,11060073,46.7,9,6.9,Multiplayer,26
+319,1318,FIFA 22,Xbox,Sports,Capcom,2024,0.57,2.09,0.39,0.75,3.8,174.38,73.81,100.57,3800000,16852437,10,8.6,7,Online Multiplayer,2
+320,1319,FIFA 22,Nintendo,Sports,Epic Games,2024,0.38,0.92,0.15,1.15,2.6,114.33,53.63,60.7,2600000,1749569,106,9,9,Single-player,13
+321,1320,FIFA 22,Mobile,Sports,Microsoft,2025,3.48,2.63,0.14,1.01,7.26,319.68,172.11,147.57,7260000,12706038,76.7,8.4,7,Co-op,29
+322,1321,FIFA 22,Nintendo,Sports,Microsoft,2025,0.43,1.26,0.11,0.12,1.92,78.54,44.99,33.55,1920000,46427147,53.3,7.4,6.8,Battle Royale,39
+323,1322,FIFA 22,Nintendo,Sports,Rockstar Games,2025,3.1,1.69,0.6,0.2,5.59,259.24,147.92,111.32,5590000,36690869,100.2,9.5,8.8,Battle Royale,33
+324,1323,FIFA 22,Mobile,Sports,Valve,2025,3.09,2.15,0.35,1.13,6.72,263.99,140.07,123.92,6720000,24022852,72.7,9.1,8.8,Online Multiplayer,6
+325,1324,FIFA 22,Mobile,Sports,Epic Games,2025,1.04,2.34,0.73,0.19,4.3,188.91,87.49,101.42,4300000,17800999,26.7,9,8.9,Online Multiplayer,33
+326,1325,FIFA 23,PC,Sports,Sony,2021,0.22,2.03,0.55,0.45,3.25,112.1,38.84,73.26,3250000,44226520,72.3,7.7,8.1,Online Multiplayer,23
+327,1326,FIFA 23,Nintendo,Sports,Ubisoft,2021,3.47,1.31,0.17,0.71,5.66,239.43,84.67,154.76,5660000,38020151,68.8,7.7,7.4,Co-op,49
+328,1327,FIFA 23,Mobile,Sports,Capcom,2021,0.66,2.62,0.1,0.35,3.73,191.44,111.95,79.49,3730000,7229584,29.7,8.1,7.5,Online Multiplayer,39
+329,1328,FIFA 23,PC,Sports,Epic Games,2021,1.48,1.98,0.65,1.01,5.12,199,95.53,103.47,5120000,6415021,12.4,7.6,6.7,Single-player,46
+330,1329,FIFA 23,Mobile,Sports,Riot Games,2021,2.23,1.66,0.57,0.76,5.22,301.87,164.84,137.03,5220000,43469222,61.9,7,9.1,Online Multiplayer,18
+331,1330,FIFA 23,PlayStation,Sports,Rockstar Games,2022,2.79,1.63,0.56,0.78,5.76,270.5,110.34,160.16,5760000,44457589,5,7.4,9.5,Battle Royale,22
+332,1331,FIFA 23,Mobile,Sports,Riot Games,2022,2.13,1.65,0.59,0.18,4.55,107.41,41.39,66.02,4550000,38021496,110.2,8,9.4,Co-op,14
+333,1332,FIFA 23,Nintendo,Sports,Electronic Arts,2022,1.7,1.33,0.01,0.29,3.33,134.03,62.67,71.36,3330000,34267111,38.8,9.7,8.9,Co-op,34
+334,1333,FIFA 23,Nintendo,Sports,Ubisoft,2022,2.49,2.9,0.45,0.95,6.79,341.53,200.95,140.58,6790000,31292796,83.4,9.5,9.1,Battle Royale,7
+335,1334,FIFA 23,Xbox,Sports,Activision,2022,1.46,2.41,0.18,0.87,4.92,255.87,108.42,147.45,4920000,24195889,64.4,7,9,Multiplayer,18
+336,1335,FIFA 23,PC,Sports,Riot Games,2023,2.42,2.5,0.07,1.12,6.11,238.67,96.91,141.76,6110000,39001202,35.9,9.7,8.5,Multiplayer,31
+337,1336,FIFA 23,PlayStation,Sports,Electronic Arts,2023,2.63,2.64,0.17,0.32,5.76,172.73,83.87,88.86,5760000,10968685,94.6,7.3,6.7,Battle Royale,39
+338,1337,FIFA 23,PC,Sports,Bungie,2023,3.03,2.88,0.68,0.51,7.1,231.58,131.87,99.71,7100000,39055342,104.9,8.4,9.5,Online Multiplayer,17
+339,1338,FIFA 23,Mobile,Sports,Electronic Arts,2023,2.68,0.56,0.43,0.57,4.24,244.17,75.64,168.53,4240000,23806167,50.3,8.9,7,Single-player,44
+340,1339,FIFA 23,Nintendo,Sports,Nintendo,2023,1.24,0.22,0.54,0.52,2.52,60.56,24.74,35.82,2520000,17928223,26.5,7.7,7.3,Online Multiplayer,21
+341,1340,FIFA 23,Xbox,Sports,Epic Games,2024,1.85,0.79,0.56,0.51,3.71,200.98,77.15,123.83,3710000,12572161,70.7,9.7,8.6,Single-player,46
+342,1341,FIFA 23,Xbox,Sports,Bungie,2024,0.98,1.41,0.31,0.26,2.96,172.76,59.58,113.18,2960000,1153794,25.3,8.4,9.5,Online Multiplayer,34
+343,1342,FIFA 23,Xbox,Sports,Bungie,2024,1.81,0.9,0.69,0.15,3.55,85.05,29.68,55.37,3550000,14959767,98.6,8.3,8.4,Battle Royale,47
+344,1343,FIFA 23,Xbox,Sports,Ubisoft,2024,1.39,1.77,0.75,0.38,4.29,89.2,30,59.2,4290000,46106234,115.8,7.6,8.2,Online Multiplayer,11
+345,1344,FIFA 23,Xbox,Sports,Valve,2024,1.27,1.63,0.62,0.59,4.11,95.09,46.03,49.06,4110000,31621875,77.6,7.4,7,Co-op,26
+346,1345,FIFA 23,Nintendo,Sports,Microsoft,2025,1.54,2.74,0.07,0.48,4.83,157.16,77.94,79.22,4830000,48176384,35.8,8.8,7.3,Battle Royale,49
+347,1346,FIFA 23,Xbox,Sports,Capcom,2025,2.14,2.9,0.34,0.3,5.68,118.85,61.6,57.25,5680000,44927581,33.9,9.1,8.7,Multiplayer,10
+348,1347,FIFA 23,Mobile,Sports,Activision,2025,0.52,2.82,0.38,0.16,3.88,197.25,90.18,107.07,3880000,6086893,17,8.7,6.8,Battle Royale,19
+349,1348,FIFA 23,PlayStation,Sports,Electronic Arts,2025,2.63,1.44,0.11,0.68,4.86,130.37,40.49,89.88,4860000,24447210,103.9,7.9,7.9,Online Multiplayer,17
+350,1349,FIFA 23,Nintendo,Sports,Nintendo,2025,0.65,2.86,0.44,0.75,4.7,179.83,94.35,85.48,4700000,38348358,55,8.8,8.1,Co-op,30
+351,1350,EA Sports FC 24,Nintendo,Sports,Electronic Arts,2021,2.86,1.44,0.3,0.39,4.99,160.39,48.12,112.27,4990000,9646968,44.5,8.3,6.5,Battle Royale,48
+352,1351,EA Sports FC 24,Mobile,Sports,Ubisoft,2021,0.23,1.41,0.24,0.35,2.23,45.24,18.64,26.6,2230000,28131126,106.4,8.2,7.2,Battle Royale,24
+353,1352,EA Sports FC 24,PlayStation,Sports,Ubisoft,2021,0.46,1.95,0.42,0.98,3.81,169.65,86.21,83.44,3810000,18744559,37.7,9.1,8.9,Battle Royale,12
+354,1353,EA Sports FC 24,PC,Sports,Epic Games,2021,0.65,0.51,0.37,0.6,2.13,102.28,45.78,56.5,2130000,22018036,7.2,7.1,8.1,Multiplayer,6
+355,1354,EA Sports FC 24,Xbox,Sports,Ubisoft,2021,0.61,1.43,0.02,0.2,2.26,46.53,16.99,29.54,2260000,28702032,40.8,9.2,9.5,Battle Royale,44
+356,1355,EA Sports FC 24,PC,Sports,Valve,2022,0.46,2.3,0.13,0.39,3.28,117.09,54.21,62.88,3280000,12687220,27.1,9.4,9,Single-player,7
+357,1356,EA Sports FC 24,PlayStation,Sports,Riot Games,2022,2.75,1.44,0.59,0.14,4.92,189.09,100.46,88.63,4920000,35473054,81.6,7.6,7.7,Co-op,20
+358,1357,EA Sports FC 24,PlayStation,Sports,CD Projekt,2022,2.6,2.29,0.44,0.23,5.56,218.23,85.03,133.2,5560000,24687823,107.1,9.4,7.2,Single-player,15
+359,1358,EA Sports FC 24,Mobile,Sports,Valve,2022,0.25,2.42,0.47,0.54,3.68,109.38,64.61,44.77,3680000,39495418,95.1,8.3,8.3,Co-op,49
+360,1359,EA Sports FC 24,PC,Sports,Electronic Arts,2022,0.72,0.46,0.5,1.12,2.8,167.66,81.74,85.92,2800000,4511441,45.9,7.4,8.1,Single-player,8
+361,1360,EA Sports FC 24,Mobile,Sports,Electronic Arts,2023,1.25,1.76,0.52,0.48,4.01,223.24,116.08,107.16,4010000,1932964,84.3,8,6.9,Single-player,31
+362,1361,EA Sports FC 24,Mobile,Sports,Sony,2023,1.17,2.15,0.16,0.31,3.79,128.51,66.79,61.72,3790000,18976711,104.8,8.7,9.1,Multiplayer,4
+363,1362,EA Sports FC 24,Nintendo,Sports,Epic Games,2023,1.68,2.49,0.44,0.6,5.21,265.9,120.13,145.77,5210000,49734937,26.3,7.1,9.1,Online Multiplayer,15
+364,1363,EA Sports FC 24,Xbox,Sports,Capcom,2023,0.41,2.91,0.66,0.31,4.29,203.04,107.55,95.49,4290000,10843590,75.5,7.9,8.4,Single-player,6
+365,1364,EA Sports FC 24,Nintendo,Sports,CD Projekt,2023,0.42,2.54,0.11,1.06,4.13,115.98,51.68,64.3,4130000,7127241,8.7,8.8,7.7,Battle Royale,33
+366,1365,EA Sports FC 24,Nintendo,Sports,Capcom,2024,2.15,0.34,0.18,0.89,3.56,73.06,42.11,30.95,3560000,44506594,61.5,9.5,6.7,Single-player,23
+367,1366,EA Sports FC 24,Nintendo,Sports,Capcom,2024,3.3,1.36,0.3,0.88,5.84,309.2,117.42,191.78,5840000,3228186,89.4,9.3,6.7,Multiplayer,33
+368,1367,EA Sports FC 24,PC,Sports,Activision,2024,2.59,1.69,0.16,0.68,5.12,153.35,74.77,78.58,5120000,12505634,69.2,8.6,8.7,Online Multiplayer,22
+369,1368,EA Sports FC 24,Mobile,Sports,Capcom,2024,2.4,2.67,0.14,0.3,5.51,198.7,79.73,118.97,5510000,11115042,66.4,8.7,9.3,Co-op,35
+370,1369,EA Sports FC 24,Xbox,Sports,Bandai Namco,2024,1.43,2.34,0.35,0.9,5.02,222.57,104.37,118.2,5020000,14856474,48.1,8.5,8.7,Co-op,28
+371,1370,EA Sports FC 24,Mobile,Sports,Riot Games,2025,0.2,0.3,0.23,0.12,0.85,21.59,12.24,9.35,850000,940826,39.5,7.6,9.1,Single-player,49
+372,1371,EA Sports FC 24,Xbox,Sports,Sony,2025,1.89,1.8,0.46,0.2,4.35,167.1,57.96,109.14,4350000,18283055,47.2,8.6,7.2,Co-op,5
+373,1372,EA Sports FC 24,Nintendo,Sports,Riot Games,2025,2.08,0.81,0.07,0.46,3.42,134.41,60.01,74.4,3420000,46777943,85.8,9.3,6.8,Co-op,2
+374,1373,EA Sports FC 24,Nintendo,Sports,Riot Games,2025,0.46,0.36,0.62,0.48,1.92,101.16,42.99,58.17,1920000,8589337,105,7.6,8.5,Online Multiplayer,0
+375,1374,EA Sports FC 24,Mobile,Sports,Rockstar Games,2025,1.21,0.32,0.44,0.26,2.23,89.41,32.75,56.66,2230000,3890327,82.5,9.8,9.4,Online Multiplayer,36
+376,1375,Counter-Strike 2,Nintendo,FPS,Activision,2021,0.93,1.01,0.32,0.25,2.51,58.49,27.57,30.92,2510000,3809211,68,7.7,7.7,Battle Royale,446
+377,1376,Counter-Strike 2,PlayStation,FPS,Bungie,2021,0.65,1.77,0.4,0.82,3.64,101.35,49.13,52.22,3640000,49869827,65.3,7.7,7.3,Battle Royale,215
+378,1377,Counter-Strike 2,Nintendo,FPS,Activision,2021,0.57,1.36,0.3,0.31,2.54,85.8,42.61,43.19,2540000,20956046,24.5,8,9,Battle Royale,369
+379,1378,Counter-Strike 2,PlayStation,FPS,Nintendo,2021,0.35,2.49,0.17,0.51,3.52,177.09,98.43,78.66,3520000,8041139,90.1,7.7,8.4,Multiplayer,494
+380,1379,Counter-Strike 2,Xbox,FPS,Rockstar Games,2021,1.33,2.45,0.25,0.62,4.65,154.73,80.77,73.96,4650000,14718711,28.4,8.5,7.3,Battle Royale,368
+381,1380,Counter-Strike 2,PlayStation,FPS,Capcom,2022,2.51,0.25,0.47,0.83,4.06,88.26,30.99,57.27,4059999,19559826,28.1,9,7.3,Battle Royale,385
+382,1381,Counter-Strike 2,PC,FPS,Activision,2022,1.48,0.96,0.68,0.83,3.95,215.56,65.9,149.66,3950000,44081244,49.5,9.7,8,Single-player,211
+383,1382,Counter-Strike 2,Mobile,FPS,Bandai Namco,2022,2.17,0.45,0.17,1.16,3.95,167.59,86.1,81.49,3950000,3167738,33.5,8.5,7.5,Battle Royale,431
+384,1383,Counter-Strike 2,PlayStation,FPS,Rockstar Games,2022,1.34,1.19,0.5,0.36,3.39,200.45,90.28,110.17,3390000,4661400,77,9.5,9.2,Single-player,334
+385,1384,Counter-Strike 2,Xbox,FPS,Electronic Arts,2022,0.7,2.71,0.53,0.2,4.14,146.09,85.93,60.16,4139999,41600715,105.4,8.9,7.8,Online Multiplayer,128
+386,1385,Counter-Strike 2,Mobile,FPS,Ubisoft,2023,3.2,1.12,0.44,0.33,5.09,130.01,60.12,69.89,5090000,14076809,104.2,7.9,8.6,Online Multiplayer,119
+387,1386,Counter-Strike 2,Mobile,FPS,Bungie,2023,0.68,2.81,0.73,0.45,4.67,197.51,115.46,82.05,4670000,8444836,26.2,9.4,6.9,Single-player,441
+388,1387,Counter-Strike 2,Xbox,FPS,Riot Games,2023,3.37,1.05,0.6,1,6.02,273.75,142.76,130.99,6020000,10697665,94.6,7.3,7.1,Online Multiplayer,365
+389,1388,Counter-Strike 2,Xbox,FPS,Microsoft,2023,2.07,0.85,0.19,0.86,3.97,136.45,69.1,67.35,3970000,32484233,20.4,9.4,7.9,Co-op,144
+390,1389,Counter-Strike 2,Mobile,FPS,Nintendo,2023,1.76,0.66,0.19,0.55,3.16,185.66,107.24,78.42,3160000,28218915,30.6,8.9,7.1,Multiplayer,83
+391,1390,Counter-Strike 2,PlayStation,FPS,Nintendo,2024,3.06,1.57,0.27,0.6,5.5,164.29,69.24,95.05,5500000,3306913,74.9,9.3,8.7,Battle Royale,363
+392,1391,Counter-Strike 2,Nintendo,FPS,Microsoft,2024,1.97,2,0.57,0.14,4.68,114.06,49.85,64.21,4680000,3346483,105.9,7.7,8.1,Single-player,335
+393,1392,Counter-Strike 2,Mobile,FPS,Sony,2024,2.73,2.9,0.16,0.58,6.37,352.74,187.69,165.05,6370000,19687403,58.1,8.2,8.3,Single-player,403
+394,1393,Counter-Strike 2,Nintendo,FPS,Epic Games,2024,1.73,2.01,0.08,0.65,4.47,121.54,57.81,63.73,4470000,47215429,67.8,8.1,7.5,Single-player,141
+395,1394,Counter-Strike 2,Mobile,FPS,Microsoft,2024,3.16,2.71,0.71,0.2,6.78,223.49,110.53,112.96,6780000,48245926,96.6,9,6.9,Single-player,411
+396,1395,Counter-Strike 2,Mobile,FPS,CD Projekt,2025,1.4,1.67,0.31,0.97,4.35,176.03,102.96,73.07,4350000,25912692,68.3,7.1,7,Co-op,339
+397,1396,Counter-Strike 2,PlayStation,FPS,Epic Games,2025,3.07,0.7,0.57,0.56,4.9,158.67,84.19,74.48,4900000,30447883,38.2,7.5,9.2,Multiplayer,51
+398,1397,Counter-Strike 2,Nintendo,FPS,Bungie,2025,1.04,1.48,0.69,0.7,3.91,79.1,44.68,34.42,3910000,16463746,29.9,8.8,7.9,Battle Royale,90
+399,1398,Counter-Strike 2,Nintendo,FPS,Microsoft,2025,0.22,2.67,0.23,0.79,3.91,206.47,74.8,131.67,3910000,12904401,22,8.8,6.6,Single-player,391
+400,1399,Counter-Strike 2,Nintendo,FPS,Bandai Namco,2025,2.19,1.13,0.08,0.22,3.62,216.29,75.36,140.93,3620000,19584455,75.3,8.9,8.3,Online Multiplayer,140
+401,1400,Valorant,Mobile,FPS,Capcom,2021,2.11,2.81,0.08,0.43,5.43,188.65,78.04,110.61,5430000,5041033,92.2,9.4,6.7,Battle Royale,118
+402,1401,Valorant,PC,FPS,Capcom,2021,3.04,1.12,0.34,0.33,4.83,136.99,43.49,93.5,4830000,38843795,88.9,8.8,9.5,Battle Royale,420
+403,1402,Valorant,Nintendo,FPS,Bungie,2021,3.45,1,0.49,0.45,5.39,221.07,132.31,88.76,5390000,24246695,111.6,8.7,8,Battle Royale,302
+404,1403,Valorant,PlayStation,FPS,Microsoft,2021,0.97,1.01,0.16,0.23,2.37,91.47,49.3,42.17,2370000,49990664,102.5,9.2,9.5,Battle Royale,73
+405,1404,Valorant,Xbox,FPS,Valve,2021,2.05,1.99,0.02,0.32,4.38,136.94,73.54,63.4,4380000,21154266,39.5,8.5,8.8,Single-player,401
+406,1405,Valorant,Xbox,FPS,Valve,2022,1.51,1.79,0.77,1.02,5.09,141.3,77.74,63.56,5090000,45628896,60.1,8.3,6.6,Multiplayer,296
+407,1406,Valorant,PlayStation,FPS,CD Projekt,2022,1.72,2.62,0.72,0.61,5.67,298.05,172.37,125.68,5670000,4259591,101,7.8,8.7,Co-op,334
+408,1407,Valorant,Nintendo,FPS,Rockstar Games,2022,0.89,2.12,0.64,1.08,4.73,161.5,95.43,66.07,4730000,19321353,101.7,7.9,7.6,Online Multiplayer,481
+409,1408,Valorant,PlayStation,FPS,Microsoft,2022,2.2,0.72,0.1,0.96,3.98,128.68,71.72,56.96,3980000,48136557,8.6,8.2,8,Multiplayer,240
+410,1409,Valorant,Mobile,FPS,Bandai Namco,2022,3.34,0.81,0.25,0.22,4.62,237.46,126.65,110.81,4620000,6714557,56,7.1,7.9,Online Multiplayer,128
+411,1410,Valorant,PlayStation,FPS,Valve,2023,3.25,2.25,0.42,0.95,6.87,176.78,99.27,77.51,6870000,35138013,82.8,7.4,8.7,Battle Royale,248
+412,1411,Valorant,Nintendo,FPS,Activision,2023,0.21,2.81,0.55,0.75,4.32,101.45,44.64,56.81,4320000,3596387,16.9,9.1,8.7,Single-player,345
+413,1412,Valorant,Xbox,FPS,CD Projekt,2023,3.14,1.1,0.16,0.4,4.8,157.28,68,89.28,4800000,8395414,36.4,7.4,6.8,Online Multiplayer,336
+414,1413,Valorant,Nintendo,FPS,Activision,2023,0.88,1.18,0.26,0.26,2.58,124.29,47.85,76.44,2580000,16929932,24.7,7.9,9.2,Online Multiplayer,277
+415,1414,Valorant,PC,FPS,Epic Games,2023,0.3,2.73,0.05,0.52,3.6,84.4,35.24,49.16,3600000,47790112,73.6,8.7,9,Battle Royale,365
+416,1415,Valorant,Xbox,FPS,Ubisoft,2024,1.3,0.75,0.61,0.99,3.65,84.47,48.73,35.74,3650000,31752286,70.3,7.3,8.9,Battle Royale,99
+417,1416,Valorant,Mobile,FPS,Ubisoft,2024,2.46,2.19,0.38,0.35,5.38,155.76,86.97,68.79,5380000,41902282,34.7,8,7.1,Co-op,453
+418,1417,Valorant,Xbox,FPS,Nintendo,2024,1.81,0.38,0.1,0.63,2.92,157.19,60.47,96.72,2920000,23895186,74.5,7.4,6.8,Single-player,216
+419,1418,Valorant,Nintendo,FPS,CD Projekt,2024,0.43,1.05,0.37,0.75,2.6,76.81,28.66,48.15,2600000,11171670,117,8.1,7.5,Online Multiplayer,270
+420,1419,Valorant,Mobile,FPS,Microsoft,2024,2.8,1.72,0.2,0.83,5.55,128.29,74.31,53.98,5550000,39033123,101.2,7.3,8.3,Co-op,334
+421,1420,Valorant,PC,FPS,Bandai Namco,2025,1.67,1.06,0.33,0.76,3.82,181.15,86.76,94.39,3820000,25928287,42.7,8.8,6.7,Multiplayer,468
+422,1421,Valorant,PlayStation,FPS,Microsoft,2025,3.18,1.98,0.01,0.26,5.43,141.01,64.78,76.23,5430000,26671293,75.8,8.3,7.1,Co-op,203
+423,1422,Valorant,Nintendo,FPS,Bungie,2025,3.21,1.05,0.76,0.58,5.6,332.1,133.93,198.17,5600000,6491976,72,8.7,8,Multiplayer,486
+424,1423,Valorant,Xbox,FPS,Rockstar Games,2025,1.42,1.74,0.05,0.87,4.08,215.55,87.9,127.65,4080000,19438741,104.6,7.7,8.6,Battle Royale,370
+425,1424,Valorant,Xbox,FPS,Capcom,2025,1.46,1.27,0.44,0.83,4,155.98,55.6,100.38,4000000,26309737,102,8,7.8,Co-op,496
+426,1425,League of Legends,PlayStation,Strategy,Epic Games,2021,0.24,2.02,0.12,1.07,3.45,159.79,94.67,65.12,3450000,9611756,14.7,8.8,7.7,Battle Royale,453
+427,1426,League of Legends,Nintendo,Strategy,Riot Games,2021,2.26,1.47,0.35,1,5.08,179.77,66.11,113.66,5080000,29005956,74.5,8.6,9,Multiplayer,414
+428,1427,League of Legends,Nintendo,Strategy,Ubisoft,2021,1.56,1.73,0.3,1.18,4.77,203.8,104.24,99.56,4770000,8094332,71.7,9.7,6.7,Online Multiplayer,489
+429,1428,League of Legends,Xbox,Strategy,Nintendo,2021,1.91,1.67,0.49,0.37,4.44,200.81,100.23,100.58,4440000,45376847,14,8.8,8.9,Co-op,363
+430,1429,League of Legends,PC,Strategy,Valve,2021,1.97,0.23,0.37,1.1,3.67,157.66,62.98,94.68,3670000,24183693,115.5,9.2,7.4,Single-player,405
+431,1430,League of Legends,Nintendo,Strategy,Capcom,2022,1.2,2.4,0.22,0.79,4.61,198.81,93.81,105,4610000,44544881,118.9,9.3,8.4,Co-op,298
+432,1431,League of Legends,PC,Strategy,Epic Games,2022,1.87,2.58,0.23,0.25,4.93,154.01,85.84,68.17,4930000,1453147,90.3,8.7,9.2,Multiplayer,387
+433,1432,League of Legends,Mobile,Strategy,Valve,2022,2.87,0.93,0.56,0.63,4.99,259.35,144.87,114.48,4990000,23508139,118.2,9.7,8.3,Multiplayer,478
+434,1433,League of Legends,Mobile,Strategy,Bungie,2022,3.48,2.36,0.2,0.58,6.62,301.23,109.42,191.81,6620000,49782139,101.8,7.2,7.3,Single-player,76
+435,1434,League of Legends,PlayStation,Strategy,Nintendo,2022,1.52,1.04,0.6,0.93,4.09,168.92,69.92,99,4090000,47852538,49.9,7.7,8.1,Battle Royale,56
+436,1435,League of Legends,Xbox,Strategy,Bungie,2023,1.68,2.1,0.77,0.85,5.4,116.86,67.23,49.63,5400000,43276810,45.7,9.4,8.3,Co-op,221
+437,1436,League of Legends,Xbox,Strategy,Ubisoft,2023,2.85,0.91,0.47,0.61,4.84,227.54,84.77,142.77,4840000,45589764,72.7,7.5,7.5,Multiplayer,210
+438,1437,League of Legends,Nintendo,Strategy,Rockstar Games,2023,2.42,2.53,0.02,0.21,5.18,125.13,54.28,70.85,5180000,15224780,88.4,7.7,6.6,Online Multiplayer,97
+439,1438,League of Legends,PC,Strategy,Microsoft,2023,2.37,2.54,0.76,0.8,6.47,312.65,105.05,207.6,6470000,41079776,19.9,8.8,9.2,Online Multiplayer,461
+440,1439,League of Legends,PlayStation,Strategy,Activision,2023,2.5,0.91,0.38,1.13,4.92,224.11,129.27,94.84,4920000,19047786,93.5,8.9,8.5,Co-op,181
+441,1440,League of Legends,PlayStation,Strategy,Bungie,2024,0.44,2.38,0.31,0.47,3.6,80.65,47.32,33.33,3600000,18261357,25.5,7.2,9.4,Multiplayer,362
+442,1441,League of Legends,Mobile,Strategy,Epic Games,2024,2.33,0.5,0.44,0.57,3.84,171.11,56.79,114.32,3840000,30134046,87.3,7.3,6.7,Online Multiplayer,422
+443,1442,League of Legends,Xbox,Strategy,Bungie,2024,1.67,2.71,0.13,0.8,5.31,304.35,151.99,152.36,5310000,18380249,22.4,7.9,7.7,Single-player,313
+444,1443,League of Legends,Mobile,Strategy,Nintendo,2024,1.64,2.56,0.63,0.96,5.79,240.89,72.51,168.38,5790000,46755543,99.1,8.3,8.2,Co-op,220
+445,1444,League of Legends,Xbox,Strategy,Riot Games,2024,0.38,2.99,0.52,0.5,4.39,237.65,95.54,142.11,4390000,31345874,92.5,7.8,7.1,Online Multiplayer,70
+446,1445,League of Legends,Mobile,Strategy,CD Projekt,2025,0.83,2.15,0.72,0.79,4.49,154.32,50.22,104.1,4490000,42965903,55.4,7.5,6.6,Single-player,418
+447,1446,League of Legends,Nintendo,Strategy,Electronic Arts,2025,1.81,0.38,0.44,0.44,3.07,126.97,69.87,57.1,3070000,30652500,116.2,7,7.5,Co-op,453
+448,1447,League of Legends,PC,Strategy,Riot Games,2025,0.59,2.46,0.54,0.6,4.19,197.45,111.02,86.43,4190000,10496108,90.2,7.7,6.7,Multiplayer,300
+449,1448,League of Legends,PC,Strategy,Nintendo,2025,3.19,1.93,0.2,0.81,6.13,126.12,61.77,64.35,6130000,21125059,99.4,7.3,8.3,Online Multiplayer,82
+450,1449,League of Legends,PC,Strategy,Activision,2025,1.84,2.44,0.18,0.98,5.44,201.54,109.53,92.01,5440000,46026508,51.2,7.3,8.6,Online Multiplayer,120
+451,1450,Dota 2,Xbox,Strategy,Bandai Namco,2021,3.38,0.8,0.05,0.29,4.52,101.83,38.92,62.91,4520000,28360535,24.3,8,7,Multiplayer,347
+452,1451,Dota 2,PC,Strategy,Epic Games,2021,0.53,2.57,0.49,0.96,4.55,93.84,41.86,51.98,4550000,926113,5.8,9.6,8.6,Online Multiplayer,195
+453,1452,Dota 2,Mobile,Strategy,Capcom,2021,2.86,2.36,0.56,0.33,6.11,278.57,127.29,151.28,6110000,28150954,32.5,7.5,8.6,Online Multiplayer,142
+454,1453,Dota 2,Mobile,Strategy,Microsoft,2021,3.34,1.96,0.63,0.48,6.41,129.37,47.96,81.41,6410000,8385816,118.5,9.7,8.4,Online Multiplayer,309
+455,1454,Dota 2,PlayStation,Strategy,Nintendo,2021,2.74,2.05,0.23,0.31,5.33,276.44,139.76,136.68,5330000,32337306,62.2,7.4,9.3,Single-player,380
+456,1455,Dota 2,Xbox,Strategy,Ubisoft,2022,0.89,0.9,0.5,1.08,3.37,128.48,42.57,85.91,3370000,4020301,111.4,7.5,8.9,Battle Royale,313
+457,1456,Dota 2,PC,Strategy,Activision,2022,3.15,2.22,0.48,0.46,6.31,176.36,88.72,87.64,6310000,22356347,31.5,7.3,7.2,Multiplayer,427
+458,1457,Dota 2,Mobile,Strategy,Bandai Namco,2022,0.86,2.7,0.07,0.74,4.37,96.9,41.74,55.16,4370000,15006598,111.7,8.3,7.7,Multiplayer,284
+459,1458,Dota 2,PlayStation,Strategy,CD Projekt,2022,1.38,0.96,0.28,0.14,2.76,117.98,45.33,72.65,2760000,7956416,102.9,8.3,7,Co-op,162
+460,1459,Dota 2,Xbox,Strategy,Microsoft,2022,0.72,2.42,0.76,1.1,5,215.62,100.44,115.18,5000000,15915060,14.9,9.4,8,Multiplayer,352
+461,1460,Dota 2,Mobile,Strategy,Bandai Namco,2023,1.73,0.24,0.35,1.06,3.38,101.11,43.51,57.6,3380000,15425454,107.6,8.7,6.9,Online Multiplayer,52
+462,1461,Dota 2,Mobile,Strategy,Rockstar Games,2023,0.33,1.52,0.62,0.14,2.61,107.65,47.77,59.88,2610000,47251625,99.4,8.3,7.2,Online Multiplayer,435
+463,1462,Dota 2,PC,Strategy,Capcom,2023,2.61,2.86,0.11,0.43,6.01,275.89,90.28,185.61,6010000,32697688,81.9,7.5,7.9,Online Multiplayer,432
+464,1463,Dota 2,Nintendo,Strategy,Rockstar Games,2023,3.42,1.5,0.12,0.87,5.91,161.92,90.91,71.01,5910000,42564571,58.4,8.8,9.1,Single-player,247
+465,1464,Dota 2,Xbox,Strategy,Sony,2023,0.31,1.39,0.22,1.14,3.06,127.59,68.69,58.9,3060000,46447102,14.3,9.5,8.7,Single-player,313
+466,1465,Dota 2,Xbox,Strategy,Rockstar Games,2024,0.57,1.22,0.5,0.5,2.79,75.36,35.24,40.12,2790000,4996690,69.5,9.2,6.9,Co-op,172
+467,1466,Dota 2,Nintendo,Strategy,Activision,2024,2.34,2.26,0.6,1.06,6.26,301.19,158.41,142.78,6260000,15628836,41.9,9.5,8,Battle Royale,191
+468,1467,Dota 2,PC,Strategy,Activision,2024,1.43,1.47,0.41,1.01,4.32,167.64,77.04,90.6,4320000,36259324,108.4,8.3,7.6,Single-player,146
+469,1468,Dota 2,Mobile,Strategy,Activision,2024,0.46,2.71,0.24,1.15,4.56,111.15,42.55,68.6,4560000,47280388,22,7.4,7.1,Single-player,200
+470,1469,Dota 2,Mobile,Strategy,CD Projekt,2024,1.99,0.57,0.28,0.59,3.43,157.05,60.85,96.2,3430000,4724470,7.5,9.2,9,Online Multiplayer,380
+471,1470,Dota 2,Xbox,Strategy,Riot Games,2025,2.11,2.04,0.63,0.63,5.41,252.29,115.81,136.48,5410000,37307112,56.2,7.9,6.9,Co-op,137
+472,1471,Dota 2,Xbox,Strategy,Electronic Arts,2025,1.8,2.92,0.62,0.15,5.49,187.35,81.83,105.52,5490000,11664436,76.1,7.5,8.1,Multiplayer,139
+473,1472,Dota 2,PlayStation,Strategy,Epic Games,2025,0.99,0.32,0.26,0.24,1.81,55.05,19.56,35.49,1810000,38247879,86.3,8.9,9.4,Multiplayer,240
+474,1473,Dota 2,Mobile,Strategy,Sony,2025,3.42,1.69,0.11,0.13,5.35,306.25,162.48,143.77,5350000,31238593,111.7,7.4,9.4,Online Multiplayer,309
+475,1474,Dota 2,Xbox,Strategy,CD Projekt,2025,2.53,1.53,0.24,1.14,5.44,322.2,152.12,170.08,5440000,10370604,97,9,9.3,Co-op,402
+476,1475,Apex Legends,PC,Battle Royale,Capcom,2021,1.78,0.31,0.55,0.23,2.87,60.25,29.24,31.01,2870000,15288431,56.3,7.3,6.7,Multiplayer,348
+477,1476,Apex Legends,Nintendo,Battle Royale,Electronic Arts,2021,2.78,2.35,0.16,0.19,5.48,295.8,148.82,146.98,5480000,6363766,117.2,8.1,8,Online Multiplayer,359
+478,1477,Apex Legends,Nintendo,Battle Royale,Rockstar Games,2021,3.2,1.21,0.13,1.04,5.58,194.1,79.94,114.16,5580000,19602562,44.7,7.9,7.8,Online Multiplayer,94
+479,1478,Apex Legends,PlayStation,Battle Royale,Capcom,2021,3.13,2.28,0.34,0.59,6.34,168.34,87.27,81.07,6340000,28942897,88.8,8.2,9,Online Multiplayer,94
+480,1479,Apex Legends,PlayStation,Battle Royale,Electronic Arts,2021,1.2,2.97,0.42,0.47,5.06,290.07,138.42,151.65,5060000,25717659,15.2,8.1,9.2,Battle Royale,139
+481,1480,Apex Legends,Nintendo,Battle Royale,Nintendo,2022,2.54,2.31,0.12,0.3,5.27,185.88,86.65,99.23,5270000,3334202,99.6,7.8,8.3,Battle Royale,336
+482,1481,Apex Legends,Mobile,Battle Royale,Electronic Arts,2022,0.29,0.21,0.22,1.15,1.87,99.8,44.09,55.71,1870000,44376645,81.6,7.8,7,Multiplayer,64
+483,1482,Apex Legends,PC,Battle Royale,Bungie,2022,1.11,2.98,0.06,0.92,5.07,219.24,102.97,116.27,5070000,17808150,77.2,8.3,8.6,Single-player,241
+484,1483,Apex Legends,Nintendo,Battle Royale,Capcom,2022,2.1,2.57,0.14,0.16,4.97,162.95,91.82,71.13,4970000,9593076,46.1,7.1,7.6,Co-op,74
+485,1484,Apex Legends,Xbox,Battle Royale,Ubisoft,2022,1.95,2.82,0.42,0.94,6.13,167.53,55.01,112.52,6130000,11716301,67.5,9.4,9,Co-op,188
+486,1485,Apex Legends,Xbox,Battle Royale,Activision,2023,1.96,1.18,0.12,0.25,3.51,109.71,58.55,51.16,3510000,28148483,44.1,9.6,6.8,Multiplayer,307
+487,1486,Apex Legends,PlayStation,Battle Royale,Bandai Namco,2023,0.82,2.71,0.49,1.01,5.03,206.36,94.85,111.51,5030000,37484555,85.8,9.2,7.8,Single-player,109
+488,1487,Apex Legends,PlayStation,Battle Royale,Rockstar Games,2023,1.78,1.07,0.3,1,4.15,230.69,110.57,120.12,4150000,23454260,24.8,7.9,8.7,Single-player,163
+489,1488,Apex Legends,PlayStation,Battle Royale,Bandai Namco,2023,2.49,2.13,0.25,0.33,5.2,308.07,131.68,176.39,5200000,7997549,13.9,9.2,8.8,Single-player,150
+490,1489,Apex Legends,PC,Battle Royale,Rockstar Games,2023,2.82,1.64,0.06,0.23,4.75,143.07,45.76,97.31,4750000,45300966,6.2,7.3,6.9,Online Multiplayer,155
+491,1490,Apex Legends,Nintendo,Battle Royale,Electronic Arts,2024,0.81,1.18,0.08,1.03,3.1,178.79,104.53,74.26,3100000,23842915,45.5,9.4,8.8,Online Multiplayer,173
+492,1491,Apex Legends,Nintendo,Battle Royale,Microsoft,2024,0.43,2.49,0.61,0.68,4.21,204.74,120.65,84.09,4210000,12027521,108.7,8.5,9.4,Single-player,159
+493,1492,Apex Legends,Nintendo,Battle Royale,Bandai Namco,2024,2.54,1.23,0.48,0.58,4.83,281.64,99.77,181.87,4830000,24311724,117.8,8.2,8,Battle Royale,107
+494,1493,Apex Legends,Xbox,Battle Royale,Activision,2024,1.74,1.66,0.4,0.5,4.3,135.58,70.05,65.53,4300000,6019566,42.7,7.3,7.4,Online Multiplayer,426
+495,1494,Apex Legends,Xbox,Battle Royale,CD Projekt,2024,3.42,1.44,0.45,0.42,5.73,310.65,110.79,199.86,5730000,5171391,107.9,9.2,9.3,Co-op,141
+496,1495,Apex Legends,PC,Battle Royale,CD Projekt,2025,1.82,0.49,0.36,0.82,3.49,81.67,28.01,53.66,3490000,27385440,84.9,9.7,8.7,Multiplayer,83
+497,1496,Apex Legends,Xbox,Battle Royale,Electronic Arts,2025,1.32,1.87,0.79,0.24,4.22,225.87,116.9,108.97,4220000,19191048,93,9.1,8.3,Battle Royale,232
+498,1497,Apex Legends,Mobile,Battle Royale,CD Projekt,2025,2.19,1.33,0.39,0.41,4.32,219.11,72.83,146.28,4320000,17323511,61.3,7.6,9.3,Single-player,100
+499,1498,Apex Legends,PC,Battle Royale,Bandai Namco,2025,0.43,2.1,0.78,0.52,3.83,180.65,62.47,118.18,3830000,42239482,76.7,9.1,8.5,Online Multiplayer,442
+500,1499,Apex Legends,Mobile,Battle Royale,Bungie,2025,1.74,1.02,0.4,0.66,3.82,159.28,86.46,72.82,3820000,36774286,67.9,9.7,6.6,Battle Royale,500
+501,1500,Overwatch 2,PC,Action-Adventure,Riot Games,2021,1.69,2.59,0.36,0.14,4.78,129.42,64.43,64.99,4780000,20836976,106.7,7.5,7.8,Co-op,45
+502,1501,Overwatch 2,Mobile,Action-Adventure,Nintendo,2021,2.72,1.79,0.4,0.71,5.62,233.66,103.03,130.63,5620000,38232321,103.3,8.4,7.7,Battle Royale,37
+503,1502,Overwatch 2,Mobile,Action-Adventure,Microsoft,2021,2.43,2.35,0.23,0.17,5.18,225.94,76.47,149.47,5180000,25089365,45.1,9.1,6.6,Co-op,24
+504,1503,Overwatch 2,PC,Action-Adventure,Riot Games,2021,1.34,1.2,0.29,0.83,3.66,109.45,54.11,55.34,3660000,40264127,14.8,8.9,9.1,Single-player,21
+505,1504,Overwatch 2,PlayStation,Action-Adventure,Rockstar Games,2021,1.98,0.3,0.53,0.56,3.37,136.79,58.32,78.47,3370000,1869173,85,8.6,9.5,Battle Royale,36
+506,1505,Overwatch 2,Mobile,Action-Adventure,Valve,2022,2.09,2.46,0.09,0.84,5.48,183.24,82.61,100.63,5480000,45287620,44,8.7,7.6,Battle Royale,12
+507,1506,Overwatch 2,Mobile,Action-Adventure,CD Projekt,2022,3,2.4,0.67,0.69,6.76,212.9,66.91,145.99,6760000,38988322,51.2,7.6,8.7,Single-player,45
+508,1507,Overwatch 2,Nintendo,Action-Adventure,Activision,2022,2.15,0.97,0.46,0.68,4.26,157.98,63.85,94.13,4260000,5644672,79.9,7.8,8.9,Battle Royale,42
+509,1508,Overwatch 2,Nintendo,Action-Adventure,Valve,2022,0.86,1.33,0.5,0.6,3.29,166.27,58.89,107.38,3290000,1748447,77.2,8.4,7.1,Battle Royale,13
+510,1509,Overwatch 2,Mobile,Action-Adventure,Ubisoft,2022,3.29,1.69,0.5,0.95,6.43,240.15,112.83,127.32,6430000,42561049,11.9,7.6,7.9,Multiplayer,9
+511,1510,Overwatch 2,Xbox,Action-Adventure,Bandai Namco,2023,1.64,1.09,0.67,0.17,3.57,100.47,42.57,57.9,3570000,19763236,79.3,7.7,8.3,Battle Royale,15
+512,1511,Overwatch 2,PC,Action-Adventure,Epic Games,2023,0.83,0.89,0.66,0.61,2.99,126.76,54.61,72.15,2990000,43914203,109.2,7.6,7.3,Single-player,16
+513,1512,Overwatch 2,Xbox,Action-Adventure,CD Projekt,2023,2.02,2,0.04,0.89,4.95,253.88,80.38,173.5,4950000,6132416,41.1,7.8,6.7,Battle Royale,23
+514,1513,Overwatch 2,PC,Action-Adventure,Riot Games,2023,3.31,2.23,0.12,0.22,5.88,290.35,168.37,121.98,5880000,35527978,81.4,8.6,8.8,Online Multiplayer,16
+515,1514,Overwatch 2,Mobile,Action-Adventure,Activision,2023,0.99,0.54,0.65,0.46,2.64,114.5,47.74,66.76,2640000,16333536,112.6,7.6,6.8,Multiplayer,17
+516,1515,Overwatch 2,Mobile,Action-Adventure,Riot Games,2024,1.04,1.85,0.4,0.51,3.8,220.2,86.97,133.23,3800000,28939482,59.6,7.7,7.3,Multiplayer,23
+517,1516,Overwatch 2,Mobile,Action-Adventure,Capcom,2024,1.41,1.06,0.52,1.1,4.09,87.49,45.66,41.83,4090000,4168998,84.4,9.2,7.2,Online Multiplayer,24
+518,1517,Overwatch 2,Xbox,Action-Adventure,CD Projekt,2024,3.36,1.22,0.65,0.23,5.46,298.54,166.37,132.17,5460000,26569848,5.9,9.7,9.3,Co-op,19
+519,1518,Overwatch 2,PC,Action-Adventure,Bandai Namco,2024,2.7,1.03,0.69,0.28,4.7,176.5,69.74,106.76,4700000,43746931,51.7,7.1,9.1,Battle Royale,30
+520,1519,Overwatch 2,Mobile,Action-Adventure,Bandai Namco,2024,1.3,1.38,0.74,0.21,3.63,95.88,36.27,59.61,3630000,4953829,45.5,8.7,8.9,Co-op,29
+521,1520,Overwatch 2,PC,Action-Adventure,Bungie,2025,0.37,2,0.51,0.97,3.85,97.96,41.16,56.8,3850000,42664249,40.1,8.6,6.8,Multiplayer,33
+522,1521,Overwatch 2,PlayStation,Action-Adventure,Bandai Namco,2025,2.16,1.35,0.75,0.6,4.86,267.01,90.8,176.21,4860000,12141980,84.1,9.3,8.9,Multiplayer,5
+523,1522,Overwatch 2,Mobile,Action-Adventure,Valve,2025,0.8,2.65,0.76,1.07,5.28,153.01,89.42,63.59,5280000,37982312,79.4,8.8,9.2,Battle Royale,12
+524,1523,Overwatch 2,Xbox,Action-Adventure,Capcom,2025,3.01,0.34,0.5,0.76,4.61,119.72,70.32,49.4,4610000,11916753,113.9,7.3,8.7,Battle Royale,49
+525,1524,Overwatch 2,Mobile,Action-Adventure,Bandai Namco,2025,2.42,0.53,0.57,0.31,3.83,208.65,111.55,97.1,3830000,19824800,90.8,8.1,7.8,Multiplayer,38
+526,1525,Rocket League,PlayStation,Action-Adventure,Bandai Namco,2021,1.13,2.1,0.34,0.55,4.12,106.45,41.2,65.25,4120000,18069064,32.1,8.3,7.2,Online Multiplayer,43
+527,1526,Rocket League,Mobile,Action-Adventure,Activision,2021,0.23,0.57,0.27,0.86,1.93,91.63,47.1,44.53,1930000,48043487,53.7,8.7,6.7,Online Multiplayer,3
+528,1527,Rocket League,PC,Action-Adventure,Valve,2021,3.27,1.52,0.29,0.77,5.85,273.97,148.13,125.84,5850000,48118165,91,7.1,7.3,Online Multiplayer,24
+529,1528,Rocket League,Xbox,Action-Adventure,Riot Games,2021,2.42,0.57,0.71,0.15,3.85,104.62,36.72,67.9,3850000,33573920,112,9.5,6.9,Co-op,45
+530,1529,Rocket League,Nintendo,Action-Adventure,Riot Games,2021,0.67,0.53,0.04,0.24,1.48,81.2,44.7,36.5,1480000,24698933,111.5,7.8,9.1,Online Multiplayer,48
+531,1530,Rocket League,Xbox,Action-Adventure,Sony,2022,1.23,2.7,0.26,1.19,5.38,271.94,93.92,178.02,5380000,44618674,78.2,8.2,7.1,Single-player,14
+532,1531,Rocket League,PlayStation,Action-Adventure,Rockstar Games,2022,1.75,0.66,0.38,0.23,3.02,168.54,75.59,92.95,3020000,30129884,46,9,8,Battle Royale,7
+533,1532,Rocket League,PlayStation,Action-Adventure,Activision,2022,1.35,0.77,0.23,1.02,3.37,168.49,92.13,76.36,3370000,38298892,107.5,8.6,8.3,Single-player,33
+534,1533,Rocket League,Nintendo,Action-Adventure,Epic Games,2022,1.57,0.42,0.62,0.84,3.45,191.46,58.93,132.53,3450000,46222097,117.9,7.3,7.6,Single-player,20
+535,1534,Rocket League,PlayStation,Action-Adventure,Rockstar Games,2022,0.47,2.53,0.53,0.6,4.13,240.4,114.97,125.43,4130000,889591,42.9,7.1,8.4,Battle Royale,20
+536,1535,Rocket League,Nintendo,Action-Adventure,Epic Games,2023,0.9,0.34,0.52,0.46,2.22,49.33,15.85,33.48,2220000,40919100,48.9,8.1,7,Battle Royale,5
+537,1536,Rocket League,PC,Action-Adventure,Bandai Namco,2023,0.89,1.29,0.33,0.81,3.32,193.15,66.88,126.27,3320000,20535127,61.4,8.2,8.9,Co-op,43
+538,1537,Rocket League,Nintendo,Action-Adventure,Epic Games,2023,1.38,0.47,0.3,0.32,2.47,93.41,38.9,54.51,2470000,18517347,69.8,8.2,8.8,Co-op,39
+539,1538,Rocket League,PlayStation,Action-Adventure,Riot Games,2023,2.28,0.46,0.42,1.17,4.33,203.76,100.72,103.04,4330000,48391266,22.8,8.4,8.4,Online Multiplayer,5
+540,1539,Rocket League,Xbox,Action-Adventure,Nintendo,2023,1.64,2.74,0.39,0.26,5.03,126.31,72.11,54.2,5030000,17186854,65.2,7.8,6.6,Single-player,2
+541,1540,Rocket League,Nintendo,Action-Adventure,Activision,2024,1.89,1.36,0.38,0.89,4.52,237.36,96.52,140.84,4520000,39796795,14.4,8.4,6.8,Battle Royale,11
+542,1541,Rocket League,PlayStation,Action-Adventure,Bandai Namco,2024,1.5,0.43,0.7,0.43,3.06,133.07,58.08,74.99,3060000,45480378,56.7,9.3,7.5,Multiplayer,13
+543,1542,Rocket League,PlayStation,Action-Adventure,Activision,2024,2.67,1.89,0.7,0.22,5.48,226.74,68.42,158.32,5480000,8330145,6.5,8.8,7.9,Battle Royale,42
+544,1543,Rocket League,Nintendo,Action-Adventure,Capcom,2024,1.81,1.93,0.78,0.5,5.02,235.7,119.52,116.18,5020000,27007815,97.5,7.2,6.9,Multiplayer,7
+545,1544,Rocket League,PC,Action-Adventure,Capcom,2024,3.4,2.61,0.18,0.81,7,321.93,138.67,183.26,7000000,42514118,103.7,8.5,6.8,Battle Royale,9
+546,1545,Rocket League,Mobile,Action-Adventure,Riot Games,2025,0.27,0.67,0.13,0.87,1.94,113.6,50.15,63.45,1940000,30666526,72.3,7.6,8.2,Battle Royale,3
+547,1546,Rocket League,Xbox,Action-Adventure,Rockstar Games,2025,0.54,2.57,0.35,0.56,4.02,160.11,75.83,84.28,4019999,49561850,68.7,7.8,8,Battle Royale,32
+548,1547,Rocket League,Nintendo,Action-Adventure,Capcom,2025,2.22,2.1,0.66,0.64,5.62,272.97,125.15,147.82,5620000,28820245,71.3,8.5,7.3,Battle Royale,30
+549,1548,Rocket League,PC,Action-Adventure,Nintendo,2025,2.25,2.01,0.36,0.58,5.2,137.56,71.24,66.32,5200000,31990192,44.5,7.6,7.2,Co-op,38
+550,1549,Rocket League,Mobile,Action-Adventure,Epic Games,2025,3.11,2.22,0.32,0.56,6.21,357.99,177.47,180.52,6210000,24676341,96.5,9.2,9,Online Multiplayer,13
+551,1550,Gran Turismo 7,Xbox,Racing,Capcom,2021,2.67,2.07,0.11,0.32,5.17,228.67,75.52,153.15,5170000,28416237,113.5,8.4,7.2,Online Multiplayer,3
+552,1551,Gran Turismo 7,PC,Racing,Valve,2021,3.11,1.2,0.14,1.01,5.46,304.55,94.29,210.26,5460000,4772525,43.8,7.3,7.2,Online Multiplayer,14
+553,1552,Gran Turismo 7,Mobile,Racing,Ubisoft,2021,3.48,2.4,0.62,0.95,7.45,314.99,179.2,135.79,7450000,46814214,105.5,8.7,6.8,Single-player,28
+554,1553,Gran Turismo 7,Mobile,Racing,Bandai Namco,2021,2.69,2.93,0.63,0.77,7.02,381.44,126.09,255.35,7020000,38246915,9.8,7.3,8.4,Multiplayer,23
+555,1554,Gran Turismo 7,PlayStation,Racing,Capcom,2021,1.16,1.44,0.41,0.91,3.92,93.97,46.43,47.54,3920000,22955130,99.2,7.3,7.1,Battle Royale,49
+556,1555,Gran Turismo 7,PC,Racing,Electronic Arts,2022,2.95,1.53,0.24,0.29,5.01,153.51,78.99,74.52,5010000,28350756,46.5,8.9,7,Online Multiplayer,26
+557,1556,Gran Turismo 7,PlayStation,Racing,Epic Games,2022,2.85,1.36,0.33,0.6,5.14,278.05,149.7,128.35,5140000,24778266,113.5,8.2,8.8,Online Multiplayer,4
+558,1557,Gran Turismo 7,PC,Racing,Valve,2022,1.24,2.95,0.14,0.17,4.5,226.65,112.88,113.77,4500000,43548038,22.4,8.6,9.4,Online Multiplayer,18
+559,1558,Gran Turismo 7,Mobile,Racing,Riot Games,2022,3.12,2.16,0.7,0.89,6.87,223.6,90.17,133.43,6870000,19275767,108.5,8.7,6.9,Battle Royale,28
+560,1559,Gran Turismo 7,PlayStation,Racing,Sony,2022,2.26,1.93,0.36,0.48,5.03,263.94,130.55,133.39,5030000,13740293,106.3,7.2,8.1,Battle Royale,46
+561,1560,Gran Turismo 7,PlayStation,Racing,Sony,2023,3.47,0.99,0.08,0.71,5.25,214.48,113.06,101.42,5250000,11239253,7.7,9.5,8.1,Co-op,15
+562,1561,Gran Turismo 7,Xbox,Racing,Capcom,2023,1.6,1.61,0.59,1.03,4.83,146.78,66.38,80.4,4830000,8808951,10.5,8.8,6.9,Co-op,36
+563,1562,Gran Turismo 7,PC,Racing,Nintendo,2023,1.32,0.86,0.6,0.74,3.52,171.02,99.41,71.61,3520000,45162327,66.3,8.7,7.6,Co-op,42
+564,1563,Gran Turismo 7,Nintendo,Racing,CD Projekt,2023,0.66,1.26,0.59,0.22,2.73,111,39.71,71.29,2730000,24744253,57.2,7.4,7.8,Battle Royale,5
+565,1564,Gran Turismo 7,PC,Racing,Rockstar Games,2023,1.6,0.56,0.18,0.19,2.53,119.09,50.12,68.97,2530000,38011737,64.7,8.1,7.3,Battle Royale,40
+566,1565,Gran Turismo 7,Mobile,Racing,Nintendo,2024,2.47,2.85,0.59,0.56,6.47,171.54,77.49,94.05,6470000,33031988,86.8,7.4,8.6,Online Multiplayer,7
+567,1566,Gran Turismo 7,PlayStation,Racing,Nintendo,2024,1.76,2.29,0.76,0.51,5.32,308.95,148.44,160.51,5320000,27922014,17.7,8,7.4,Online Multiplayer,9
+568,1567,Gran Turismo 7,PC,Racing,Valve,2024,1.21,1.25,0.24,0.13,2.83,72.77,38.94,33.83,2830000,28803631,10.6,9.5,9.2,Multiplayer,11
+569,1568,Gran Turismo 7,Mobile,Racing,Rockstar Games,2024,0.6,1.18,0.7,0.56,3.04,130.48,61.29,69.19,3040000,23170934,94.9,8.3,8.7,Online Multiplayer,8
+570,1569,Gran Turismo 7,PlayStation,Racing,Sony,2024,2.3,2.33,0.54,0.26,5.43,266.69,87.15,179.54,5430000,42427633,81.4,8.1,7.2,Battle Royale,21
+571,1570,Gran Turismo 7,Nintendo,Racing,Rockstar Games,2025,3.36,2.69,0.59,0.81,7.45,407.05,208.48,198.57,7450000,38885920,77.5,9.2,7.4,Single-player,41
+572,1571,Gran Turismo 7,Nintendo,Racing,Activision,2025,0.84,1.93,0.47,0.16,3.4,145.55,51.93,93.62,3400000,32432792,62.8,7.1,8.5,Online Multiplayer,11
+573,1572,Gran Turismo 7,PC,Racing,Ubisoft,2025,2.8,0.89,0.57,1.08,5.34,201.69,109.33,92.36,5340000,41225337,41.8,8.6,8,Single-player,21
+574,1573,Gran Turismo 7,Mobile,Racing,Epic Games,2025,1.57,2.61,0.26,0.38,4.82,118.5,39.08,79.42,4820000,11784757,37.8,7.5,8.8,Multiplayer,19
+575,1574,Gran Turismo 7,Mobile,Racing,CD Projekt,2025,0.76,1.92,0.27,0.13,3.08,68.81,28.69,40.12,3080000,21977619,21.4,9.5,7.3,Single-player,3
+576,1575,Forza Horizon 5,PlayStation,Racing,Electronic Arts,2021,2.68,1.84,0.4,0.93,5.85,207.1,69.28,137.82,5850000,4568943,41.6,8.5,6.7,Single-player,26
+577,1576,Forza Horizon 5,PlayStation,Racing,Rockstar Games,2021,1.09,2.9,0.54,0.37,4.9,206.72,110.71,96.01,4900000,20942221,70.3,8.2,9,Online Multiplayer,13
+578,1577,Forza Horizon 5,PlayStation,Racing,Valve,2021,1.98,0.67,0.2,1.15,4,233.82,109.09,124.73,4000000,3304619,5.1,8.3,9,Co-op,41
+579,1578,Forza Horizon 5,PlayStation,Racing,Rockstar Games,2021,0.4,2.78,0.23,0.38,3.79,178.89,107.29,71.6,3790000,42926689,29.5,9.4,7.3,Multiplayer,47
+580,1579,Forza Horizon 5,Nintendo,Racing,Microsoft,2021,0.43,0.45,0.56,1.01,2.45,120.06,71.99,48.07,2450000,29488508,29.2,8.4,8.9,Co-op,40
+581,1580,Forza Horizon 5,Xbox,Racing,Bungie,2022,2.54,0.96,0.53,0.45,4.48,127.34,74.84,52.5,4480000,22542392,6.8,8.9,8.4,Single-player,38
+582,1581,Forza Horizon 5,Mobile,Racing,Rockstar Games,2022,3.17,2.08,0.34,1.08,6.67,321.04,169.75,151.29,6670000,36613390,14.3,9.5,8.5,Online Multiplayer,1
+583,1582,Forza Horizon 5,Mobile,Racing,CD Projekt,2022,0.61,2.92,0.31,0.76,4.6,163.16,90.02,73.14,4600000,47276900,118.1,7.3,7.6,Multiplayer,28
+584,1583,Forza Horizon 5,PC,Racing,Electronic Arts,2022,2.65,2.32,0.55,0.88,6.4,177.03,96.46,80.57,6400000,42458915,39.9,9,7.2,Battle Royale,23
+585,1584,Forza Horizon 5,PC,Racing,Ubisoft,2022,1.83,2.17,0.49,0.11,4.6,273.1,134.24,138.86,4600000,7945495,105,8.6,8,Online Multiplayer,12
+586,1585,Forza Horizon 5,Nintendo,Racing,CD Projekt,2023,2.45,1.78,0.06,0.24,4.53,102.39,38.69,63.7,4530000,38745562,103.4,9.5,8.7,Co-op,12
+587,1586,Forza Horizon 5,PC,Racing,Capcom,2023,2.44,1.92,0.55,1.07,5.98,120.07,51.41,68.66,5980000,45670961,113.5,7.1,9.3,Battle Royale,26
+588,1587,Forza Horizon 5,Xbox,Racing,Activision,2023,2.44,1.51,0.3,0.93,5.18,286.72,105.33,181.39,5180000,19151769,110.6,8.5,7.4,Battle Royale,12
+589,1588,Forza Horizon 5,Xbox,Racing,Activision,2023,3.1,2.46,0.79,0.35,6.7,318.8,187.24,131.56,6700000,17276153,27.6,7.9,6.7,Single-player,1
+590,1589,Forza Horizon 5,Mobile,Racing,Riot Games,2023,2.87,1.86,0.5,0.47,5.7,171.09,56.86,114.23,5700000,16496015,115.3,9.3,9,Online Multiplayer,50
+591,1590,Forza Horizon 5,PlayStation,Racing,Activision,2024,2.76,1.93,0.61,0.79,6.09,262.83,85.59,177.24,6090000,4572631,110.4,8.1,9.2,Single-player,50
+592,1591,Forza Horizon 5,PlayStation,Racing,Rockstar Games,2024,3.23,1.44,0.25,0.79,5.71,129.23,65.04,64.19,5710000,38031172,11,9.4,7.7,Online Multiplayer,48
+593,1592,Forza Horizon 5,Mobile,Racing,Electronic Arts,2024,3.05,2.4,0.5,0.6,6.55,252.62,108.23,144.39,6550000,42121635,76.2,8,9.3,Single-player,29
+594,1593,Forza Horizon 5,Nintendo,Racing,Valve,2024,2.14,0.5,0.02,0.88,3.54,154.75,85.46,69.29,3540000,38967615,19.5,8.4,7.6,Battle Royale,46
+595,1594,Forza Horizon 5,Nintendo,Racing,Nintendo,2024,0.81,0.59,0.04,0.24,1.68,72.88,33.08,39.8,1680000,44235180,91.8,7.9,9.2,Multiplayer,9
+596,1595,Forza Horizon 5,Mobile,Racing,Ubisoft,2025,2.19,1.01,0.78,0.67,4.65,215.33,73.94,141.39,4650000,16430795,63.3,9.3,9.1,Battle Royale,22
+597,1596,Forza Horizon 5,PlayStation,Racing,Electronic Arts,2025,2.31,0.76,0.06,0.31,3.44,134.26,68.14,66.12,3440000,31866843,74,7.9,8.2,Co-op,39
+598,1597,Forza Horizon 5,Xbox,Racing,Riot Games,2025,1.28,0.49,0.7,1.1,3.57,142.22,81.92,60.3,3570000,43366931,30.6,7.6,8.4,Multiplayer,30
+599,1598,Forza Horizon 5,Xbox,Racing,Bungie,2025,2.64,0.77,0.16,1.19,4.76,164.28,52.92,111.36,4760000,2514446,68.8,7.4,7.8,Online Multiplayer,48
+600,1599,Forza Horizon 5,Xbox,Racing,Rockstar Games,2025,3.42,0.76,0.23,0.34,4.75,144.78,51,93.78,4750000,37712197,33.3,7.5,7,Co-op,6
+601,1600,Elden Ring,PC,RPG,Bandai Namco,2021,2.44,1.26,0.63,0.22,4.55,261.37,102.33,159.04,4550000,16616189,47.5,8,7,Online Multiplayer,39
+602,1601,Elden Ring,Mobile,RPG,Capcom,2021,0.42,0.6,0.74,0.97,2.73,75.53,31.23,44.3,2730000,25615848,41.6,8.2,8.4,Single-player,48
+603,1602,Elden Ring,Nintendo,RPG,Microsoft,2021,0.82,1.7,0.63,0.46,3.61,79.89,43.04,36.85,3610000,8986488,102.9,9.7,9.2,Multiplayer,46
+604,1603,Elden Ring,PC,RPG,Bungie,2021,1.75,2.06,0.06,0.66,4.53,226.74,111.9,114.84,4530000,34669049,48,8.5,7,Co-op,33
+605,1604,Elden Ring,Mobile,RPG,Capcom,2021,3.35,1.53,0.47,0.8,6.15,317.49,157.13,160.36,6150000,14404929,30.2,7.6,9.1,Battle Royale,13
+606,1605,Elden Ring,Xbox,RPG,Riot Games,2022,3.13,1.8,0.75,0.51,6.19,260.12,88.52,171.6,6190000,6139033,38.9,8.5,7.2,Single-player,29
+607,1606,Elden Ring,Nintendo,RPG,Microsoft,2022,1.31,1.46,0.35,0.5,3.62,144.44,55.16,89.28,3620000,2158810,25.7,7.7,8.4,Co-op,5
+608,1607,Elden Ring,Xbox,RPG,Bandai Namco,2022,1.86,1.73,0.07,0.4,4.06,118.19,39.66,78.53,4059999,24675088,9.4,7.6,7.1,Co-op,16
+609,1608,Elden Ring,Xbox,RPG,Capcom,2022,2.89,2.11,0.23,0.88,6.11,366.11,219.49,146.62,6110000,48562385,90.1,9.6,6.5,Co-op,18
+610,1609,Elden Ring,Xbox,RPG,Bungie,2022,3.49,2.85,0.66,0.93,7.93,162.37,80.57,81.8,7930000,10518087,104.5,7.6,8.7,Multiplayer,30
+611,1610,Elden Ring,PlayStation,RPG,Sony,2023,2.14,1.75,0.38,1,5.27,177.21,57.73,119.48,5270000,13106168,54.3,9.6,7.8,Battle Royale,28
+612,1611,Elden Ring,Nintendo,RPG,Rockstar Games,2023,1.44,1.82,0.11,1.14,4.51,91.95,49.94,42.01,4510000,24300993,44.1,8.2,8.6,Battle Royale,48
+613,1612,Elden Ring,Nintendo,RPG,Ubisoft,2023,1.28,0.27,0.63,1.11,3.29,86.03,50.4,35.63,3290000,22662737,70.3,9.2,9.2,Online Multiplayer,25
+614,1613,Elden Ring,Mobile,RPG,Electronic Arts,2023,3.33,0.38,0.32,0.62,4.65,154.16,90.74,63.42,4650000,43382785,107.9,7.3,6.8,Online Multiplayer,11
+615,1614,Elden Ring,PC,RPG,Bandai Namco,2023,2.47,1.57,0.16,0.18,4.38,256.32,98.72,157.6,4380000,16139011,38.5,8.5,7.9,Co-op,33
+616,1615,Elden Ring,PC,RPG,Epic Games,2024,1.28,2.75,0.32,1.19,5.54,139.42,59.33,80.09,5540000,5114606,49.7,9.5,7.1,Multiplayer,19
+617,1616,Elden Ring,Mobile,RPG,Bandai Namco,2024,2.54,1.53,0.49,1.13,5.69,247.51,111.56,135.95,5690000,46458561,57.8,7.6,9.5,Battle Royale,4
+618,1617,Elden Ring,Mobile,RPG,Microsoft,2024,2.86,1.67,0.73,1.07,6.33,243.12,114.96,128.16,6330000,49978742,15.5,8.8,9.3,Co-op,44
+619,1618,Elden Ring,Xbox,RPG,Riot Games,2024,2.22,2.47,0.15,0.37,5.21,291.75,151.7,140.05,5210000,31224327,49.2,8.8,8.6,Single-player,25
+620,1619,Elden Ring,PC,RPG,Electronic Arts,2024,3.12,0.64,0.71,0.69,5.16,240.8,77.06,163.74,5160000,49257123,88.1,7.6,8,Online Multiplayer,7
+621,1620,Elden Ring,Xbox,RPG,Activision,2025,2.69,1.61,0.63,0.55,5.48,145.73,52.79,92.94,5480000,3495415,58.1,7.2,8.6,Battle Royale,24
+622,1621,Elden Ring,Xbox,RPG,Capcom,2025,1.52,0.74,0.04,0.38,2.68,129.62,44.19,85.43,2680000,45482774,91.1,8.4,6.7,Online Multiplayer,42
+623,1622,Elden Ring,PlayStation,RPG,Capcom,2025,3.34,0.59,0.66,1.03,5.62,150.75,46.04,104.71,5620000,7245455,25.4,7.3,8.7,Multiplayer,4
+624,1623,Elden Ring,PC,RPG,CD Projekt,2025,1.1,1.43,0.15,0.89,3.57,198.88,91.42,107.46,3570000,30166019,85.1,9.3,8.9,Single-player,24
+625,1624,Elden Ring,Xbox,RPG,Nintendo,2025,0.37,0.21,0.62,0.94,2.14,122.31,50.44,71.87,2140000,16508170,28,7,6.6,Single-player,21
+626,1625,Dark Souls III,PlayStation,RPG,CD Projekt,2021,2.41,0.82,0.71,0.98,4.92,261.83,91.74,170.09,4920000,11710351,10.1,8.4,8.9,Co-op,35
+627,1626,Dark Souls III,PlayStation,RPG,Microsoft,2021,0.88,1.72,0.75,0.23,3.58,102.21,41.6,60.61,3580000,12151545,6.7,8.8,6.5,Multiplayer,29
+628,1627,Dark Souls III,PlayStation,RPG,Activision,2021,2.37,0.98,0.5,0.15,4,221.67,93.84,127.83,4000000,40689424,62.5,9.8,8.6,Online Multiplayer,10
+629,1628,Dark Souls III,Xbox,RPG,Activision,2021,2.18,2.95,0.56,0.85,6.54,385.17,195.71,189.46,6540000,22783266,25.2,9.1,8.6,Battle Royale,4
+630,1629,Dark Souls III,Xbox,RPG,Rockstar Games,2021,2.21,1.84,0.31,0.8,5.16,151.17,71.99,79.18,5160000,1391989,31.7,8.7,9.2,Co-op,15
+631,1630,Dark Souls III,Mobile,RPG,Bungie,2022,1,0.42,0.12,0.65,2.19,61.5,25.38,36.12,2190000,43586501,9.4,9.6,8.3,Battle Royale,47
+632,1631,Dark Souls III,Xbox,RPG,Epic Games,2022,1.12,2,0.61,0.67,4.4,260.05,128.57,131.48,4400000,19857894,91.3,7.6,8.7,Co-op,15
+633,1632,Dark Souls III,PlayStation,RPG,Sony,2022,0.38,2.77,0.79,0.98,4.92,235.43,86.34,149.09,4920000,26101086,65,7.5,8.4,Single-player,31
+634,1633,Dark Souls III,PC,RPG,Electronic Arts,2022,0.37,2.98,0.75,0.24,4.34,116.95,54.34,62.61,4340000,14215262,32.2,7.2,8.7,Co-op,10
+635,1634,Dark Souls III,PlayStation,RPG,Electronic Arts,2022,1.6,1.9,0.25,0.73,4.48,263.02,94.8,168.22,4480000,32790819,14.2,9.7,7.7,Multiplayer,30
+636,1635,Dark Souls III,Mobile,RPG,Riot Games,2023,1.87,2.26,0.61,1,5.74,297,90.87,206.13,5740000,26096616,54.2,7.2,9.2,Co-op,38
+637,1636,Dark Souls III,Nintendo,RPG,Epic Games,2023,2.02,0.69,0.31,0.44,3.46,108.4,50.8,57.6,3460000,32768917,13.3,7.4,7.9,Multiplayer,12
+638,1637,Dark Souls III,PC,RPG,Rockstar Games,2023,3.04,2.25,0.31,0.55,6.15,225.29,94.26,131.03,6150000,25541330,49.2,7.9,9.5,Single-player,26
+639,1638,Dark Souls III,PC,RPG,Activision,2023,1.47,1.78,0.16,0.58,3.99,120.54,69.18,51.36,3990000,48969061,45.1,9,8.4,Co-op,44
+640,1639,Dark Souls III,PC,RPG,CD Projekt,2023,1.47,1.39,0.2,0.63,3.69,209.81,85.69,124.12,3690000,47916368,82.8,9,8.4,Co-op,38
+641,1640,Dark Souls III,Mobile,RPG,CD Projekt,2024,0.69,0.89,0.47,0.83,2.88,76.2,25.53,50.67,2880000,6694537,79.1,9.6,7.7,Online Multiplayer,5
+642,1641,Dark Souls III,Nintendo,RPG,Electronic Arts,2024,3.09,0.66,0.35,0.86,4.96,198.53,91.32,107.21,4960000,26188508,72.4,9.1,8.8,Single-player,6
+643,1642,Dark Souls III,Nintendo,RPG,Bungie,2024,2.83,2.48,0.22,0.33,5.86,292.6,149.14,143.46,5860000,930859,118.5,9.3,6.5,Single-player,49
+644,1643,Dark Souls III,Mobile,RPG,Sony,2024,1.58,1.01,0.35,0.29,3.23,88.68,30.18,58.5,3230000,33146533,25.9,9.7,7.9,Multiplayer,11
+645,1644,Dark Souls III,PlayStation,RPG,Rockstar Games,2024,2.67,2.47,0.16,1.18,6.48,355.52,153.66,201.86,6480000,42404214,17.6,8.8,6.7,Single-player,24
+646,1645,Dark Souls III,PC,RPG,Ubisoft,2025,0.41,0.28,0.2,0.63,1.52,76.64,23.21,53.43,1520000,18356376,91.5,7,8.2,Single-player,6
+647,1646,Dark Souls III,PlayStation,RPG,Sony,2025,2.81,1.25,0.42,1.16,5.64,172.77,77.02,95.75,5640000,23117698,74.5,7.9,8.5,Co-op,20
+648,1647,Dark Souls III,PlayStation,RPG,Valve,2025,2.39,1.26,0.06,0.49,4.2,139.48,46.04,93.44,4200000,31163332,105.1,8.1,9,Multiplayer,1
+649,1648,Dark Souls III,Nintendo,RPG,Activision,2025,3.07,0.98,0.56,1,5.61,194.88,94.62,100.26,5610000,44716426,105,8.4,8.5,Single-player,40
+650,1649,Dark Souls III,Xbox,RPG,Rockstar Games,2025,2.29,2.65,0.78,0.91,6.63,312.39,115.61,196.78,6630000,33016670,51,8.7,6.7,Battle Royale,30
+651,1650,Cyberpunk 2077,PC,Action-Adventure,Capcom,2021,1.47,1.9,0.57,1.06,5,275.25,147.38,127.87,5000000,48594616,63,7.4,8.9,Co-op,43
+652,1651,Cyberpunk 2077,Nintendo,Action-Adventure,Bandai Namco,2021,1.74,2.71,0.76,0.63,5.84,243.1,90.68,152.42,5840000,11937565,91.6,8.8,6.8,Battle Royale,45
+653,1652,Cyberpunk 2077,PC,Action-Adventure,Epic Games,2021,3.27,1.11,0.31,0.41,5.1,248.71,124.3,124.41,5100000,45503289,19.2,7.4,8.1,Battle Royale,5
+654,1653,Cyberpunk 2077,Xbox,Action-Adventure,Bandai Namco,2021,0.94,1.81,0.74,0.17,3.66,123.45,70.74,52.71,3660000,49892290,88.4,8.8,8.9,Battle Royale,14
+655,1654,Cyberpunk 2077,PlayStation,Action-Adventure,Ubisoft,2021,0.58,0.45,0.08,0.91,2.02,116.13,60.78,55.35,2020000,8291756,70.9,7.4,7.4,Battle Royale,36
+656,1655,Cyberpunk 2077,PC,Action-Adventure,Ubisoft,2022,0.4,1.7,0.68,1.18,3.96,129.83,53.17,76.66,3960000,46087196,112.4,7.4,8.5,Online Multiplayer,14
+657,1656,Cyberpunk 2077,PC,Action-Adventure,Riot Games,2022,0.23,2.59,0.26,1,4.08,130.04,47.55,82.49,4080000,46132747,57.4,8.7,6.9,Single-player,38
+658,1657,Cyberpunk 2077,Xbox,Action-Adventure,Ubisoft,2022,1.86,2.13,0.23,1.03,5.25,225.53,110.36,115.17,5250000,14975721,61.9,9,7.6,Co-op,9
+659,1658,Cyberpunk 2077,PlayStation,Action-Adventure,Bandai Namco,2022,2.62,2.47,0.56,0.16,5.81,317.33,112.24,205.09,5810000,33215883,88.7,7.8,8.9,Multiplayer,1
+660,1659,Cyberpunk 2077,Nintendo,Action-Adventure,Riot Games,2022,1.31,2.1,0.79,0.93,5.13,182.85,83.81,99.04,5130000,19494484,37.5,9.6,8.6,Online Multiplayer,25
+661,1660,Cyberpunk 2077,PC,Action-Adventure,Epic Games,2023,1.27,2.42,0.69,0.16,4.54,260.52,101.92,158.6,4540000,44431743,23.8,7.4,8.6,Co-op,9
+662,1661,Cyberpunk 2077,PlayStation,Action-Adventure,Electronic Arts,2023,2.85,0.75,0.52,0.5,4.62,250.61,82.85,167.76,4620000,10405634,48.3,9.8,8.5,Multiplayer,3
+663,1662,Cyberpunk 2077,PC,Action-Adventure,Valve,2023,3.41,0.7,0.05,1.18,5.34,245.66,117.43,128.23,5340000,10470251,77.1,8.1,6.6,Multiplayer,25
+664,1663,Cyberpunk 2077,Mobile,Action-Adventure,Ubisoft,2023,2.47,2.87,0.53,0.51,6.38,304.15,163.81,140.34,6380000,44692452,15.3,8.3,9,Battle Royale,17
+665,1664,Cyberpunk 2077,Mobile,Action-Adventure,Valve,2023,0.24,0.53,0.11,0.81,1.69,95.21,34.99,60.22,1690000,39882869,70.9,8.6,7.3,Single-player,50
+666,1665,Cyberpunk 2077,Nintendo,Action-Adventure,Epic Games,2024,1.47,3,0.57,0.43,5.47,136.8,54.39,82.41,5470000,48400169,109.5,9.2,7.1,Single-player,25
+667,1666,Cyberpunk 2077,Nintendo,Action-Adventure,Bandai Namco,2024,1.97,2.47,0.4,0.67,5.51,239.07,122.91,116.16,5510000,44234891,19.3,9.1,9.4,Single-player,11
+668,1667,Cyberpunk 2077,Nintendo,Action-Adventure,Capcom,2024,0.79,1.75,0.64,0.24,3.42,86.02,31.13,54.89,3420000,11318637,15.1,7.7,8.8,Single-player,7
+669,1668,Cyberpunk 2077,Nintendo,Action-Adventure,Ubisoft,2024,1.4,1.72,0.34,1.14,4.6,92.02,35.9,56.12,4600000,35359234,109,7.8,8.1,Multiplayer,36
+670,1669,Cyberpunk 2077,Mobile,Action-Adventure,Capcom,2024,1.23,2.75,0.8,0.77,5.55,224.35,113.61,110.74,5550000,44967473,99.3,7.7,7.1,Co-op,13
+671,1670,Cyberpunk 2077,PlayStation,Action-Adventure,Microsoft,2025,2.02,1.86,0.23,0.9,5.01,184.77,85.91,98.86,5010000,17993565,48.9,9.5,7.7,Single-player,16
+672,1671,Cyberpunk 2077,Mobile,Action-Adventure,Capcom,2025,0.67,0.77,0.51,0.4,2.35,106.51,52.58,53.93,2350000,48445590,47.8,8.8,9,Online Multiplayer,10
+673,1672,Cyberpunk 2077,Mobile,Action-Adventure,Bandai Namco,2025,0.71,2.98,0.35,0.13,4.17,184.08,59.51,124.57,4170000,8863188,66.1,8.9,7.7,Co-op,40
+674,1673,Cyberpunk 2077,PC,Action-Adventure,Valve,2025,3.2,2.38,0.13,0.98,6.69,207.03,68.19,138.84,6690000,15413305,48.5,7.3,9.3,Multiplayer,33
+675,1674,Cyberpunk 2077,Xbox,Action-Adventure,Microsoft,2025,2.91,1.57,0.43,0.87,5.78,315.68,146.94,168.74,5780000,41266416,16.4,7.1,7.5,Battle Royale,11
+676,1675,Hogwarts Legacy,Xbox,RPG,Bungie,2021,2.65,2.91,0.43,0.75,6.74,363.86,161.21,202.65,6740000,9061225,34.8,8.9,8.6,Multiplayer,9
+677,1676,Hogwarts Legacy,Mobile,RPG,Microsoft,2021,2.63,0.35,0.58,1.17,4.73,228.46,85.61,142.85,4730000,41349366,53.1,8.3,7.8,Co-op,29
+678,1677,Hogwarts Legacy,Nintendo,RPG,Ubisoft,2021,1.11,1.4,0.75,1.07,4.33,227.59,89.11,138.48,4330000,6334597,114,8.1,7.4,Single-player,40
+679,1678,Hogwarts Legacy,PC,RPG,Activision,2021,2.61,2.85,0.14,0.16,5.76,286.48,133.57,152.91,5760000,33574639,98,7,9.3,Online Multiplayer,46
+680,1679,Hogwarts Legacy,PlayStation,RPG,Nintendo,2021,1.84,2.12,0.54,0.69,5.19,129.69,39.45,90.24,5190000,13263032,109.8,9.1,8.6,Online Multiplayer,47
+681,1680,Hogwarts Legacy,Xbox,RPG,Electronic Arts,2022,3.48,2.05,0.74,1.2,7.47,431.75,218.13,213.62,7470000,3342461,74.8,9.7,8.5,Online Multiplayer,14
+682,1681,Hogwarts Legacy,PlayStation,RPG,Activision,2022,1.41,0.57,0.29,0.16,2.43,96.76,33.98,62.78,2430000,8098972,43.9,8.9,9,Single-player,18
+683,1682,Hogwarts Legacy,Xbox,RPG,Nintendo,2022,1.17,0.8,0.59,0.73,3.29,94.42,36.96,57.46,3290000,43649230,64.3,9.5,9.3,Online Multiplayer,31
+684,1683,Hogwarts Legacy,PC,RPG,Valve,2022,0.22,1.49,0.25,0.22,2.18,74.1,38.29,35.81,2180000,27482332,45.8,7.3,8,Single-player,33
+685,1684,Hogwarts Legacy,Nintendo,RPG,Epic Games,2022,1.56,2.76,0.02,0.95,5.29,158.73,70.03,88.7,5290000,25619483,39.4,8.2,7,Co-op,6
+686,1685,Hogwarts Legacy,Mobile,RPG,CD Projekt,2023,2.97,0.65,0.29,0.58,4.49,154.32,86.6,67.72,4490000,13818735,17.7,7.8,6.9,Battle Royale,47
+687,1686,Hogwarts Legacy,Xbox,RPG,Rockstar Games,2023,0.73,0.76,0.39,0.83,2.71,83.01,35.39,47.62,2710000,37418174,62,8.9,6.9,Battle Royale,32
+688,1687,Hogwarts Legacy,Mobile,RPG,Epic Games,2023,0.56,0.5,0.03,0.27,1.36,54.4,28.84,25.56,1360000,16371577,11,9.3,7.8,Online Multiplayer,47
+689,1688,Hogwarts Legacy,PC,RPG,Riot Games,2023,1.78,0.99,0.08,0.57,3.42,152.89,79.32,73.57,3420000,13039978,33.7,9.1,9.1,Multiplayer,42
+690,1689,Hogwarts Legacy,Mobile,RPG,Electronic Arts,2023,1.76,2.39,0.09,0.9,5.14,228.44,81.46,146.98,5140000,40174505,77.3,7.4,6.9,Battle Royale,2
+691,1690,Hogwarts Legacy,Xbox,RPG,Electronic Arts,2024,3.27,1.39,0.5,0.2,5.36,118.12,49.87,68.25,5360000,21065239,85.5,9.7,7.2,Battle Royale,30
+692,1691,Hogwarts Legacy,PC,RPG,Sony,2024,1.61,0.34,0.1,0.5,2.55,147.19,75.58,71.61,2550000,17073784,41.8,7.1,6.6,Single-player,42
+693,1692,Hogwarts Legacy,Xbox,RPG,Electronic Arts,2024,1.14,0.98,0.49,0.57,3.18,95.69,42.81,52.88,3180000,22933295,40,7.3,6.5,Online Multiplayer,49
+694,1693,Hogwarts Legacy,PlayStation,RPG,Valve,2024,1.39,2.47,0.6,0.75,5.21,230.22,85.52,144.7,5210000,19018486,29.2,8.1,9.2,Multiplayer,40
+695,1694,Hogwarts Legacy,Nintendo,RPG,Activision,2024,0.34,2.91,0.71,1,4.96,137.48,59.63,77.85,4960000,7119444,13.6,8.5,7.5,Battle Royale,48
+696,1695,Hogwarts Legacy,PlayStation,RPG,Sony,2025,2.58,0.32,0.16,0.71,3.77,113.48,63.9,49.58,3770000,38104186,117.1,9.5,7.8,Single-player,27
+697,1696,Hogwarts Legacy,PC,RPG,Nintendo,2025,1.58,2.81,0.41,0.12,4.92,216.31,110.1,106.21,4920000,9152630,38.3,9.7,6.7,Multiplayer,47
+698,1697,Hogwarts Legacy,Mobile,RPG,Nintendo,2025,2.46,2.64,0.78,0.28,6.16,308.18,127.97,180.21,6160000,26689026,51.1,7.8,7.1,Multiplayer,36
+699,1698,Hogwarts Legacy,PlayStation,RPG,Microsoft,2025,2.5,2.66,0.63,0.6,6.39,308.7,141.24,167.46,6390000,20861511,103,7.8,7.3,Single-player,10
+700,1699,Hogwarts Legacy,PlayStation,RPG,Rockstar Games,2025,1.96,1.02,0.52,1.14,4.64,144.35,49.06,95.29,4640000,3957446,78.9,7.7,9,Online Multiplayer,7
+701,1700,Genshin Impact,PC,RPG,CD Projekt,2021,1.35,1.89,0.3,0.19,3.73,179.85,83.59,96.26,3730000,48957941,20.4,9.5,7.4,Single-player,40
+702,1701,Genshin Impact,PC,RPG,Bandai Namco,2021,1.37,2.25,0.23,0.38,4.23,87.25,43.38,43.87,4230000,39641997,17.2,9.1,7.6,Co-op,40
+703,1702,Genshin Impact,Nintendo,RPG,Sony,2021,0.88,1.44,0.27,0.32,2.91,131.51,73.31,58.2,2910000,27039100,22.9,7.6,8.7,Co-op,9
+704,1703,Genshin Impact,Mobile,RPG,Activision,2021,1.84,1.49,0.65,0.29,4.27,182.7,106.52,76.18,4270000,12606884,79.5,7.1,7,Multiplayer,25
+705,1704,Genshin Impact,Nintendo,RPG,Electronic Arts,2021,0.43,0.4,0.2,1.1,2.13,125.28,41.35,83.93,2130000,35851510,20.8,9.1,6.5,Single-player,24
+706,1705,Genshin Impact,Mobile,RPG,Rockstar Games,2022,0.56,0.24,0.67,1.13,2.6,65.75,34.92,30.83,2600000,18462122,21.4,8.8,6.5,Single-player,50
+707,1706,Genshin Impact,PC,RPG,Sony,2022,2.63,1.15,0.57,0.32,4.67,183.14,85.87,97.27,4670000,30318226,98.8,7.9,7.9,Multiplayer,3
+708,1707,Genshin Impact,Nintendo,RPG,Capcom,2022,1.08,1.72,0.03,0.15,2.98,124.52,41.19,83.33,2980000,28369282,21.3,9.6,6.6,Battle Royale,24
+709,1708,Genshin Impact,PlayStation,RPG,Valve,2022,2.36,0.83,0.7,0.52,4.41,244.18,133.53,110.65,4410000,8043618,61.6,9.8,7.2,Co-op,22
+710,1709,Genshin Impact,PC,RPG,Microsoft,2022,1.3,1.21,0.74,0.19,3.44,74.76,25.82,48.94,3440000,29264765,66,8.7,8.5,Multiplayer,42
+711,1710,Genshin Impact,Xbox,RPG,Microsoft,2023,2.9,1.18,0.09,1.11,5.28,245.36,142.28,103.08,5280000,48234983,96.8,9.2,9.1,Multiplayer,49
+712,1711,Genshin Impact,PlayStation,RPG,Valve,2023,0.69,1.45,0.64,1.17,3.95,207.71,69.36,138.35,3950000,29185895,115.4,7.8,6.8,Multiplayer,11
+713,1712,Genshin Impact,Mobile,RPG,Valve,2023,1.25,1.39,0.56,0.56,3.76,194.54,77.82,116.72,3760000,44386124,111,8.1,8.1,Online Multiplayer,34
+714,1713,Genshin Impact,Mobile,RPG,Sony,2023,1.97,0.84,0.08,0.89,3.78,155.27,82.76,72.51,3780000,15219254,85.9,7.7,6.5,Single-player,23
+715,1714,Genshin Impact,Nintendo,RPG,Nintendo,2023,3.36,2.78,0.06,0.48,6.68,360.39,201.83,158.56,6680000,9851571,38.9,7.4,9.1,Battle Royale,15
+716,1715,Genshin Impact,PlayStation,RPG,Bandai Namco,2024,0.94,2.29,0.1,0.87,4.2,108.04,56.17,51.87,4200000,47215992,116,8,8.6,Online Multiplayer,4
+717,1716,Genshin Impact,Mobile,RPG,Bandai Namco,2024,2.16,0.64,0.13,0.26,3.19,95.07,28.88,66.19,3190000,28450497,22.2,7.5,8.7,Online Multiplayer,44
+718,1717,Genshin Impact,Xbox,RPG,Nintendo,2024,1.56,1.14,0.63,0.86,4.19,131.86,45.72,86.14,4190000,43614377,8.7,9.1,8,Single-player,25
+719,1718,Genshin Impact,Mobile,RPG,CD Projekt,2024,3.33,1.47,0.57,0.38,5.75,246.57,96.61,149.96,5750000,15754841,53.7,7.4,9.4,Online Multiplayer,24
+720,1719,Genshin Impact,PlayStation,RPG,Capcom,2024,0.9,1.93,0.18,0.3,3.31,164.97,77.17,87.8,3310000,5681424,98.9,8.3,7.4,Battle Royale,24
+721,1720,Genshin Impact,PlayStation,RPG,Rockstar Games,2025,2.85,2.01,0.16,0.22,5.24,121.11,58.25,62.86,5240000,23013122,8.2,7.8,8.1,Single-player,13
+722,1721,Genshin Impact,Nintendo,RPG,Rockstar Games,2025,2.7,1.07,0.45,0.8,5.02,106.9,40.7,66.2,5020000,38760291,70,8.6,8.9,Single-player,3
+723,1722,Genshin Impact,Xbox,RPG,Activision,2025,3.31,0.22,0.29,0.41,4.23,151.96,54.47,97.49,4230000,26715494,88.5,9.7,8.6,Single-player,21
+724,1723,Genshin Impact,Mobile,RPG,Capcom,2025,1.86,1.61,0.62,0.13,4.22,218.78,96.94,121.84,4220000,3010427,38.4,7.4,7.9,Single-player,45
+725,1724,Genshin Impact,PlayStation,RPG,Electronic Arts,2025,2.86,2.03,0.62,0.28,5.79,338.99,154.2,184.79,5790000,49403614,75,8.5,8.8,Battle Royale,50
+726,1725,Animal Crossing: New Horizons,PlayStation,Action-Adventure,Valve,2021,1.16,1.95,0.75,0.14,4,194.04,97.96,96.08,4000000,16546442,29,8.7,6.7,Multiplayer,36
+727,1726,Animal Crossing: New Horizons,Mobile,Action-Adventure,Activision,2021,2.86,0.6,0.7,0.7,4.86,285.56,152.61,132.95,4860000,6349724,62.4,8.3,7,Co-op,10
+728,1727,Animal Crossing: New Horizons,PC,Action-Adventure,Ubisoft,2021,2.1,1.19,0.07,0.88,4.24,162.94,97.09,65.85,4240000,17681634,92.8,8.2,9.3,Single-player,36
+729,1728,Animal Crossing: New Horizons,Mobile,Action-Adventure,Rockstar Games,2021,1.4,1,0.33,0.78,3.51,165.75,71.65,94.1,3510000,34891900,102.2,9.7,7.6,Battle Royale,32
+730,1729,Animal Crossing: New Horizons,Mobile,Action-Adventure,Ubisoft,2021,3.1,2.98,0.04,1.18,7.3,162.66,87.38,75.28,7300000,47459111,99.4,7,9.1,Co-op,24
+731,1730,Animal Crossing: New Horizons,PlayStation,Action-Adventure,Microsoft,2022,1.52,0.4,0.32,0.61,2.85,67.66,29.75,37.91,2850000,43616403,66.5,9.3,6.8,Multiplayer,46
+732,1731,Animal Crossing: New Horizons,PC,Action-Adventure,Riot Games,2022,2.74,0.76,0.27,0.45,4.22,252.6,112.63,139.97,4220000,47629940,90.2,7.3,7.9,Online Multiplayer,9
+733,1732,Animal Crossing: New Horizons,Mobile,Action-Adventure,Epic Games,2022,2.31,1.1,0.03,0.76,4.2,147.89,85.91,61.98,4200000,24759368,95.8,9.7,7.1,Multiplayer,1
+734,1733,Animal Crossing: New Horizons,Mobile,Action-Adventure,Ubisoft,2022,1.03,0.69,0.12,0.4,2.24,52.12,29.3,22.82,2240000,30794345,105.2,8.5,8.5,Co-op,11
+735,1734,Animal Crossing: New Horizons,PC,Action-Adventure,Activision,2022,3.15,1.4,0.77,0.43,5.75,160.68,93.61,67.07,5750000,32821323,59.7,8.9,7,Battle Royale,22
+736,1735,Animal Crossing: New Horizons,Nintendo,Action-Adventure,Riot Games,2023,2.92,1.77,0.72,0.32,5.73,280.25,132.71,147.54,5730000,10205098,42.2,9.8,9.3,Co-op,0
+737,1736,Animal Crossing: New Horizons,PlayStation,Action-Adventure,Nintendo,2023,3.28,1.6,0.26,0.97,6.11,286.91,108.69,178.22,6110000,48971795,5.4,8.3,9,Multiplayer,40
+738,1737,Animal Crossing: New Horizons,Mobile,Action-Adventure,CD Projekt,2023,3.4,0.47,0.18,1.18,5.23,192.5,89.29,103.21,5230000,11646851,74.1,7.6,7.1,Multiplayer,43
+739,1738,Animal Crossing: New Horizons,Nintendo,Action-Adventure,Rockstar Games,2023,1.42,1.22,0.25,0.44,3.33,175.7,59.29,116.41,3330000,33996091,79.6,8.3,7.7,Co-op,34
+740,1739,Animal Crossing: New Horizons,Mobile,Action-Adventure,Sony,2023,3.41,1.14,0.74,0.6,5.89,205.71,95.83,109.88,5890000,11415735,67.4,8.1,9,Battle Royale,40
+741,1740,Animal Crossing: New Horizons,Xbox,Action-Adventure,Capcom,2024,2.25,2.79,0.69,1.19,6.92,361.48,119.7,241.78,6920000,44095568,6.9,9.6,6.8,Online Multiplayer,34
+742,1741,Animal Crossing: New Horizons,PC,Action-Adventure,CD Projekt,2024,1.67,1.83,0.04,0.42,3.96,145.83,53.5,92.33,3960000,31009694,68.4,7.3,9.1,Single-player,22
+743,1742,Animal Crossing: New Horizons,Mobile,Action-Adventure,Riot Games,2024,3.2,2.01,0.63,0.54,6.38,367.39,196.43,170.96,6380000,34561829,37.6,9.5,7.3,Battle Royale,43
+744,1743,Animal Crossing: New Horizons,PlayStation,Action-Adventure,Rockstar Games,2024,3.17,1.36,0.02,0.27,4.82,168.59,91.88,76.71,4820000,40761672,41.5,7.5,8.2,Battle Royale,15
+745,1744,Animal Crossing: New Horizons,Nintendo,Action-Adventure,Riot Games,2024,0.84,2,0.66,0.98,4.48,193.15,65.41,127.74,4480000,43199591,49.9,9,7.7,Co-op,33
+746,1745,Animal Crossing: New Horizons,PlayStation,Action-Adventure,Riot Games,2025,0.96,2.19,0.11,0.23,3.49,150.34,62.78,87.56,3490000,42598623,110.4,9.3,7,Co-op,13
+747,1746,Animal Crossing: New Horizons,PC,Action-Adventure,Activision,2025,0.28,0.23,0.62,0.27,1.4,62.61,28.99,33.62,1400000,5786333,70.8,7.1,8.7,Battle Royale,40
+748,1747,Animal Crossing: New Horizons,Xbox,Action-Adventure,Epic Games,2025,0.99,2.71,0.24,0.69,4.63,138.02,73.7,64.32,4630000,25874328,93.6,8.8,7.3,Multiplayer,40
+749,1748,Animal Crossing: New Horizons,PC,Action-Adventure,CD Projekt,2025,3.45,2.63,0.1,1.12,7.3,181.82,62.28,119.54,7300000,18082164,107.9,7.3,8,Co-op,13
+750,1749,Animal Crossing: New Horizons,Mobile,Action-Adventure,Activision,2025,1.82,0.26,0.07,1.16,3.31,76.3,38.62,37.68,3310000,25682894,107.3,8.8,7.9,Multiplayer,11
+751,1750,Super Mario Odyssey,Xbox,Action-Adventure,Rockstar Games,2021,3.18,2.05,0.51,1.04,6.78,167.39,67.43,99.96,6780000,23772261,60.6,8.7,8.1,Multiplayer,33
+752,1751,Super Mario Odyssey,Xbox,Action-Adventure,Activision,2021,0.84,0.28,0.03,0.66,1.81,47.23,26.45,20.78,1810000,8203322,108.3,7.1,6.9,Single-player,46
+753,1752,Super Mario Odyssey,PlayStation,Action-Adventure,Ubisoft,2021,1.1,0.76,0.08,0.88,2.82,129.94,57.19,72.75,2820000,33772689,55.1,9.6,9.3,Co-op,11
+754,1753,Super Mario Odyssey,PlayStation,Action-Adventure,CD Projekt,2021,2.99,2.21,0.77,0.21,6.18,319.67,152.25,167.42,6180000,11616792,96.3,9.7,8,Battle Royale,27
+755,1754,Super Mario Odyssey,Nintendo,Action-Adventure,Capcom,2021,1.1,1.09,0.09,0.52,2.8,78.37,31.81,46.56,2800000,42959675,99.2,8.3,9.2,Online Multiplayer,16
+756,1755,Super Mario Odyssey,Nintendo,Action-Adventure,Riot Games,2022,1.17,2.51,0.52,1.16,5.36,182.72,56.46,126.26,5360000,12573168,98,8.2,7.1,Multiplayer,4
+757,1756,Super Mario Odyssey,PlayStation,Action-Adventure,CD Projekt,2022,1.43,0.61,0.26,0.11,2.41,114.55,59,55.55,2410000,14846024,58.5,9.2,9.2,Online Multiplayer,4
+758,1757,Super Mario Odyssey,Mobile,Action-Adventure,Ubisoft,2022,2.19,1.68,0.09,0.41,4.37,193.66,109.42,84.24,4370000,45553198,13.6,9.5,7.8,Battle Royale,20
+759,1758,Super Mario Odyssey,Xbox,Action-Adventure,Electronic Arts,2022,0.85,2.45,0.4,1.19,4.89,180.19,60.77,119.42,4890000,11984992,74.2,8.7,7.2,Single-player,18
+760,1759,Super Mario Odyssey,PC,Action-Adventure,CD Projekt,2022,2.78,1.81,0.01,0.61,5.21,131.51,77.6,53.91,5210000,2983577,108,9.6,6.6,Single-player,4
+761,1760,Super Mario Odyssey,Mobile,Action-Adventure,Activision,2023,2.94,1.36,0.25,0.45,5,169.16,54.8,114.36,5000000,21516795,61.8,7.1,7.4,Battle Royale,31
+762,1761,Super Mario Odyssey,PC,Action-Adventure,Bandai Namco,2023,1.43,1.93,0.03,0.15,3.54,72.27,23.96,48.31,3540000,22166703,104.1,9,7.2,Single-player,12
+763,1762,Super Mario Odyssey,Xbox,Action-Adventure,Bandai Namco,2023,3.18,2.97,0.75,1.05,7.95,241.58,129.36,112.22,7950000,7935903,10.5,7.9,7.3,Online Multiplayer,50
+764,1763,Super Mario Odyssey,Mobile,Action-Adventure,Ubisoft,2023,2.51,2.79,0.47,0.23,6,196.64,67.72,128.92,6000000,39700320,107.1,9.7,7.7,Battle Royale,42
+765,1764,Super Mario Odyssey,PC,Action-Adventure,Sony,2023,1.94,1.82,0.53,1.17,5.46,179.51,93.21,86.3,5460000,15655229,15.6,9.1,8.6,Co-op,35
+766,1765,Super Mario Odyssey,PlayStation,Action-Adventure,CD Projekt,2024,2.34,2.6,0.56,0.18,5.68,225.97,82.19,143.78,5680000,45496423,29.9,9.3,7.1,Single-player,21
+767,1766,Super Mario Odyssey,PlayStation,Action-Adventure,Bandai Namco,2024,2.15,1.68,0.69,0.94,5.46,177.3,77.34,99.96,5460000,10834692,102.5,7.3,6.9,Co-op,24
+768,1767,Super Mario Odyssey,Mobile,Action-Adventure,Bandai Namco,2024,2.25,0.77,0.33,0.18,3.53,130.34,65.94,64.4,3530000,39238073,79.6,7.4,9.1,Single-player,15
+769,1768,Super Mario Odyssey,PC,Action-Adventure,Nintendo,2024,0.82,0.28,0.53,0.6,2.23,68.29,39.48,28.81,2230000,6141625,45.8,7.6,7.7,Battle Royale,32
+770,1769,Super Mario Odyssey,Xbox,Action-Adventure,Rockstar Games,2024,1.66,1.24,0.05,0.52,3.47,198.21,70.99,127.22,3470000,13213749,51.3,8.7,8.1,Battle Royale,33
+771,1770,Super Mario Odyssey,Mobile,Action-Adventure,Activision,2025,2.45,2.01,0.77,0.34,5.57,123.24,38.29,84.95,5570000,18362919,32.5,8.5,7.3,Online Multiplayer,44
+772,1771,Super Mario Odyssey,Mobile,Action-Adventure,Riot Games,2025,1.5,0.82,0.66,0.86,3.84,152.86,53.7,99.16,3840000,14161719,45,7.8,8.3,Single-player,6
+773,1772,Super Mario Odyssey,PlayStation,Action-Adventure,Sony,2025,3.2,1.94,0.59,1.04,6.77,321.69,112.94,208.75,6770000,46230831,13,7.5,9.2,Multiplayer,0
+774,1773,Super Mario Odyssey,Mobile,Action-Adventure,Riot Games,2025,1.3,0.7,0.22,0.18,2.4,113.2,62.93,50.27,2400000,40363011,45.5,8.3,6.5,Multiplayer,30
+775,1774,Super Mario Odyssey,PC,Action-Adventure,Rockstar Games,2025,2.9,1.79,0.79,1.02,6.5,266.57,93.35,173.22,6500000,10337015,94.2,7.3,8.9,Co-op,28
+776,1775,Super Smash Bros. Ultimate,Mobile,Action-Adventure,Capcom,2021,1.36,1.73,0.53,0.38,4,153.4,84.11,69.29,4000000,20708762,86.7,9.5,8.8,Online Multiplayer,30
+777,1776,Super Smash Bros. Ultimate,PC,Action-Adventure,Ubisoft,2021,2.46,2.24,0.03,1.18,5.91,320.62,159.61,161.01,5910000,10004838,46.1,7.1,8.2,Battle Royale,23
+778,1777,Super Smash Bros. Ultimate,PlayStation,Action-Adventure,Capcom,2021,0.49,2.78,0.31,0.22,3.8,117.64,57.42,60.22,3800000,37068721,108.4,8.3,9.4,Online Multiplayer,11
+779,1778,Super Smash Bros. Ultimate,Xbox,Action-Adventure,CD Projekt,2021,1.35,1.13,0.48,1.14,4.1,127.3,45.47,81.83,4099999,39390716,64.8,8,8.3,Battle Royale,50
+780,1779,Super Smash Bros. Ultimate,Mobile,Action-Adventure,Microsoft,2021,3.39,2.42,0.24,1.17,7.22,288.49,145.88,142.61,7220000,31794035,83.3,8.5,7.4,Online Multiplayer,42
+781,1780,Super Smash Bros. Ultimate,PlayStation,Action-Adventure,Ubisoft,2022,1.81,0.38,0.24,0.6,3.03,86.94,47.61,39.33,3030000,8783634,11.1,7.9,7.8,Single-player,3
+782,1781,Super Smash Bros. Ultimate,Xbox,Action-Adventure,Epic Games,2022,1.36,0.99,0.69,0.83,3.87,196.42,68.06,128.36,3870000,6271594,87,7.4,8.7,Battle Royale,37
+783,1782,Super Smash Bros. Ultimate,PC,Action-Adventure,Ubisoft,2022,0.92,1.52,0.29,0.99,3.72,169.19,72.21,96.98,3720000,7085976,107.7,9.6,8.3,Multiplayer,36
+784,1783,Super Smash Bros. Ultimate,Mobile,Action-Adventure,CD Projekt,2022,3.09,2.45,0.12,0.94,6.6,198.01,84.13,113.88,6600000,13889773,39.6,7.2,8.2,Battle Royale,34
+785,1784,Super Smash Bros. Ultimate,PlayStation,Action-Adventure,Riot Games,2022,2.78,2.53,0.09,0.68,6.08,290.41,131.02,159.39,6080000,46480529,86.9,8.3,7.8,Battle Royale,26
+786,1785,Super Smash Bros. Ultimate,Mobile,Action-Adventure,Rockstar Games,2023,3.21,0.27,0.62,0.2,4.3,110.18,63.03,47.15,4300000,16783674,71.7,8,8.4,Online Multiplayer,18
+787,1786,Super Smash Bros. Ultimate,PC,Action-Adventure,Bungie,2023,2.99,0.55,0.54,0.61,4.69,236.94,107.9,129.04,4690000,4147114,14.7,7.8,9.5,Single-player,21
+788,1787,Super Smash Bros. Ultimate,Nintendo,Action-Adventure,Activision,2023,2.91,1.78,0.56,1.05,6.3,156.6,74.45,82.15,6300000,34780608,90,7.1,7.1,Multiplayer,35
+789,1788,Super Smash Bros. Ultimate,Mobile,Action-Adventure,Epic Games,2023,0.94,2.09,0.68,0.43,4.14,134.28,80.13,54.15,4139999,932905,97.6,8.7,7.1,Single-player,0
+790,1789,Super Smash Bros. Ultimate,PlayStation,Action-Adventure,Microsoft,2023,3.1,1.66,0.21,0.21,5.18,108.71,49.11,59.6,5180000,26720365,11.4,7.3,7.7,Multiplayer,15
+791,1790,Super Smash Bros. Ultimate,Nintendo,Action-Adventure,Ubisoft,2024,2.91,2.11,0.69,0.78,6.49,242.04,118.81,123.23,6490000,12902245,21.3,9.1,7.2,Online Multiplayer,47
+792,1791,Super Smash Bros. Ultimate,Nintendo,Action-Adventure,Electronic Arts,2024,1.77,1.01,0.54,1.16,4.48,177.94,89.03,88.91,4480000,26752264,49.4,9.2,7.9,Battle Royale,9
+793,1792,Super Smash Bros. Ultimate,PC,Action-Adventure,Ubisoft,2024,1.71,1.78,0.02,0.43,3.94,180.47,102.5,77.97,3940000,42099205,56.1,9.5,7.6,Multiplayer,29
+794,1793,Super Smash Bros. Ultimate,Mobile,Action-Adventure,Ubisoft,2024,0.23,0.64,0.41,1.05,2.33,66.24,37.81,28.43,2330000,35735888,49.9,7.2,8.5,Co-op,41
+795,1794,Super Smash Bros. Ultimate,Nintendo,Action-Adventure,Valve,2024,1.72,2.6,0.12,0.96,5.4,250.22,144.39,105.83,5400000,5077502,110.4,8.8,7.6,Battle Royale,38
+796,1795,Super Smash Bros. Ultimate,PlayStation,Action-Adventure,Microsoft,2025,2.54,1.62,0.53,0.39,5.08,243.39,116.01,127.38,5080000,39471776,45,8.7,7.7,Single-player,1
+797,1796,Super Smash Bros. Ultimate,PlayStation,Action-Adventure,Electronic Arts,2025,0.52,0.5,0.75,0.62,2.39,120.45,71.6,48.85,2390000,49667111,96.5,7.3,9.1,Battle Royale,48
+798,1797,Super Smash Bros. Ultimate,Mobile,Action-Adventure,Activision,2025,0.4,0.9,0.04,0.92,2.26,85.11,35.09,50.02,2260000,42865426,101.7,9.6,7.5,Battle Royale,24
+799,1798,Super Smash Bros. Ultimate,PlayStation,Action-Adventure,CD Projekt,2025,2.09,0.76,0.21,0.58,3.64,114.45,41.24,73.21,3640000,11377647,54.9,8.5,8.9,Single-player,37
+800,1799,Super Smash Bros. Ultimate,PC,Action-Adventure,CD Projekt,2025,3.37,0.47,0.04,0.25,4.13,83.47,44.43,39.04,4130000,38637633,67.9,7.2,7.1,Online Multiplayer,31
+801,1800,The Witcher 3,PlayStation,RPG,Bandai Namco,2021,0.88,2.52,0.41,0.49,4.3,240.76,133.87,106.89,4300000,5006674,55.5,8.8,9.1,Online Multiplayer,5
+802,1801,The Witcher 3,PlayStation,RPG,Bungie,2021,1.91,0.48,0.4,0.16,2.95,122.78,37.66,85.12,2950000,19954623,111.1,7.7,8.6,Single-player,10
+803,1802,The Witcher 3,Xbox,RPG,Activision,2021,1.96,0.88,0.42,0.77,4.03,130.93,63.58,67.35,4030000,37137521,85.2,7.3,7.9,Co-op,41
+804,1803,The Witcher 3,PC,RPG,Rockstar Games,2021,1.32,0.93,0.27,0.94,3.46,88.48,41.07,47.41,3460000,49749361,42.9,9.1,9.2,Single-player,15
+805,1804,The Witcher 3,Mobile,RPG,Activision,2021,2.86,1.78,0.49,1.02,6.15,321.64,129.86,191.78,6150000,5248830,114.2,8.7,8.3,Single-player,35
+806,1805,The Witcher 3,Mobile,RPG,Epic Games,2022,1.09,0.32,0.04,0.66,2.11,97.09,41.7,55.39,2110000,20862060,94.9,9.5,7.2,Single-player,1
+807,1806,The Witcher 3,PlayStation,RPG,Sony,2022,2.21,1.26,0.55,0.12,4.14,162.65,67.68,94.97,4139999,25815329,85,8.2,7.8,Multiplayer,7
+808,1807,The Witcher 3,Mobile,RPG,Activision,2022,3.16,2.95,0.3,0.31,6.72,251.74,79.9,171.84,6720000,16071499,15.6,7,7.7,Online Multiplayer,36
+809,1808,The Witcher 3,PC,RPG,Bungie,2022,0.25,2.22,0.65,0.18,3.3,82.73,29.3,53.43,3300000,3433961,41.1,8.7,9.2,Co-op,8
+810,1809,The Witcher 3,Nintendo,RPG,Riot Games,2022,1.78,0.54,0.07,0.38,2.77,115.64,51.86,63.78,2770000,49839686,98.5,9.5,9.1,Battle Royale,45
+811,1810,The Witcher 3,Xbox,RPG,Valve,2023,2.77,1.02,0.53,0.68,5,153.51,78.19,75.32,5000000,34285649,17,8,7.7,Online Multiplayer,31
+812,1811,The Witcher 3,Xbox,RPG,Activision,2023,0.87,0.58,0.78,0.35,2.58,128.16,46.55,81.61,2580000,25490668,88.4,9.2,6.6,Multiplayer,44
+813,1812,The Witcher 3,Mobile,RPG,CD Projekt,2023,2.72,2.87,0.03,1.02,6.64,204.59,97.48,107.11,6640000,20660364,100.1,7.2,7.3,Online Multiplayer,24
+814,1813,The Witcher 3,Mobile,RPG,Rockstar Games,2023,3.05,1.28,0.05,0.33,4.71,128.95,55.36,73.59,4710000,4007085,80.9,7.1,8.8,Single-player,38
+815,1814,The Witcher 3,Xbox,RPG,Bandai Namco,2023,3.19,2.47,0.48,0.93,7.07,237.82,130.51,107.31,7070000,29630347,104.6,9.2,9.3,Single-player,6
+816,1815,The Witcher 3,Nintendo,RPG,Riot Games,2024,3.34,2.81,0.24,1.19,7.58,313.74,134.01,179.73,7580000,48766050,70.4,8.5,7,Battle Royale,29
+817,1816,The Witcher 3,PlayStation,RPG,Epic Games,2024,3.2,0.99,0.55,0.4,5.14,308.15,163.75,144.4,5140000,20352474,43.8,8.1,8.3,Co-op,17
+818,1817,The Witcher 3,Xbox,RPG,Bungie,2024,2.36,2.36,0.02,0.44,5.18,240.51,132.47,108.04,5180000,12498017,56,7,6.5,Single-player,22
+819,1818,The Witcher 3,Mobile,RPG,CD Projekt,2024,2.99,0.81,0.06,1.13,4.99,154.98,74.87,80.11,4990000,21573963,114.6,8.2,7.3,Co-op,16
+820,1819,The Witcher 3,Mobile,RPG,Epic Games,2024,0.95,0.69,0.7,0.82,3.16,92.61,45.97,46.64,3160000,12865176,83.7,9.4,8.2,Single-player,35
+821,1820,The Witcher 3,PlayStation,RPG,Rockstar Games,2025,3.34,2.98,0.78,0.12,7.22,388.42,215.5,172.92,7220000,36768405,87.6,8.7,7.5,Single-player,32
+822,1821,The Witcher 3,Mobile,RPG,Activision,2025,1.89,0.86,0.27,0.51,3.53,186.76,79.33,107.43,3530000,43576309,54,7.8,6.6,Online Multiplayer,50
+823,1822,The Witcher 3,Xbox,RPG,Valve,2025,3.42,2.71,0.31,1.14,7.58,240.76,74.48,166.28,7580000,25216323,10.1,9.6,9.2,Single-player,6
+824,1823,The Witcher 3,Nintendo,RPG,Electronic Arts,2025,2.87,1.63,0.63,0.66,5.79,250.47,100.99,149.48,5790000,14919595,48.6,8.6,8.5,Multiplayer,24
+825,1824,The Witcher 3,PC,RPG,Activision,2025,3.36,2.98,0.46,1.2,8,361.7,188.15,173.55,8000000,36669488,89.3,9.4,8.1,Single-player,38
+826,1825,Resident Evil Village,Mobile,Action-Adventure,CD Projekt,2021,1.93,1.43,0.22,1.02,4.6,145.92,54.46,91.46,4600000,16812375,96.9,9.7,7.2,Co-op,47
+827,1826,Resident Evil Village,PC,Action-Adventure,Capcom,2021,1,2.25,0.71,0.5,4.46,151.99,68.65,83.34,4460000,24813339,80.1,8.7,7.8,Battle Royale,14
+828,1827,Resident Evil Village,Nintendo,Action-Adventure,Bandai Namco,2021,2.93,0.55,0.43,0.95,4.86,176.44,83.88,92.56,4860000,9770428,74.6,9.2,7.5,Single-player,5
+829,1828,Resident Evil Village,Mobile,Action-Adventure,Riot Games,2021,1.87,0.62,0.4,1.07,3.96,110.58,39.14,71.44,3960000,30972064,6.8,7.3,7.3,Online Multiplayer,45
+830,1829,Resident Evil Village,Mobile,Action-Adventure,Capcom,2021,0.53,2.63,0.67,0.13,3.96,105.64,34.01,71.63,3960000,35054158,104.7,9.6,9.2,Co-op,8
+831,1830,Resident Evil Village,Mobile,Action-Adventure,Capcom,2022,2.04,2.19,0.1,1.09,5.42,303.16,144.74,158.42,5420000,41881311,17.4,9,6.7,Co-op,28
+832,1831,Resident Evil Village,Mobile,Action-Adventure,CD Projekt,2022,1.68,2.54,0.24,0.62,5.08,128.95,45.78,83.17,5080000,40064576,110.4,9.6,6.8,Single-player,37
+833,1832,Resident Evil Village,Nintendo,Action-Adventure,Valve,2022,2.42,1.47,0.26,0.29,4.44,217.12,83.33,133.79,4440000,7002755,31.7,8.4,6.6,Online Multiplayer,33
+834,1833,Resident Evil Village,Nintendo,Action-Adventure,Sony,2022,2.99,1.39,0.27,0.45,5.1,138.4,47.47,90.93,5100000,49799899,106.5,9,7.8,Co-op,36
+835,1834,Resident Evil Village,Nintendo,Action-Adventure,Valve,2022,0.53,1,0.1,0.4,2.03,76.24,43.12,33.12,2029999,19859485,113,7.7,8.3,Single-player,14
+836,1835,Resident Evil Village,Xbox,Action-Adventure,Epic Games,2023,0.52,1.75,0.41,0.29,2.97,130.49,40.7,89.79,2970000,36727361,66.9,7.5,8,Single-player,23
+837,1836,Resident Evil Village,PlayStation,Action-Adventure,Ubisoft,2023,3.31,1.8,0.59,0.67,6.37,339.15,131.75,207.4,6370000,7856129,87.4,9.6,6.9,Battle Royale,31
+838,1837,Resident Evil Village,Xbox,Action-Adventure,Activision,2023,3.05,2.98,0.59,0.23,6.85,233.92,75.72,158.2,6850000,15427814,88.6,7.9,8,Co-op,29
+839,1838,Resident Evil Village,Nintendo,Action-Adventure,CD Projekt,2023,2.76,2.18,0.26,1.12,6.32,235.96,136.79,99.17,6320000,35483636,41.5,9.4,8.5,Single-player,40
+840,1839,Resident Evil Village,PC,Action-Adventure,Electronic Arts,2023,0.65,1.25,0.76,0.84,3.5,107.14,37.01,70.13,3500000,13056394,89.4,7.8,7.1,Single-player,33
+841,1840,Resident Evil Village,PlayStation,Action-Adventure,Rockstar Games,2024,1.63,1.57,0.49,0.88,4.57,98.49,49.87,48.62,4570000,41663115,48.7,8.6,8.4,Battle Royale,33
+842,1841,Resident Evil Village,PlayStation,Action-Adventure,Ubisoft,2024,2.97,2.65,0.54,0.64,6.8,307.37,147.34,160.03,6800000,36967850,60.3,7.3,6.8,Co-op,26
+843,1842,Resident Evil Village,Mobile,Action-Adventure,Valve,2024,1.02,1.39,0.15,1.15,3.71,172.23,69.63,102.6,3710000,27215321,86.1,9.2,8,Battle Royale,38
+844,1843,Resident Evil Village,Mobile,Action-Adventure,CD Projekt,2024,0.98,1.01,0.41,1.08,3.48,178.57,56.83,121.74,3480000,22189049,35.1,7.9,7.7,Battle Royale,27
+845,1844,Resident Evil Village,Mobile,Action-Adventure,Ubisoft,2024,3.21,0.95,0.59,0.47,5.22,275.31,108.07,167.24,5220000,28001987,30.5,9.5,8.1,Single-player,39
+846,1845,Resident Evil Village,Nintendo,Action-Adventure,Valve,2025,0.63,1.71,0.76,0.12,3.22,113.24,60.48,52.76,3220000,22866584,109.9,9.1,8.2,Single-player,33
+847,1846,Resident Evil Village,PlayStation,Action-Adventure,Valve,2025,1.97,2.96,0.67,0.54,6.14,299.1,115.77,183.33,6140000,11331650,109.7,7.9,7.1,Multiplayer,0
+848,1847,Resident Evil Village,PC,Action-Adventure,Bandai Namco,2025,0.27,2.83,0.09,0.54,3.73,146.95,51,95.95,3730000,20731070,7.8,8.8,8.6,Single-player,17
+849,1848,Resident Evil Village,PC,Action-Adventure,Bandai Namco,2025,2.79,2.03,0.11,0.91,5.84,179.87,58.54,121.33,5840000,5458690,63,9,8.7,Single-player,0
+850,1849,Resident Evil Village,Nintendo,Action-Adventure,Microsoft,2025,3.23,0.47,0.47,0.53,4.7,250.32,139.63,110.69,4700000,22224933,53.9,9.1,7.4,Battle Royale,12
+851,1850,Battlefield 2042,PC,Action-Adventure,Ubisoft,2021,3.4,1.81,0.31,0.57,6.09,175.94,74.23,101.71,6090000,19193704,60.6,9.5,8.1,Multiplayer,24
+852,1851,Battlefield 2042,PC,Action-Adventure,Nintendo,2021,2.6,2.86,0.61,0.89,6.96,265.11,125.49,139.62,6960000,2170465,50.7,7.6,7.6,Online Multiplayer,6
+853,1852,Battlefield 2042,Xbox,Action-Adventure,Valve,2021,0.67,1.96,0.08,0.72,3.43,97.09,56.57,40.52,3430000,40323039,33.7,7.4,8.3,Battle Royale,33
+854,1853,Battlefield 2042,Nintendo,Action-Adventure,Bungie,2021,0.97,2.35,0.21,0.44,3.97,133.05,45.93,87.12,3970000,22071673,84.2,8.7,9.1,Co-op,44
+855,1854,Battlefield 2042,PlayStation,Action-Adventure,Bungie,2021,2.06,1.57,0.4,1.16,5.19,152.74,66.96,85.78,5190000,32913335,64.2,9.4,9.5,Single-player,6
+856,1855,Battlefield 2042,Mobile,Action-Adventure,Capcom,2022,0.46,0.56,0.02,0.67,1.71,42.51,15.27,27.24,1710000,8127901,9.5,8.2,7,Online Multiplayer,31
+857,1856,Battlefield 2042,PlayStation,Action-Adventure,Capcom,2022,3.08,1.37,0.02,0.23,4.7,281.2,145.09,136.11,4700000,45911438,36.2,7.9,9.2,Online Multiplayer,41
+858,1857,Battlefield 2042,PlayStation,Action-Adventure,Epic Games,2022,1.16,2.12,0.64,1.15,5.07,176.69,85.05,91.64,5070000,32182768,58.2,9.6,9.3,Multiplayer,10
+859,1858,Battlefield 2042,Nintendo,Action-Adventure,Capcom,2022,2.94,0.23,0.34,0.27,3.78,85.74,50.85,34.89,3780000,21427262,85.7,7.6,6.8,Battle Royale,21
+860,1859,Battlefield 2042,PC,Action-Adventure,Rockstar Games,2022,2.26,1.86,0.06,0.8,4.98,275.56,111.18,164.38,4980000,1448213,111.7,7.8,9,Battle Royale,37
+861,1860,Battlefield 2042,Xbox,Action-Adventure,Valve,2023,2.26,1.33,0.21,0.7,4.5,208.69,67.46,141.23,4500000,10728854,16.8,7.6,7,Online Multiplayer,6
+862,1861,Battlefield 2042,PlayStation,Action-Adventure,Bungie,2023,1.92,2.01,0.31,0.73,4.97,269.06,129.53,139.53,4970000,49977051,105.2,8.9,7.9,Multiplayer,0
+863,1862,Battlefield 2042,PlayStation,Action-Adventure,Electronic Arts,2023,0.5,2.45,0.13,0.28,3.36,184.75,73.35,111.4,3360000,4002357,20.8,9.3,7.8,Battle Royale,20
+864,1863,Battlefield 2042,Xbox,Action-Adventure,Sony,2023,2.71,0.87,0.32,0.95,4.85,234.01,95.12,138.89,4850000,35529867,41.5,7.2,8.3,Multiplayer,10
+865,1864,Battlefield 2042,Xbox,Action-Adventure,Capcom,2023,0.67,1.42,0.36,0.86,3.31,99.37,33.4,65.97,3310000,29720096,80,7.5,9.1,Battle Royale,49
+866,1865,Battlefield 2042,Xbox,Action-Adventure,Capcom,2024,1.6,1.93,0.7,1.11,5.34,147.59,60.85,86.74,5340000,1216214,27.5,8,7.1,Online Multiplayer,19
+867,1866,Battlefield 2042,Xbox,Action-Adventure,Activision,2024,3.21,2.76,0.41,0.11,6.49,200.68,99.17,101.51,6490000,43562017,60.1,7.1,8.6,Co-op,17
+868,1867,Battlefield 2042,PC,Action-Adventure,Microsoft,2024,2.92,2.62,0.74,1.2,7.48,338.77,151.46,187.31,7480000,32272585,91.2,8.8,8.1,Single-player,2
+869,1868,Battlefield 2042,Xbox,Action-Adventure,Rockstar Games,2024,2.22,2.2,0.57,0.29,5.28,285.32,92.69,192.63,5280000,8514594,11.4,8.8,6.7,Single-player,34
+870,1869,Battlefield 2042,Xbox,Action-Adventure,Bandai Namco,2024,0.84,1.92,0.02,1.02,3.8,204.93,80.94,123.99,3800000,48100918,24.5,9.8,8.7,Co-op,33
+871,1870,Battlefield 2042,PC,Action-Adventure,CD Projekt,2025,1.53,2.55,0.54,0.17,4.79,253.88,114.36,139.52,4790000,49419480,35.7,7.5,6.6,Online Multiplayer,12
+872,1871,Battlefield 2042,Nintendo,Action-Adventure,Riot Games,2025,0.77,2.29,0.67,0.1,3.83,118.54,48.03,70.51,3830000,23414488,58.6,9.3,6.8,Battle Royale,5
+873,1872,Battlefield 2042,PC,Action-Adventure,Activision,2025,0.8,0.44,0.26,0.79,2.29,47.64,16.71,30.93,2290000,1200529,30,8,6.7,Multiplayer,19
+874,1873,Battlefield 2042,PlayStation,Action-Adventure,Capcom,2025,2.69,0.57,0.05,0.88,4.19,113.63,38.88,74.75,4190000,21675596,52.6,9.3,7.3,Multiplayer,11
+875,1874,Battlefield 2042,Xbox,Action-Adventure,Ubisoft,2025,2.5,0.94,0.4,0.74,4.58,155.51,76.6,78.91,4580000,30677053,100.4,8.9,7,Online Multiplayer,24
+876,1875,Rainbow Six Siege,PlayStation,Action-Adventure,Sony,2021,2.08,2.98,0.35,0.81,6.22,294.09,113.7,180.39,6220000,23463389,85.5,8.4,9,Co-op,5
+877,1876,Rainbow Six Siege,Nintendo,Action-Adventure,Bungie,2021,0.9,0.81,0.22,1.11,3.04,123.67,60.52,63.15,3040000,32390791,21.1,8.6,7.6,Battle Royale,42
+878,1877,Rainbow Six Siege,Nintendo,Action-Adventure,Rockstar Games,2021,1.26,0.49,0.29,1.09,3.13,82.48,36.51,45.97,3130000,23093664,79.5,7.3,9.2,Co-op,10
+879,1878,Rainbow Six Siege,Mobile,Action-Adventure,Sony,2021,0.81,0.26,0.65,0.6,2.32,99.85,42.98,56.87,2320000,27298816,59.5,7.7,8.7,Online Multiplayer,21
+880,1879,Rainbow Six Siege,Mobile,Action-Adventure,CD Projekt,2021,1.52,0.31,0.74,0.36,2.93,168.15,97.2,70.95,2930000,7738047,53.4,9.2,9.4,Battle Royale,37
+881,1880,Rainbow Six Siege,PC,Action-Adventure,Epic Games,2022,1.89,2.78,0.71,1.16,6.54,377.45,135.71,241.74,6540000,38617047,91.5,7.4,7.5,Single-player,5
+882,1881,Rainbow Six Siege,Xbox,Action-Adventure,Bungie,2022,2.73,2.44,0.37,0.28,5.82,116.6,40.14,76.46,5820000,12047317,39.6,7.2,7.2,Multiplayer,27
+883,1882,Rainbow Six Siege,PC,Action-Adventure,Capcom,2022,1.01,2.12,0.68,0.51,4.32,168.89,68.13,100.76,4320000,32094899,68.2,8.1,7.1,Battle Royale,42
+884,1883,Rainbow Six Siege,Mobile,Action-Adventure,Bandai Namco,2022,1.73,0.88,0.73,0.53,3.87,126.68,73.55,53.13,3870000,27335731,93.9,9.5,9,Battle Royale,38
+885,1884,Rainbow Six Siege,Mobile,Action-Adventure,Sony,2022,0.44,1.57,0.59,0.75,3.35,96.71,46.67,50.04,3350000,16281158,47.5,8,9,Online Multiplayer,38
+886,1885,Rainbow Six Siege,Mobile,Action-Adventure,Activision,2023,2.33,0.59,0.16,0.33,3.41,127.59,51.28,76.31,3410000,44392212,25.7,7.4,7.4,Battle Royale,2
+887,1886,Rainbow Six Siege,Xbox,Action-Adventure,Riot Games,2023,0.79,1.32,0.42,0.22,2.75,143.69,58.03,85.66,2750000,49668695,16.7,9.4,8.9,Single-player,10
+888,1887,Rainbow Six Siege,Xbox,Action-Adventure,Epic Games,2023,2.1,1.28,0.37,0.63,4.38,255.78,107.56,148.22,4380000,4158190,39.8,7.7,8.4,Online Multiplayer,28
+889,1888,Rainbow Six Siege,Nintendo,Action-Adventure,Valve,2023,2.78,2.19,0.68,1.17,6.82,166.86,59.01,107.85,6820000,28958528,66.1,8.1,8.5,Multiplayer,0
+890,1889,Rainbow Six Siege,Xbox,Action-Adventure,Capcom,2023,2.15,0.75,0.65,0.9,4.45,169.99,53.47,116.52,4450000,19405503,9.6,9.4,7.9,Single-player,38
+891,1890,Rainbow Six Siege,Xbox,Action-Adventure,Ubisoft,2024,1.6,2.09,0.62,0.13,4.44,136.26,52.87,83.39,4440000,28488438,7,7.9,8.4,Online Multiplayer,7
+892,1891,Rainbow Six Siege,Xbox,Action-Adventure,Capcom,2024,0.32,2.27,0.21,0.19,2.99,71.11,36.84,34.27,2990000,42974543,61.7,9.5,7.5,Battle Royale,44
+893,1892,Rainbow Six Siege,Nintendo,Action-Adventure,Electronic Arts,2024,3.23,2.73,0.75,1,7.71,329.7,102.93,226.77,7710000,22416981,47.9,7.4,9.4,Single-player,24
+894,1893,Rainbow Six Siege,Nintendo,Action-Adventure,Capcom,2024,0.46,2.8,0.6,0.56,4.42,92.36,54.04,38.32,4420000,17737448,88,9.1,6.7,Battle Royale,7
+895,1894,Rainbow Six Siege,PlayStation,Action-Adventure,Microsoft,2024,1.06,1.05,0.42,1.04,3.57,106.21,57.32,48.89,3570000,25614578,70.9,7.6,9.3,Co-op,47
+896,1895,Rainbow Six Siege,PlayStation,Action-Adventure,Ubisoft,2025,1.86,0.33,0.32,0.3,2.81,88.22,26.6,61.62,2810000,14400684,7.2,8.2,6.9,Co-op,29
+897,1896,Rainbow Six Siege,Nintendo,Action-Adventure,Bungie,2025,3.42,1.09,0.18,0.12,4.81,158.65,50.63,108.02,4810000,19816032,88.7,8.7,7.9,Battle Royale,40
+898,1897,Rainbow Six Siege,Nintendo,Action-Adventure,Valve,2025,1.99,1.53,0.45,0.48,4.45,145.9,79.78,66.12,4450000,10685691,58.1,9.1,7.1,Multiplayer,43
+899,1898,Rainbow Six Siege,Mobile,Action-Adventure,Ubisoft,2025,1.53,2.05,0.46,0.19,4.23,166.92,99.4,67.52,4230000,6076209,28.9,9.8,7.6,Co-op,48
+900,1899,Rainbow Six Siege,Xbox,Action-Adventure,Nintendo,2025,2.43,0.28,0.5,0.28,3.49,118.89,51.06,67.83,3490000,2070907,91.4,7.8,8.7,Multiplayer,24
+901,1900,Halo Infinite,Nintendo,Action-Adventure,Epic Games,2021,1.45,2.86,0.11,0.54,4.96,141.12,47.02,94.1,4960000,19917881,25.5,7.4,8.8,Battle Royale,35
+902,1901,Halo Infinite,Mobile,Action-Adventure,Valve,2021,2.68,1.37,0.48,0.45,4.98,171.94,57.03,114.91,4980000,46593312,115.4,9.1,7.5,Online Multiplayer,34
+903,1902,Halo Infinite,Mobile,Action-Adventure,Electronic Arts,2021,3.03,1.59,0.38,1.01,6.01,228.25,131.74,96.51,6010000,12420321,51,7,9,Battle Royale,41
+904,1903,Halo Infinite,PlayStation,Action-Adventure,CD Projekt,2021,3.19,1.27,0.53,1.17,6.16,224.3,110.11,114.19,6160000,42032063,30.8,8.7,8,Single-player,38
+905,1904,Halo Infinite,Nintendo,Action-Adventure,Capcom,2021,1.55,0.26,0.49,0.28,2.58,116.15,58.69,57.46,2580000,25350138,7.6,8.7,8.9,Battle Royale,35
+906,1905,Halo Infinite,Nintendo,Action-Adventure,Bandai Namco,2022,0.84,2.76,0.37,0.9,4.87,144.02,63.61,80.41,4870000,48334696,111,7.9,7.4,Single-player,13
+907,1906,Halo Infinite,Nintendo,Action-Adventure,Nintendo,2022,1.72,2.11,0.36,0.37,4.56,123.46,54.13,69.33,4560000,43542233,17.8,8.7,7.5,Multiplayer,15
+908,1907,Halo Infinite,Mobile,Action-Adventure,Capcom,2022,3.38,0.22,0.04,0.84,4.48,244.98,146.66,98.32,4480000,26358091,13.1,8.2,7.3,Online Multiplayer,7
+909,1908,Halo Infinite,Nintendo,Action-Adventure,CD Projekt,2022,3.46,2.2,0.36,1.01,7.03,157.41,85.55,71.86,7030000,49164028,93.4,8,8.6,Online Multiplayer,40
+910,1909,Halo Infinite,Mobile,Action-Adventure,Riot Games,2022,2.8,0.49,0.68,0.93,4.9,211.64,113.75,97.89,4900000,48952211,24.4,8.2,7.5,Multiplayer,50
+911,1910,Halo Infinite,Mobile,Action-Adventure,Electronic Arts,2023,1.07,1.12,0.56,0.6,3.35,162.02,85.18,76.84,3350000,17948274,44.4,8.9,7.5,Battle Royale,44
+912,1911,Halo Infinite,Xbox,Action-Adventure,Microsoft,2023,1.11,0.3,0.12,0.67,2.2,46.28,26.1,20.18,2200000,38318491,46.7,7.8,9.3,Multiplayer,36
+913,1912,Halo Infinite,Xbox,Action-Adventure,Nintendo,2023,2.55,2.09,0.13,0.99,5.76,144.82,69.84,74.98,5760000,26285015,34.6,7.6,9.1,Online Multiplayer,19
+914,1913,Halo Infinite,PlayStation,Action-Adventure,Microsoft,2023,0.24,1.22,0.41,1.06,2.93,119.17,52.8,66.37,2930000,11936029,116.8,8.8,8.3,Online Multiplayer,20
+915,1914,Halo Infinite,Nintendo,Action-Adventure,Valve,2023,1.45,2.79,0.52,1.06,5.82,228.62,101.78,126.84,5820000,25992803,6.6,9.7,7.5,Co-op,13
+916,1915,Halo Infinite,PlayStation,Action-Adventure,Epic Games,2024,1.12,2.38,0.63,0.81,4.94,169.24,74.09,95.15,4940000,43358175,109.2,9.4,9,Online Multiplayer,14
+917,1916,Halo Infinite,PlayStation,Action-Adventure,Valve,2024,2.39,1.32,0.09,0.46,4.26,96.65,45.04,51.61,4260000,36386724,102.4,8.5,6.7,Single-player,28
+918,1917,Halo Infinite,Nintendo,Action-Adventure,Sony,2024,1.02,0.92,0.59,0.86,3.39,156.05,58.29,97.76,3390000,46780785,87.5,7.5,9.4,Co-op,35
+919,1918,Halo Infinite,Xbox,Action-Adventure,Activision,2024,2.65,2.25,0.73,1.1,6.73,170.28,66.55,103.73,6730000,14440661,31.2,8.6,8.2,Battle Royale,6
+920,1919,Halo Infinite,Nintendo,Action-Adventure,Bungie,2024,0.37,2.41,0.07,0.63,3.48,131.11,58.06,73.05,3480000,7202558,67.4,7.6,8,Online Multiplayer,0
+921,1920,Halo Infinite,Nintendo,Action-Adventure,Riot Games,2025,3.04,0.51,0.71,0.96,5.22,145.07,78.59,66.48,5220000,41732577,91.9,9.8,7.3,Battle Royale,38
+922,1921,Halo Infinite,Xbox,Action-Adventure,Nintendo,2025,2.28,1.12,0.39,0.41,4.2,192.41,72.97,119.44,4200000,36214668,33.6,7.8,8.2,Co-op,40
+923,1922,Halo Infinite,Mobile,Action-Adventure,Activision,2025,3.42,2.85,0.4,0.45,7.12,419.9,185.24,234.66,7120000,11447527,25.6,9.1,8.5,Single-player,28
+924,1923,Halo Infinite,Xbox,Action-Adventure,CD Projekt,2025,2.47,2.5,0.16,0.22,5.35,156.61,61.42,95.19,5350000,20993961,41.8,8.5,6.8,Co-op,39
+925,1924,Halo Infinite,PlayStation,Action-Adventure,Microsoft,2025,2.42,1.11,0.16,0.54,4.23,113.66,39.48,74.18,4230000,44965712,23.1,9.7,9.4,Online Multiplayer,50
+926,1925,Starfield,Mobile,RPG,Bungie,2021,2.6,0.84,0.22,1.13,4.79,255.68,105.15,150.53,4790000,21050907,43.4,8,8.7,Battle Royale,19
+927,1926,Starfield,Mobile,RPG,Microsoft,2021,1.5,1.37,0.61,0.54,4.02,236.16,95.9,140.26,4019999,9890562,117.1,9.1,6.6,Multiplayer,13
+928,1927,Starfield,Xbox,RPG,Ubisoft,2021,2.95,0.27,0.35,0.52,4.09,173.1,90.31,82.79,4090000,14927053,76,8.2,7.3,Single-player,15
+929,1928,Starfield,PlayStation,RPG,Valve,2021,2.59,2.84,0.48,1.15,7.06,408.55,218.32,190.23,7060000,26676685,84.1,9.5,8,Co-op,38
+930,1929,Starfield,Nintendo,RPG,Riot Games,2021,0.4,0.36,0.28,0.69,1.73,64.92,25.01,39.91,1730000,32164704,20.4,9.1,7.5,Battle Royale,9
+931,1930,Starfield,PlayStation,RPG,Microsoft,2022,1.19,0.76,0.08,0.37,2.4,102.98,54.46,48.52,2400000,17996564,69,9.3,8.6,Multiplayer,49
+932,1931,Starfield,PC,RPG,Bandai Namco,2022,2.79,2.19,0.26,1.04,6.28,352.96,153.1,199.86,6280000,14915844,26.2,8.3,7.9,Co-op,12
+933,1932,Starfield,Xbox,RPG,Ubisoft,2022,2.19,2.81,0.12,0.81,5.93,219.96,119.18,100.78,5930000,3723311,100.6,7.2,9.5,Co-op,1
+934,1933,Starfield,Nintendo,RPG,Riot Games,2022,3.49,2.89,0.7,0.46,7.54,313.3,120.56,192.74,7540000,22897755,78,9.1,8.2,Online Multiplayer,49
+935,1934,Starfield,PC,RPG,Sony,2022,0.72,1.64,0.68,0.73,3.77,146.04,72.3,73.74,3770000,13310240,91.5,9.1,7.8,Co-op,29
+936,1935,Starfield,Mobile,RPG,Capcom,2023,0.7,1.13,0.15,0.73,2.71,103.42,55.26,48.16,2710000,29517682,107.3,8.1,7.4,Online Multiplayer,24
+937,1936,Starfield,PC,RPG,Rockstar Games,2023,0.94,1.4,0.21,0.35,2.9,136.25,54.23,82.02,2900000,31219305,80.2,7.6,9,Co-op,45
+938,1937,Starfield,Nintendo,RPG,Epic Games,2023,0.82,0.62,0.25,0.21,1.9,78.54,45.82,32.72,1900000,3147618,94.6,8.5,9.4,Co-op,20
+939,1938,Starfield,PlayStation,RPG,CD Projekt,2023,0.89,1.05,0.35,0.4,2.69,154.55,56.44,98.11,2690000,24346783,8.1,9.5,9.3,Single-player,24
+940,1939,Starfield,PC,RPG,Nintendo,2023,3.06,2.59,0.17,0.15,5.97,224.12,80.59,143.53,5970000,26035250,72.9,7.3,9.4,Online Multiplayer,37
+941,1940,Starfield,Nintendo,RPG,Activision,2024,0.74,0.79,0.75,0.91,3.19,109.53,65.57,43.96,3190000,28358759,27,9.8,8.9,Co-op,30
+942,1941,Starfield,Xbox,RPG,Sony,2024,0.57,1.48,0.02,0.98,3.05,109.84,61.21,48.63,3050000,24302245,46.4,7.9,6.7,Co-op,14
+943,1942,Starfield,PC,RPG,CD Projekt,2024,2.32,1.29,0.38,1.15,5.14,159.28,78.72,80.56,5140000,22194345,10.2,9.4,7,Single-player,8
+944,1943,Starfield,Nintendo,RPG,Epic Games,2024,0.66,1.52,0.04,0.76,2.98,84.61,44.16,40.45,2980000,20168573,47.7,8.2,7,Multiplayer,11
+945,1944,Starfield,Nintendo,RPG,Epic Games,2024,2.65,2.47,0.15,1.07,6.34,154.54,53.89,100.65,6340000,33890377,28.5,8.1,7.6,Co-op,39
+946,1945,Starfield,Xbox,RPG,Rockstar Games,2025,2.78,1.13,0.71,0.14,4.76,261.23,149.97,111.26,4760000,3620525,67,9.1,8.7,Multiplayer,10
+947,1946,Starfield,PC,RPG,Rockstar Games,2025,1.35,0.82,0.34,0.17,2.68,157.45,69.17,88.28,2680000,28355335,103.5,8.5,6.9,Online Multiplayer,40
+948,1947,Starfield,PC,RPG,Ubisoft,2025,1.77,2.72,0.21,0.46,5.16,214.65,126.01,88.64,5160000,45357708,87.4,8.3,8.7,Online Multiplayer,12
+949,1948,Starfield,PlayStation,RPG,Electronic Arts,2025,1.9,2.46,0.12,0.83,5.31,264.05,136.03,128.02,5310000,19444817,107,7.3,7.2,Multiplayer,46
+950,1949,Starfield,Xbox,RPG,Valve,2025,2.54,1.49,0.48,0.67,5.18,308.24,117.14,191.1,5180000,9338713,42.7,8,6.9,Single-player,47
+951,1950,Destiny 2,Mobile,Action-Adventure,CD Projekt,2021,0.36,0.75,0.15,0.26,1.52,32.47,17.48,14.99,1520000,11363932,50.6,7,7.9,Co-op,12
+952,1951,Destiny 2,Nintendo,Action-Adventure,Riot Games,2021,1.69,0.8,0.5,0.7,3.69,91.19,35,56.19,3690000,35026900,111.2,7.9,9.2,Co-op,21
+953,1952,Destiny 2,Mobile,Action-Adventure,Bungie,2021,2.01,2.06,0.54,0.48,5.09,207.48,66.17,141.31,5090000,25023071,54,7.1,8.1,Single-player,14
+954,1953,Destiny 2,Mobile,Action-Adventure,Bandai Namco,2021,0.57,1.74,0.24,1.06,3.61,116.54,50.21,66.33,3610000,6067837,116.1,9.7,7,Online Multiplayer,12
+955,1954,Destiny 2,PlayStation,Action-Adventure,Bandai Namco,2021,2.45,2.37,0.17,0.92,5.91,242.45,129.46,112.99,5910000,38274438,103.9,8.5,8.9,Co-op,34
+956,1955,Destiny 2,PlayStation,Action-Adventure,Capcom,2022,3.33,1.69,0.31,0.21,5.54,147.5,72.32,75.18,5540000,41985643,31,9.6,8.6,Online Multiplayer,39
+957,1956,Destiny 2,Mobile,Action-Adventure,Bandai Namco,2022,0.87,0.34,0.78,0.54,2.53,90.04,41.11,48.93,2530000,28770557,107.8,8.3,6.9,Co-op,0
+958,1957,Destiny 2,PC,Action-Adventure,Ubisoft,2022,2.54,2.07,0.17,0.91,5.69,248.99,79.69,169.3,5690000,28039835,21.1,8.3,7,Multiplayer,25
+959,1958,Destiny 2,PlayStation,Action-Adventure,CD Projekt,2022,1.58,1.86,0.21,0.49,4.14,120.28,70.33,49.95,4139999,9924791,107.7,7.3,8.7,Multiplayer,13
+960,1959,Destiny 2,Mobile,Action-Adventure,Epic Games,2022,2.42,2.33,0.02,0.23,5,162.23,53.66,108.57,5000000,42680990,73.8,7.7,7.8,Single-player,34
+961,1960,Destiny 2,Nintendo,Action-Adventure,Nintendo,2023,0.71,2.66,0.61,0.89,4.87,267.9,156.68,111.22,4870000,3249559,48.9,9.5,6.8,Battle Royale,27
+962,1961,Destiny 2,Nintendo,Action-Adventure,Epic Games,2023,3.09,2.14,0.64,0.93,6.8,197.1,65.22,131.88,6800000,49607535,74.4,8.7,7.6,Battle Royale,44
+963,1962,Destiny 2,Mobile,Action-Adventure,Riot Games,2023,0.39,0.49,0.62,1.03,2.53,124.72,71.27,53.45,2530000,43467485,63.4,8.2,9,Co-op,5
+964,1963,Destiny 2,PC,Action-Adventure,Activision,2023,2.55,1.56,0.47,0.34,4.92,183.77,69.78,113.99,4920000,48048582,61.1,8.7,8.2,Online Multiplayer,33
+965,1964,Destiny 2,Mobile,Action-Adventure,Rockstar Games,2023,2.19,1.85,0.64,1.15,5.83,250.84,84.09,166.75,5830000,16513135,46.5,8.9,9.2,Battle Royale,25
+966,1965,Destiny 2,PC,Action-Adventure,Valve,2024,2.34,1.43,0.37,1.05,5.19,111.54,46.8,64.74,5190000,42652308,90.6,8.2,9.2,Multiplayer,36
+967,1966,Destiny 2,PlayStation,Action-Adventure,Rockstar Games,2024,2.28,1.12,0.24,0.55,4.19,88.56,38.7,49.86,4190000,17513051,46.2,8.9,7.6,Multiplayer,17
+968,1967,Destiny 2,Mobile,Action-Adventure,Bungie,2024,0.36,1.48,0.79,0.39,3.02,156.27,56.7,99.57,3020000,37227185,79.6,9.1,8.8,Multiplayer,31
+969,1968,Destiny 2,PC,Action-Adventure,Valve,2024,1.36,1.71,0.65,1.16,4.88,159.39,62.44,96.95,4880000,48948618,15.4,8.1,8.4,Multiplayer,48
+970,1969,Destiny 2,Mobile,Action-Adventure,Electronic Arts,2024,1.07,2.18,0.29,0.99,4.53,252.92,133.14,119.78,4530000,11810742,42.1,7.3,8.2,Online Multiplayer,44
+971,1970,Destiny 2,Nintendo,Action-Adventure,Ubisoft,2025,2.7,1.71,0.32,0.87,5.6,156.49,51.2,105.29,5600000,40629045,110.2,8.9,9.1,Multiplayer,45
+972,1971,Destiny 2,Xbox,Action-Adventure,Sony,2025,1.37,0.57,0.31,1.03,3.28,162.2,91.31,70.89,3280000,20224117,75.5,9.7,7.5,Multiplayer,28
+973,1972,Destiny 2,PC,Action-Adventure,Electronic Arts,2025,2.01,2.07,0.23,0.64,4.95,263.98,157.06,106.92,4950000,16965276,105.6,8.2,8.9,Multiplayer,0
+974,1973,Destiny 2,Xbox,Action-Adventure,Electronic Arts,2025,3.38,2.6,0.39,0.58,6.95,293.66,176.05,117.61,6950000,13400948,52.4,9.4,8.2,Online Multiplayer,24
+975,1974,Destiny 2,Xbox,Action-Adventure,Capcom,2025,2.83,1.22,0.64,0.57,5.26,181.89,105.07,76.82,5260000,16250840,41.8,8,9.4,Multiplayer,20
+976,1975,Sea of Thieves,PlayStation,Action-Adventure,Bungie,2021,1.98,0.56,0.78,0.96,4.28,172.48,76.36,96.12,4280000,21537607,17.1,9.3,7.2,Co-op,45
+977,1976,Sea of Thieves,Nintendo,Action-Adventure,Bandai Namco,2021,3.45,1.5,0.46,0.16,5.57,249.27,111.96,137.31,5570000,29771829,12.4,9.8,6.6,Battle Royale,35
+978,1977,Sea of Thieves,PC,Action-Adventure,Valve,2021,1.77,2.18,0.06,0.49,4.5,261.85,100.24,161.61,4500000,17412243,113.9,9,8.6,Battle Royale,27
+979,1978,Sea of Thieves,PlayStation,Action-Adventure,Riot Games,2021,0.91,1.47,0.44,0.84,3.66,121.59,57.26,64.33,3660000,34588278,113.8,7.4,8.1,Online Multiplayer,20
+980,1979,Sea of Thieves,PC,Action-Adventure,Microsoft,2021,0.37,2.31,0.47,0.95,4.1,93.65,29.88,63.77,4099999,28263704,89,9.1,7.2,Online Multiplayer,49
+981,1980,Sea of Thieves,PlayStation,Action-Adventure,Bandai Namco,2022,0.8,2.02,0.4,0.23,3.45,81.3,47.47,33.83,3450000,39020681,85.6,8.9,8.9,Battle Royale,44
+982,1981,Sea of Thieves,Mobile,Action-Adventure,Epic Games,2022,3,0.71,0.26,0.3,4.27,158.91,59.69,99.22,4270000,6589088,26.2,8.1,7.2,Single-player,21
+983,1982,Sea of Thieves,Mobile,Action-Adventure,Bungie,2022,0.51,0.92,0.7,0.17,2.3,97.26,49.1,48.16,2300000,6908247,24.4,9.7,8.1,Single-player,20
+984,1983,Sea of Thieves,Mobile,Action-Adventure,Ubisoft,2022,0.29,2.73,0.46,1.05,4.53,263.77,94.05,169.72,4530000,42166041,62.3,8.5,9.4,Single-player,43
+985,1984,Sea of Thieves,PlayStation,Action-Adventure,Microsoft,2022,1.43,0.7,0.36,1.03,3.52,179.1,80.99,98.11,3520000,30370588,8.5,7.1,8.1,Single-player,19
+986,1985,Sea of Thieves,Xbox,Action-Adventure,Activision,2023,1.35,0.71,0.42,1.09,3.57,142.46,68.53,73.93,3570000,41650592,110.8,9.6,9.3,Online Multiplayer,24
+987,1986,Sea of Thieves,Mobile,Action-Adventure,Activision,2023,2.41,0.38,0.2,0.26,3.25,189.85,84.91,104.94,3250000,27631086,9.8,7.2,9.4,Battle Royale,42
+988,1987,Sea of Thieves,Nintendo,Action-Adventure,Activision,2023,3,0.45,0.53,1.1,5.08,216,110.3,105.7,5080000,35508870,50.3,8.5,7.1,Co-op,8
+989,1988,Sea of Thieves,Mobile,Action-Adventure,Bungie,2023,0.85,2.84,0.35,0.58,4.62,107.63,33.06,74.57,4620000,7500696,42,8.4,7.7,Battle Royale,50
+990,1989,Sea of Thieves,Xbox,Action-Adventure,Bungie,2023,2.46,0.35,0.67,0.31,3.79,89.32,50.7,38.62,3790000,38837610,67.4,8.8,8.7,Online Multiplayer,1
+991,1990,Sea of Thieves,PC,Action-Adventure,Ubisoft,2024,1.47,1.18,0.43,1.01,4.09,193.73,83.33,110.4,4090000,34616457,65.3,7.5,7.6,Single-player,13
+992,1991,Sea of Thieves,PC,Action-Adventure,Nintendo,2024,3.33,2.7,0.57,0.18,6.78,190.82,69.08,121.74,6780000,43477935,75.5,7.1,7.6,Single-player,18
+993,1992,Sea of Thieves,PC,Action-Adventure,Electronic Arts,2024,2.38,2.76,0.27,0.29,5.7,202.9,74.77,128.13,5700000,27474994,10.1,7.4,7.2,Co-op,27
+994,1993,Sea of Thieves,Nintendo,Action-Adventure,Capcom,2024,3.05,1.95,0.17,1.07,6.24,308.66,117.84,190.82,6240000,46823991,6.2,9.3,7.6,Multiplayer,49
+995,1994,Sea of Thieves,Mobile,Action-Adventure,Ubisoft,2024,2.18,1.95,0.32,0.87,5.32,201.97,100.76,101.21,5320000,15463571,13.1,7.3,7,Battle Royale,4
+996,1995,Sea of Thieves,PlayStation,Action-Adventure,Sony,2025,1.28,2.84,0.21,0.85,5.18,296.42,124.34,172.08,5180000,36487805,37.9,9.4,7.3,Single-player,25
+997,1996,Sea of Thieves,PlayStation,Action-Adventure,Activision,2025,2.03,1.59,0.11,1.2,4.93,191.08,63.59,127.49,4930000,15844111,9.4,8.1,6.8,Single-player,15
+998,1997,Sea of Thieves,Mobile,Action-Adventure,Microsoft,2025,1.42,2.27,0.36,0.95,5,232.58,104.91,127.67,5000000,13181523,93.4,9,6.6,Single-player,9
+999,1998,Sea of Thieves,Xbox,Action-Adventure,Bandai Namco,2025,3.34,2.78,0.29,0.32,6.73,308,128.56,179.44,6730000,10774200,113.9,8.4,7.2,Multiplayer,21
+1000,1999,Sea of Thieves,Mobile,Action-Adventure,Rockstar Games,2025,3.08,0.39,0.2,0.68,4.35,183.89,63.08,120.81,4350000,21810658,11.5,8.9,7.7,Online Multiplayer,1
